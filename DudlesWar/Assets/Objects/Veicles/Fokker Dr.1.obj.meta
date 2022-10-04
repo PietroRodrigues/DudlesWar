@@ -1,0 +1,197 @@
+fileFormatVersion: 2
+guid: 29869f4aa7217634ba5539c907b3c893
+ModelImporter:
+  serializedVersion: 19301
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AsaCentral_Cube.014Mat
+    second: {fileID: 2100000, guid: f14df5e1f13a59044a15fc60b274d826, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AsaInferior_Cube.009Mat
+    second: {fileID: 2100000, guid: 6e460eac53509b247ad2f3429752ae1f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AsaSuperior_Cube.013Mat
+    second: {fileID: 2100000, guid: cae3e6aa2040bb5499860b858bfbe9d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cabine_Cube.005Mat
+    second: {fileID: 2100000, guid: b05894ab9c1e5c347b95a143939c5290, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ColunasAsas_Cube.015Mat
+    second: {fileID: 2100000, guid: 495cae95c1d6d1843a3699aaba365db6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ColunasCabine_Cube.012Mat
+    second: {fileID: 2100000, guid: b4c8fbba16d945e4a979025d635add24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EixoElice_Cube.006Mat
+    second: {fileID: 2100000, guid: b663c59b339ca4f43b16a50029006d92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: EixoFrontal_Cube.003Mat
+    second: {fileID: 2100000, guid: fa5f3e1211c8c9042a7698264dc0a90c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Elice_Cube.017Mat
+    second: {fileID: 2100000, guid: 173277a2e5b5b564699a64189a504e61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlapDireito_Cube.016Mat
+    second: {fileID: 2100000, guid: a49bee46c7368864fbc61ae701e664a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlapEsquerdo_Cube.011Mat
+    second: {fileID: 2100000, guid: e7c0ed38824b21b418f61c2498ab9c6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlapTrazeiroDireito_Cube.008Mat
+    second: {fileID: 2100000, guid: 9bac2ba9aa9255d46a4feda19e80bcb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlapTrazeiroEsquerdo_Cube.007Mat
+    second: {fileID: 2100000, guid: ffc9d1251e319ed4680df54d2b313a11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlapTrazeiro_Cube.010Mat
+    second: {fileID: 2100000, guid: 00d1aceaf2ba5534a98ed6f1fe7cda5e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metralhadora_Cube.001Mat
+    second: {fileID: 2100000, guid: df9cf8a319dfb1b489fb71db65cca7e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Motor_Cube.004Mat
+    second: {fileID: 2100000, guid: d64f1b11405771a4ebba209d24cfabc5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rabeta_Cube.002Mat
+    second: {fileID: 2100000, guid: 2a70147c7af8909458ca008ab6b13608, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RodaDireita_ConeMat
+    second: {fileID: 2100000, guid: be24471f4ee0cee42b5631c30787f835, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RodaEsquerda_Cone.001Mat
+    second: {fileID: 2100000, guid: a3d2b10457b687c41b88218cf06aabdb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RodaTrazeira_Cone.002Mat
+    second: {fileID: 2100000, guid: c311e48fc10c0c34482692ef4153b441, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
