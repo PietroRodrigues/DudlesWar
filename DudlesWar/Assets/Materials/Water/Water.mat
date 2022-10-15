@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water
+  m_Shader: {fileID: -6465566751694194690, guid: 5ab5acb13da9c95449dd8dcb6ba83801,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_52248762:
+        m_Texture: {fileID: 2800000, guid: b11aeed0f8e430443b9fbb5fab3a5f22, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_C0DE9A6:
+        m_Texture: {fileID: 2800000, guid: 7be8047c124188c4a864f02b4f29f700, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_C5ABF0DA:
+        m_Texture: {fileID: 2800000, guid: 494e34e0e1277bd46b92413c6958957c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Foam_644A0589_Texture2DE418C72A_3599372873:
+        m_Texture: {fileID: 2800000, guid: b11aeed0f8e430443b9fbb5fab3a5f22, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Vector1_143840A: 0.1
+    - Vector1_1AC7023F: 10.3
+    - Vector1_324C6EE9: 2
+    - Vector1_41290FC3: 20
+    - Vector1_52CB627E: 0.19
+    - Vector1_573FC731: 4.3
+    - Vector1_585E63DA: 0
+    - Vector1_5C7DDA21: 16.52
+    - Vector1_5DB1C80D: 0.61
+    - Vector1_611071C: 2
+    - Vector1_723E8573: 2.27
+    - Vector1_94E9416F: 10
+    - Vector1_A05596CE: 5
+    - Vector1_A6AB68D7: 53.8
+    - Vector1_BA5E9E7B: 5.3
+    - Vector1_BF219AC7: 54.2
+    - Vector1_BF6CE8FF: 2
+    - Vector1_BF8314EB: 0.5
+    - Vector1_C928F111: 1.5
+    - Vector1_CDAF752F: 2.74
+    - Vector1_D8BDCCAC: 1
+    - Vector1_DFC9B1F7: 0.95
+    - Vector1_E53106EB: 0
+    - Vector1_ECD751BC: 0.4
+    m_Colors:
+    - Color_2672B379: {r: 1, g: 1, b: 1, a: 0}
+    - Color_35BE63EE: {r: 0.10902455, g: 0.775754, b: 0.9245283, a: 0}
+    - Color_7A4DADA0: {r: 0.13616946, g: 0.37934062, b: 0.6415094, a: 0}
+    - Color_9292F69: {r: 1, g: 1, b: 1, a: 1}
+    - Color_93C820E: {r: 0.10194907, g: 0.54867303, b: 0.745283, a: 1}
+    - Color_EDE5A9CC: {r: 0.08392666, g: 0.35983706, b: 0.4339623, a: 0}
+    - Vector2_B718F52D: {r: 0.2, g: 0.2, b: 0, a: 0}
+    - Vector2_C1230009: {r: 0, g: 0.6, b: 0, a: 0}

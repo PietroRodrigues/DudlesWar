@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Mesh Settings
   m_EditorClassIdentifier: 
   autoUpdate: 1
-  meshScaleEather: 5
-  meshScaleWater: 1
-  chunkSizeIndex: 8
+  meshScaleEather: 4
+  meshScaleWater: 4
+  chunkSizeIndex: 5
   flatShadedChunkSizeIndex: 0

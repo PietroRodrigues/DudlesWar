@@ -26,6 +26,10 @@ public class MapPreview : MonoBehaviour
 
    public bool autoUpdate;
 
+   private void Awake() {
+      gameObject.SetActive(false);
+   }
+
    public void DrawMapInEditor()
    {
 
