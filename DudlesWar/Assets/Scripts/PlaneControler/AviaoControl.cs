@@ -1,8 +1,9 @@
 using UnityEngine;
+using Unity.Netcode;
 
 [RequireComponent(typeof(Rigidbody))]
 
-public class AviaoControl : MonoBehaviour
+public class AviaoControl : NetworkBehaviour
 {
     [SerializeField] Transform vetorDir;
     FisicaUniversal fisicaUniversalPlano;
@@ -77,6 +78,7 @@ public class AviaoControl : MonoBehaviour
                 
     }
 
+
     private void Start() {
 
         hud = FindObjectOfType<Hud>();
@@ -90,15 +92,26 @@ public class AviaoControl : MonoBehaviour
         particlesControl = new ParticlesControler(asaParticles, motorParticles);
         Collisores colisoresAviao = gameObject.AddComponent<Collisores>() as Collisores;
         colisoresAviao.fisica = fisicaAviao;
+
+        if(IsOwner){
+            Camera.main.GetComponent<CamControler>().aviao = this;
+        }
         
     }
 
     private void Update() {
 
-        if(hud == null){
+        if(!IsOwner){
+            this.gameObject.tag = "Oponentes";
             return;
+        }else{
+            this.gameObject.tag = "Player";
         }
+           
 
+        if(hud == null)
+            return;
+    
         statosVeiculo.inService = true;
 
         horizontalOverride = false;

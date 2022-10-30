@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!21 &2100000
 Material:
-  serializedVersion: 6
+  serializedVersion: 8
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -10,7 +10,8 @@ Material:
   m_Name: FolhageMat
   m_Shader: {fileID: -6465566751694194690, guid: 97cc23d80ce81034880e468edb39f45b,
     type: 3}
-  m_ShaderKeywords: 
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -52,13 +53,26 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
     m_Floats:
-    - Vector1_10187726: 1.52
+    - Vector1_10187726: 0.39
     - Vector1_3029539E: 6
-    - Vector1_40EF7397: 3.7
-    - Vector1_45EF3336: 0.61
-    - Vector1_D228BF6F: 0.74
-    - Vector1_E06301B: 0.15
+    - Vector1_40EF7397: 4.7
+    - Vector1_45EF3336: 0.01
+    - Vector1_D228BF6F: 0.6
+    - Vector1_E06301B: 0.2
     - _AlphaClip: 0
     - _Blend: 0
     - _BumpScale: 1
@@ -71,6 +85,7 @@ Material:
     - _GlossyReflections: 0
     - _Metallic: 0
     - _OcclusionStrength: 1
+    - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _Smoothness: 0.5
@@ -81,13 +96,14 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - Color_98B743CB: {r: 0.14787394, g: 0.7924528, b: 0, a: 1}
-    - Color_CC6CD29F: {r: 0.057493754, g: 0.6415094, b: 0.06870704, a: 1}
+    - Color_98B743CB: {r: 0.18300653, g: 1, b: 0, a: 1}
+    - Color_CC6CD29F: {r: 0.016019942, g: 0.5660378, b: 0.02764003, a: 1}
     - Color_F31BCE40: {r: 0.2148435, g: 0.5943396, b: 0.07008721, a: 1}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
 --- !u!114 &8898450170150002213
 MonoBehaviour:
   m_ObjectHideFlags: 11
@@ -100,4 +116,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 2
+  version: 5

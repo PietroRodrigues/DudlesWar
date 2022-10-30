@@ -50,14 +50,16 @@ public class CamControler : MonoBehaviour
     
     void Update() {
         
+        if(aviao != null)
         CamFoco(Input.GetMouseButton(1));
-
+        if(aviao != null)
         InvertSide(Input.GetKeyDown(KeyCode.X));
 
     }
 
     void LateUpdate()
     {
+        if(aviao != null)
         CamAplicaPosRot();
     }
 

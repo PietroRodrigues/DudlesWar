@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class FisicaUniversal : MonoBehaviour
@@ -10,14 +11,6 @@ public class FisicaUniversal : MonoBehaviour
     
     public double Fg = 0;
 
-    GameObject[] rbs ;
-
-    // Start is called before the first frame update
-    void Start()
-    {
-        rbs = GameObject.FindGameObjectsWithTag("rbs");
-    }
-
     private void FixedUpdate() {
         Gravity();
     }
@@ -25,7 +18,7 @@ public class FisicaUniversal : MonoBehaviour
     // Update is called once per frame
     void Gravity()
     {
-        foreach (GameObject corpo in rbs)
+        foreach (GameObject corpo in GameObject.FindGameObjectsWithTag("Player"))
         {
             if(!corpo.Equals(this.gameObject)){
 

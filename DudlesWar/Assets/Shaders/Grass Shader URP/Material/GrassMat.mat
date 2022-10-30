@@ -2,14 +2,15 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!21 &2100000
 Material:
-  serializedVersion: 6
+  serializedVersion: 8
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: GrassMat
   m_Shader: {fileID: 4800000, guid: 814bcf9745e5581429d2591d35c22cc1, type: 3}
-  m_ShaderKeywords: 
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -20,7 +21,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: e420c2b2a6880d740956e6ca06535b6e, type: 3}
+        m_Texture: {fileID: 2800000, guid: d051657e22e12fe4393c7aeb33754a2b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
@@ -79,10 +80,11 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    m_Ints: []
     m_Floats:
     - _AlphaClip: 0
-    - _AlphaCutoff: 0.78
-    - _Base: 0.5
+    - _AlphaCutoff: 0.5
+    - _Base: 1
     - _Blend: 0
     - _BumpScale: 1
     - _ClearCoatMask: 0
@@ -97,33 +99,34 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Height: 0.95
-    - _LightPower: 0.81
-    - _MaxHeight: 1.99
+    - _LightPower: 0.3
+    - _MaxHeight: 1.6
     - _Metallic: 0
-    - _MinHeight: 1.33
+    - _MinHeight: 1.5
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _ShadowPower: 0.35
+    - _ShadowPower: 1
     - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _Surface: 0
-    - _TPower: 0.98
-    - _TessellationUniform: 2
-    - _WindStrength: 0.47
+    - _TPower: 0.2
+    - _TessellationUniform: 5
+    - _WindStrength: 0.5
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 0.18458524, g: 0.6415094, b: 0.3788268, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Darker: {r: 0.030532187, g: 0.2924528, b: 0.009656467, a: 1}
+    - _Darker: {r: 0.110377334, g: 0.6132076, b: 0, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Tint: {r: 0.1673193, g: 0.75471693, b: 0.22525668, a: 1}
-    - _WindFrequency: {r: 0.1, g: 0.1, b: 0, a: 0}
+    - _Tint: {r: 0.15731508, g: 0.8584906, b: 0, a: 1}
+    - _WindFrequency: {r: 0.002, g: 0.002, b: 0, a: 0}
+  m_BuildTextureStacks: []
 --- !u!114 &6467369656627978731
 MonoBehaviour:
   m_ObjectHideFlags: 11

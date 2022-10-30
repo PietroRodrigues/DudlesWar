@@ -1,8 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Netcode;
 
-public class StatosVeiculo : MonoBehaviour
+
+public class StatosVeiculo : NetworkBehaviour
 {
     public enum TipoVeiculo { Carro, Aviao, Barco, Robo, Moto, Elecoptero, NaveAlienigena , FogueteEspacial, Drone, tanque, Caminhao, Trator }
     public TipoVeiculo tipoVeiculo;

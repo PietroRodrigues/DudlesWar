@@ -14,6 +14,9 @@ public class HudInVeiculo
 
     public void UpdateVeiclesGraphics(StatosVeiculo statosVeiculo){                
 
+        if(statosVeiculo == null)
+            return;
+
         hud.miraVeiculo.gameObject.SetActive(false);
         hud.mousePos.gameObject.SetActive(true);
 

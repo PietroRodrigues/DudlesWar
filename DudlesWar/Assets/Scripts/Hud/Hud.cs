@@ -1,14 +1,15 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.Netcode;
 
 public class Hud : MonoBehaviour
 {    
     Mathf img; 
 
     [Header("HUD Elements")]
-    [SerializeField] private float speedTrasationUI = 1;
 
     [SerializeField] public HudComponentes hudComponentes;
 
@@ -16,12 +17,35 @@ public class Hud : MonoBehaviour
 
     [HideInInspector] public bool cursorVisible;
 
+    [SerializeField] private Button serverBtn;
+
+    [SerializeField] private Button hostBtn;
+    
+    [SerializeField] private Button clientBtn;
+
     HudInVeiculo hudInVeiculo;
     
+
     private void Awake()
     {
+        Application.targetFrameRate = 60;
         playerCam = Camera.main;
-        hudInVeiculo = new HudInVeiculo(hudComponentes);
+        hudInVeiculo = new HudInVeiculo(hudComponentes);        
+    }
+
+     private void Start() {
+        
+        serverBtn.onClick.AddListener( () => {
+           NetworkManager.Singleton.StartServer();
+        });
+
+        hostBtn.onClick.AddListener( () => {
+          NetworkManager.Singleton.StartHost();
+        });
+
+        clientBtn.onClick.AddListener( () => {
+           NetworkManager.Singleton.StartClient();
+        });
     }
 
     private void Update()
