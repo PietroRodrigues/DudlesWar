@@ -1,0 +1,11723 @@
+﻿#include "pch-cpp.hpp"
+
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include <limits>
+#include <stdint.h>
+
+
+template <typename T1>
+struct InvokerActionInvoker1;
+template <typename T1>
+struct InvokerActionInvoker1<T1*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1)
+	{
+		void* params[1] = { p1 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2>
+struct InvokerActionInvoker2;
+template <typename T1, typename T2>
+struct InvokerActionInvoker2<T1*, T2*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2* p2)
+	{
+		void* params[2] = { p1, p2 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+
+// System.Byte[]
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+// System.Int32[]
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+// System.Object[]
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+// Epic.OnlineServices.Achievements.PlayerStatInfo[]
+struct PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33;
+// Epic.OnlineServices.Achievements.StatThresholds[]
+struct StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9;
+// Epic.OnlineServices.Utf8String[]
+struct Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3;
+// System.AsyncCallback
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+// System.Delegate
+struct Delegate_t;
+// System.DelegateData
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+// Epic.OnlineServices.EpicAccountId
+struct EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D;
+// Epic.OnlineServices.Handle
+struct Handle_t393EE18E39D2D46456615E3178D60F98B2920361;
+// System.IAsyncResult
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
+// System.Reflection.MethodInfo
+struct MethodInfo_t;
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback
+struct OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE;
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal
+struct OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D;
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2
+struct OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC;
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal
+struct OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9;
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback
+struct OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662;
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92;
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal
+struct OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8;
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback
+struct OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A;
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal
+struct OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B;
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback
+struct OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9;
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal
+struct OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276;
+// Epic.OnlineServices.Achievements.PlayerStatInfo
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47;
+// Epic.OnlineServices.ProductUserId
+struct ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC;
+// System.String
+struct String_t;
+// Epic.OnlineServices.Utf8String
+struct Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE;
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+
+IL2CPP_EXTERN_C RuntimeClass* Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Il2CppComObject_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Get_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m384CBC5C7CF545FED32B8743CB05323061D2C863_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92;;
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke;
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke;;
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47;;
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com;
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com;;
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke;
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke;;
+struct StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com;
+struct StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke;
+
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33;
+struct StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9;
+struct Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct Il2CppArrayBounds;
+
+// Epic.OnlineServices.Utf8String
+struct Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE  : public RuntimeObject
+{
+	// System.Int32 Epic.OnlineServices.Utf8String::<Length>k__BackingField
+	int32_t ___U3CLengthU3Ek__BackingField_0;
+	// System.Byte[] Epic.OnlineServices.Utf8String::<Bytes>k__BackingField
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___U3CBytesU3Ek__BackingField_1;
+};
+
+// System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+// Native definition for P/Invoke marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+
+// System.Nullable`1<System.Int32Enum>
+struct Nullable_1_t163D49A1147F217B7BD43BE8ACC8A5CC6B846D14 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	int32_t ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Result>
+struct Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	int32_t ___value_1;
+};
+
+// System.Boolean
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	// System.Boolean System.Boolean::m_value
+	bool ___m_value_0;
+};
+
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	// System.String System.Boolean::TrueString
+	String_t* ___TrueString_5;
+	// System.String System.Boolean::FalseString
+	String_t* ___FalseString_6;
+};
+
+// System.DateTime
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	// System.UInt64 System.DateTime::_dateData
+	uint64_t ____dateData_46;
+};
+
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	// System.Int32[] System.DateTime::s_daysToMonth365
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365_30;
+	// System.Int32[] System.DateTime::s_daysToMonth366
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366_31;
+	// System.DateTime System.DateTime::MinValue
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue_32;
+	// System.DateTime System.DateTime::MaxValue
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue_33;
+	// System.DateTime System.DateTime::UnixEpoch
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch_34;
+};
+
+// Epic.OnlineServices.Achievements.DefinitionV2
+struct DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC 
+{
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<AchievementId>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<UnlockedDisplayName>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDisplayNameU3Ek__BackingField_1;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<UnlockedDescription>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDescriptionU3Ek__BackingField_2;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<LockedDisplayName>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDisplayNameU3Ek__BackingField_3;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<LockedDescription>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDescriptionU3Ek__BackingField_4;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<FlavorText>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_5;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<UnlockedIconURL>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedIconURLU3Ek__BackingField_6;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::<LockedIconURL>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedIconURLU3Ek__BackingField_7;
+	// System.Boolean Epic.OnlineServices.Achievements.DefinitionV2::<IsHidden>k__BackingField
+	bool ___U3CIsHiddenU3Ek__BackingField_8;
+	// Epic.OnlineServices.Achievements.StatThresholds[] Epic.OnlineServices.Achievements.DefinitionV2::<StatThresholds>k__BackingField
+	StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* ___U3CStatThresholdsU3Ek__BackingField_9;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.DefinitionV2
+struct DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC_marshaled_pinvoke
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDisplayNameU3Ek__BackingField_1;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDescriptionU3Ek__BackingField_2;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDisplayNameU3Ek__BackingField_3;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDescriptionU3Ek__BackingField_4;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_5;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedIconURLU3Ek__BackingField_6;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedIconURLU3Ek__BackingField_7;
+	int32_t ___U3CIsHiddenU3Ek__BackingField_8;
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke* ___U3CStatThresholdsU3Ek__BackingField_9;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.DefinitionV2
+struct DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC_marshaled_com
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDisplayNameU3Ek__BackingField_1;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedDescriptionU3Ek__BackingField_2;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDisplayNameU3Ek__BackingField_3;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedDescriptionU3Ek__BackingField_4;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_5;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CUnlockedIconURLU3Ek__BackingField_6;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CLockedIconURLU3Ek__BackingField_7;
+	int32_t ___U3CIsHiddenU3Ek__BackingField_8;
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com* ___U3CStatThresholdsU3Ek__BackingField_9;
+};
+
+// System.Double
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	// System.Double System.Double::m_value
+	double ___m_value_0;
+};
+
+// Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions
+struct GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71__padding[1];
+	};
+};
+
+// Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal
+#pragma pack(push, tp, 8)
+struct GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+struct GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 
+{
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+struct GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_pinvoke
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+struct GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_com
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+
+// Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+struct GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D 
+{
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+struct GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_pinvoke
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+struct GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_com
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+};
+
+// System.Int32
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	// System.Int32 System.Int32::m_value
+	int32_t ___m_value_0;
+};
+
+// System.Int64
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	// System.Int64 System.Int64::m_value
+	int64_t ___m_value_0;
+};
+
+// System.IntPtr
+struct IntPtr_t 
+{
+	// System.Void* System.IntPtr::m_value
+	void* ___m_value_0;
+};
+
+struct IntPtr_t_StaticFields
+{
+	// System.IntPtr System.IntPtr::Zero
+	intptr_t ___Zero_1;
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+struct OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 
+{
+	// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::<ClientData>k__BackingField
+	RuntimeObject* ___U3CClientDataU3Ek__BackingField_0;
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::<AchievementIds>k__BackingField
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_2;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+struct OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_pinvoke
+{
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_2;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+struct OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_com
+{
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_2;
+};
+
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::<ResultCode>k__BackingField
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	// System.Object Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::<ClientData>k__BackingField
+	RuntimeObject* ___U3CClientDataU3Ek__BackingField_1;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+struct OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_com
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+};
+
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+struct OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::<ResultCode>k__BackingField
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	// System.Object Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::<ClientData>k__BackingField
+	RuntimeObject* ___U3CClientDataU3Ek__BackingField_1;
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+struct OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_pinvoke
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+struct OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_com
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+};
+
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+struct OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::<ResultCode>k__BackingField
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	// System.Object Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::<ClientData>k__BackingField
+	RuntimeObject* ___U3CClientDataU3Ek__BackingField_1;
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+	// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::<AchievementsCount>k__BackingField
+	uint32_t ___U3CAchievementsCountU3Ek__BackingField_3;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+struct OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_pinvoke
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+	uint32_t ___U3CAchievementsCountU3Ek__BackingField_3;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+struct OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_com
+{
+	int32_t ___U3CResultCodeU3Ek__BackingField_0;
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_1;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_2;
+	uint32_t ___U3CAchievementsCountU3Ek__BackingField_3;
+};
+
+// Epic.OnlineServices.Achievements.PlayerStatInfo
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 
+{
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerStatInfo::<Name>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::<CurrentValue>k__BackingField
+	int32_t ___U3CCurrentValueU3Ek__BackingField_1;
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::<ThresholdValue>k__BackingField
+	int32_t ___U3CThresholdValueU3Ek__BackingField_2;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.PlayerStatInfo
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	int32_t ___U3CCurrentValueU3Ek__BackingField_1;
+	int32_t ___U3CThresholdValueU3Ek__BackingField_2;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.PlayerStatInfo
+struct PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	int32_t ___U3CCurrentValueU3Ek__BackingField_1;
+	int32_t ___U3CThresholdValueU3Ek__BackingField_2;
+};
+
+// Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+struct QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 
+{
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::<LocalUserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_0;
+	// Epic.OnlineServices.EpicAccountId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::<EpicUserId_DEPRECATED>k__BackingField
+	EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1;
+	// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.QueryDefinitionsOptions::<HiddenAchievementIds_DEPRECATED>k__BackingField
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+struct QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_pinvoke
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_0;
+	EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+struct QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_com
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_0;
+	EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2;
+};
+
+// Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+struct QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 
+{
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::<TargetUserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CTargetUserIdU3Ek__BackingField_0;
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::<LocalUserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_1;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+struct QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_pinvoke
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CTargetUserIdU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_1;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+struct QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_com
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CTargetUserIdU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CLocalUserIdU3Ek__BackingField_1;
+};
+
+// Epic.OnlineServices.Achievements.StatThresholds
+struct StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 
+{
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.StatThresholds::<Name>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	// System.Int32 Epic.OnlineServices.Achievements.StatThresholds::<Threshold>k__BackingField
+	int32_t ___U3CThresholdU3Ek__BackingField_1;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.StatThresholds
+struct StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	int32_t ___U3CThresholdU3Ek__BackingField_1;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.StatThresholds
+struct StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CNameU3Ek__BackingField_0;
+	int32_t ___U3CThresholdU3Ek__BackingField_1;
+};
+
+// System.UInt32
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	// System.UInt32 System.UInt32::m_value
+	uint32_t ___m_value_0;
+};
+
+// Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+struct UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 
+{
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.UnlockAchievementsOptions::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+	// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.UnlockAchievementsOptions::<AchievementIds>k__BackingField
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_1;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+struct UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_pinvoke
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_1;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+struct UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_com
+{
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_0;
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___U3CAchievementIdsU3Ek__BackingField_1;
+};
+
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>
+struct Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions>
+struct Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>
+struct Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>
+struct Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>
+struct Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>
+struct Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>
+struct Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>
+struct Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>
+struct Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>
+struct Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>
+struct Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>
+struct Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>
+struct Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 ___value_1;
+};
+
+// System.DateTimeOffset
+struct DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 
+{
+	// System.DateTime System.DateTimeOffset::_dateTime
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ____dateTime_9;
+	// System.Int16 System.DateTimeOffset::_offsetMinutes
+	int16_t ____offsetMinutes_10;
+};
+
+struct DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_StaticFields
+{
+	// System.DateTimeOffset System.DateTimeOffset::MinValue
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___MinValue_6;
+	// System.DateTimeOffset System.DateTimeOffset::MaxValue
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___MaxValue_7;
+	// System.DateTimeOffset System.DateTimeOffset::UnixEpoch
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___UnixEpoch_8;
+};
+
+// Epic.OnlineServices.Achievements.DefinitionV2Internal
+#pragma pack(push, tp, 8)
+struct DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.DefinitionV2Internal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_AchievementId
+	intptr_t ___m_AchievementId_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_UnlockedDisplayName
+	intptr_t ___m_UnlockedDisplayName_2;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_UnlockedDescription
+	intptr_t ___m_UnlockedDescription_3;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_LockedDisplayName
+	intptr_t ___m_LockedDisplayName_4;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_LockedDescription
+	intptr_t ___m_LockedDescription_5;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_FlavorText
+	intptr_t ___m_FlavorText_6;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_UnlockedIconURL
+	intptr_t ___m_UnlockedIconURL_7;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_LockedIconURL
+	intptr_t ___m_LockedIconURL_8;
+	// System.Int32 Epic.OnlineServices.Achievements.DefinitionV2Internal::m_IsHidden
+	int32_t ___m_IsHidden_9;
+	// System.UInt32 Epic.OnlineServices.Achievements.DefinitionV2Internal::m_StatThresholdsCount
+	uint32_t ___m_StatThresholdsCount_10;
+	// System.IntPtr Epic.OnlineServices.Achievements.DefinitionV2Internal::m_StatThresholds
+	intptr_t ___m_StatThresholds_11;
+};
+#pragma pack(pop, tp)
+
+// System.Delegate
+struct Delegate_t  : public RuntimeObject
+{
+	// System.IntPtr System.Delegate::method_ptr
+	Il2CppMethodPointer ___method_ptr_0;
+	// System.IntPtr System.Delegate::invoke_impl
+	intptr_t ___invoke_impl_1;
+	// System.Object System.Delegate::m_target
+	RuntimeObject* ___m_target_2;
+	// System.IntPtr System.Delegate::method
+	intptr_t ___method_3;
+	// System.IntPtr System.Delegate::delegate_trampoline
+	intptr_t ___delegate_trampoline_4;
+	// System.IntPtr System.Delegate::extra_arg
+	intptr_t ___extra_arg_5;
+	// System.IntPtr System.Delegate::method_code
+	intptr_t ___method_code_6;
+	// System.IntPtr System.Delegate::interp_method
+	intptr_t ___interp_method_7;
+	// System.IntPtr System.Delegate::interp_invoke_impl
+	intptr_t ___interp_invoke_impl_8;
+	// System.Reflection.MethodInfo System.Delegate::method_info
+	MethodInfo_t* ___method_info_9;
+	// System.Reflection.MethodInfo System.Delegate::original_method_info
+	MethodInfo_t* ___original_method_info_10;
+	// System.DelegateData System.Delegate::data
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	// System.Boolean System.Delegate::method_is_virtual
+	bool ___method_is_virtual_12;
+};
+// Native definition for P/Invoke marshalling of System.Delegate
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+// Native definition for COM marshalling of System.Delegate
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+
+// Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal
+#pragma pack(push, tp, 8)
+struct GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::m_UserId
+	intptr_t ___m_UserId_1;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal
+#pragma pack(push, tp, 8)
+struct GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::m_UserId
+	intptr_t ___m_UserId_1;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Handle
+struct Handle_t393EE18E39D2D46456615E3178D60F98B2920361  : public RuntimeObject
+{
+	// System.IntPtr Epic.OnlineServices.Handle::<InnerHandle>k__BackingField
+	intptr_t ___U3CInnerHandleU3Ek__BackingField_0;
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal
+#pragma pack(push, tp, 8)
+struct OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6 
+{
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::m_ClientData
+	intptr_t ___m_ClientData_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::m_UserId
+	intptr_t ___m_UserId_1;
+	// System.UInt32 Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::m_AchievementsCount
+	uint32_t ___m_AchievementsCount_2;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::m_AchievementIds
+	intptr_t ___m_AchievementIds_3;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal
+#pragma pack(push, tp, 8)
+struct OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2 
+{
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::m_ClientData
+	intptr_t ___m_ClientData_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::m_UserId
+	intptr_t ___m_UserId_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::m_AchievementId
+	intptr_t ___m_AchievementId_2;
+	// System.Int64 Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::m_UnlockTime
+	int64_t ___m_UnlockTime_3;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal
+#pragma pack(push, tp, 8)
+struct OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::m_ResultCode
+	int32_t ___m_ResultCode_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::m_ClientData
+	intptr_t ___m_ClientData_1;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal
+#pragma pack(push, tp, 8)
+struct OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::m_ResultCode
+	int32_t ___m_ResultCode_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::m_ClientData
+	intptr_t ___m_ClientData_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::m_UserId
+	intptr_t ___m_UserId_2;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal
+#pragma pack(push, tp, 8)
+struct OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4 
+{
+	// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::m_ResultCode
+	int32_t ___m_ResultCode_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::m_ClientData
+	intptr_t ___m_ClientData_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::m_UserId
+	intptr_t ___m_UserId_2;
+	// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::m_AchievementsCount
+	uint32_t ___m_AchievementsCount_3;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.PlayerAchievementInternal
+#pragma pack(push, tp, 8)
+struct PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_AchievementId
+	intptr_t ___m_AchievementId_1;
+	// System.Double Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_Progress
+	double ___m_Progress_2;
+	// System.Int64 Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_UnlockTime
+	int64_t ___m_UnlockTime_3;
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_StatInfoCount
+	int32_t ___m_StatInfoCount_4;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_StatInfo
+	intptr_t ___m_StatInfo_5;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_DisplayName
+	intptr_t ___m_DisplayName_6;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_Description
+	intptr_t ___m_Description_7;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_IconURL
+	intptr_t ___m_IconURL_8;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerAchievementInternal::m_FlavorText
+	intptr_t ___m_FlavorText_9;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.PlayerStatInfoInternal
+#pragma pack(push, tp, 8)
+struct PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.PlayerStatInfoInternal::m_Name
+	intptr_t ___m_Name_1;
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::m_CurrentValue
+	int32_t ___m_CurrentValue_2;
+	// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::m_ThresholdValue
+	int32_t ___m_ThresholdValue_3;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal
+#pragma pack(push, tp, 8)
+struct QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::m_LocalUserId
+	intptr_t ___m_LocalUserId_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::m_EpicUserId_DEPRECATED
+	intptr_t ___m_EpicUserId_DEPRECATED_2;
+	// System.IntPtr Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::m_HiddenAchievementIds_DEPRECATED
+	intptr_t ___m_HiddenAchievementIds_DEPRECATED_3;
+	// System.UInt32 Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::m_HiddenAchievementsCount_DEPRECATED
+	uint32_t ___m_HiddenAchievementsCount_DEPRECATED_4;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal
+#pragma pack(push, tp, 8)
+struct QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::m_TargetUserId
+	intptr_t ___m_TargetUserId_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::m_LocalUserId
+	intptr_t ___m_LocalUserId_2;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.StatThresholdsInternal
+#pragma pack(push, tp, 8)
+struct StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.StatThresholdsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.StatThresholdsInternal::m_Name
+	intptr_t ___m_Name_1;
+	// System.Int32 Epic.OnlineServices.Achievements.StatThresholdsInternal::m_Threshold
+	int32_t ___m_Threshold_2;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal
+#pragma pack(push, tp, 8)
+struct UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::m_UserId
+	intptr_t ___m_UserId_1;
+	// System.IntPtr Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::m_AchievementIds
+	intptr_t ___m_AchievementIds_2;
+	// System.UInt32 Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::m_AchievementsCount
+	uint32_t ___m_AchievementsCount_3;
+};
+#pragma pack(pop, tp)
+
+// Epic.OnlineServices.Achievements.UnlockedAchievementInternal
+#pragma pack(push, tp, 8)
+struct UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095 
+{
+	// System.Int32 Epic.OnlineServices.Achievements.UnlockedAchievementInternal::m_ApiVersion
+	int32_t ___m_ApiVersion_0;
+	// System.IntPtr Epic.OnlineServices.Achievements.UnlockedAchievementInternal::m_AchievementId
+	intptr_t ___m_AchievementId_1;
+	// System.Int64 Epic.OnlineServices.Achievements.UnlockedAchievementInternal::m_UnlockTime
+	int64_t ___m_UnlockTime_2;
+};
+#pragma pack(pop, tp)
+
+// System.Nullable`1<System.DateTimeOffset>
+struct Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___value_1;
+};
+
+// Epic.OnlineServices.EpicAccountId
+struct EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D  : public Handle_t393EE18E39D2D46456615E3178D60F98B2920361
+{
+};
+
+// System.MulticastDelegate
+struct MulticastDelegate_t  : public Delegate_t
+{
+	// System.Delegate[] System.MulticastDelegate::delegates
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates_13;
+};
+// Native definition for P/Invoke marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates_13;
+};
+// Native definition for COM marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates_13;
+};
+
+// Epic.OnlineServices.ProductUserId
+struct ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC  : public Handle_t393EE18E39D2D46456615E3178D60F98B2920361
+{
+};
+
+// System.AsyncCallback
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback
+struct OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal
+struct OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+struct OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 
+{
+	// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::<ClientData>k__BackingField
+	RuntimeObject* ___U3CClientDataU3Ek__BackingField_0;
+	// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::<UserId>k__BackingField
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::<AchievementId>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_2;
+	// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::<UnlockTime>k__BackingField
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_3;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+struct OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_pinvoke
+{
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_2;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_3;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+struct OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_com
+{
+	Il2CppIUnknown* ___U3CClientDataU3Ek__BackingField_0;
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___U3CUserIdU3Ek__BackingField_1;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_2;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_3;
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal
+struct OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback
+struct OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal
+struct OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback
+struct OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal
+struct OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback
+struct OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal
+struct OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276  : public MulticastDelegate_t
+{
+};
+
+// Epic.OnlineServices.Achievements.PlayerAchievement
+struct PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F 
+{
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::<AchievementId>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	// System.Double Epic.OnlineServices.Achievements.PlayerAchievement::<Progress>k__BackingField
+	double ___U3CProgressU3Ek__BackingField_1;
+	// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.PlayerAchievement::<UnlockTime>k__BackingField
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_2;
+	// Epic.OnlineServices.Achievements.PlayerStatInfo[] Epic.OnlineServices.Achievements.PlayerAchievement::<StatInfo>k__BackingField
+	PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___U3CStatInfoU3Ek__BackingField_3;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::<DisplayName>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDisplayNameU3Ek__BackingField_4;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::<Description>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDescriptionU3Ek__BackingField_5;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::<IconURL>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CIconURLU3Ek__BackingField_6;
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::<FlavorText>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_7;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.PlayerAchievement
+struct PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_pinvoke
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	double ___U3CProgressU3Ek__BackingField_1;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_2;
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke* ___U3CStatInfoU3Ek__BackingField_3;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDisplayNameU3Ek__BackingField_4;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDescriptionU3Ek__BackingField_5;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CIconURLU3Ek__BackingField_6;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_7;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.PlayerAchievement
+struct PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_com
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	double ___U3CProgressU3Ek__BackingField_1;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_2;
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com* ___U3CStatInfoU3Ek__BackingField_3;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDisplayNameU3Ek__BackingField_4;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CDescriptionU3Ek__BackingField_5;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CIconURLU3Ek__BackingField_6;
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CFlavorTextU3Ek__BackingField_7;
+};
+
+// Epic.OnlineServices.Achievements.UnlockedAchievement
+struct UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F 
+{
+	// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.UnlockedAchievement::<AchievementId>k__BackingField
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.UnlockedAchievement::<UnlockTime>k__BackingField
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_1;
+};
+// Native definition for P/Invoke marshalling of Epic.OnlineServices.Achievements.UnlockedAchievement
+struct UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_pinvoke
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_1;
+};
+// Native definition for COM marshalling of Epic.OnlineServices.Achievements.UnlockedAchievement
+struct UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_com
+{
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___U3CAchievementIdU3Ek__BackingField_0;
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___U3CUnlockTimeU3Ek__BackingField_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>
+struct Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>
+struct Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F ___value_1;
+};
+
+// System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>
+struct Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314 
+{
+	// System.Boolean System.Nullable`1::hasValue
+	bool ___hasValue_0;
+	// T System.Nullable`1::value
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F ___value_1;
+};
+
+// Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2
+struct OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC  : public MulticastDelegate_t
+{
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Epic.OnlineServices.Achievements.StatThresholds[]
+struct StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9  : public RuntimeArray
+{
+	ALIGN_FIELD (8) StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 m_Items[1];
+
+	inline StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField_0), (void*)NULL);
+	}
+	inline StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField_0), (void*)NULL);
+	}
+};
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Delegate_t* m_Items[1];
+
+	inline Delegate_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Delegate_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// Epic.OnlineServices.Utf8String[]
+struct Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* m_Items[1];
+
+	inline Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// Epic.OnlineServices.Achievements.PlayerStatInfo[]
+struct PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33  : public RuntimeArray
+{
+	ALIGN_FIELD (8) PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 m_Items[1];
+
+	inline PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField_0), (void*)NULL);
+	}
+	inline PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField_0), (void*)NULL);
+	}
+};
+
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_back(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled);
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_cleanup(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke_back(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke_cleanup(PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com_back(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled);
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com_cleanup(PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled);
+
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.Achievements.StatThresholdsInternal,Epic.OnlineServices.Achievements.StatThresholds>(System.IntPtr,TTo[]&,System.UInt32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4_gshared (intptr_t ___from0, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9** ___to1, uint32_t ___arrayLength2, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set<Epic.OnlineServices.Achievements.StatThresholds,Epic.OnlineServices.Achievements.StatThresholdsInternal>(TFrom[]&,System.IntPtr&,System.UInt32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E_gshared (StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9** ___from0, intptr_t* ___to1, uint32_t* ___arrayLength2, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_gshared_inline (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_gshared (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_gshared_inline (Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_gshared_inline (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543_gshared (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_gshared_inline (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32_gshared (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<System.Object>(System.IntPtr,TTo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_TisRuntimeObject_mF7A5C96CB2B7768462AAD83EDFF6153F9F211A4D_gshared (intptr_t ___from0, RuntimeObject** ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<System.Object>(System.IntPtr,TTo[]&,System.UInt32,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_TisRuntimeObject_mD9382EA24E64967D3DFA6099B335F409380D4BF6_gshared (intptr_t ___from0, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** ___to1, uint32_t ___arrayLength2, bool ___isArrayItemAllocated3, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set<System.Object>(T[],System.IntPtr&,System.Boolean,System.UInt32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_TisRuntimeObject_mA0871322A9B472A10425A1FEE597F705820AAD36_gshared (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___from0, intptr_t* ___to1, bool ___isArrayItemAllocated2, uint32_t* ___arrayLength3, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_gshared_inline (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_gshared (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_gshared_inline (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_gshared (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* __this, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<System.Int32Enum>::.ctor(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Nullable_1__ctor_m5100B58428BDAD8C79F3D8576B0C2E1D4F3924EB_gshared (Nullable_1_t163D49A1147F217B7BD43BE8ACC8A5CC6B846D14* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_gshared_inline (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_gshared (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_gshared_inline (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_gshared (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_gshared_inline (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_gshared (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.Achievements.PlayerStatInfoInternal,Epic.OnlineServices.Achievements.PlayerStatInfo>(System.IntPtr,TTo[]&,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B_gshared (intptr_t ___from0, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33** ___to1, int32_t ___arrayLength2, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set<Epic.OnlineServices.Achievements.PlayerStatInfo,Epic.OnlineServices.Achievements.PlayerStatInfoInternal>(TFrom[]&,System.IntPtr&,System.Int32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75_gshared (PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33** ___from0, intptr_t* ___to1, int32_t* ___arrayLength2, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_gshared_inline (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_gshared (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_gshared_inline (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_gshared (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_gshared_inline (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_gshared (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_gshared_inline (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_gshared (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_gshared_inline (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_gshared (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_gshared_inline (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_gshared (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>::get_HasValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_gshared_inline (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* __this, const RuntimeMethod* method) ;
+// T System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_gshared (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* __this, const RuntimeMethod* method) ;
+
+// System.Void Epic.OnlineServices.Helper::Get(System.IntPtr,Epic.OnlineServices.Utf8String&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C (intptr_t ___from0, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE** ___to1, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_AchievementId_m15E101B804C9F4D3286A7AD2590DE771FF5E5A0C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set(Epic.OnlineServices.Utf8String,System.IntPtr&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53 (Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___from0, intptr_t* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedDisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDisplayName_m26CE1DE7408154AB1C03BAC57D57D95EAE6ABE4A (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedDisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedDescription()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDescription_mFE0A2CE290ED1CA0D53D95B133679B11D48CCAE0 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedDescription(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedDisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDisplayName_m1EBAD1A31316BD60C4EC7187180F3950077ED7D9 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedDisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedDescription()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDescription_m094EE8EFFE74A8A2383277AD1F1A2D6AEA264DFE (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedDescription(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_FlavorText()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_FlavorText_mDB176EFE169CDA5BE0613E62BD87A1F3472FB61E (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedIconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedIconURL_m3A222F9D6A9FA7A9223E6B2E0E8254A10F2C6D29 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedIconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedIconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedIconURL_mC9CBD8186B3296565826562F66293BF8ED97078C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedIconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get(System.Int32,System.Boolean&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_m380CB3F51D40DF06AFE3B6A7C1B03B53FC81294F (int32_t ___from0, bool* ___to1, const RuntimeMethod* method) ;
+// System.Boolean Epic.OnlineServices.Achievements.DefinitionV2Internal::get_IsHidden()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefinitionV2Internal_get_IsHidden_m5733A3054533FE8C463656A7FCEC07D3B1A42D35 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set(System.Boolean,System.Int32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_m8179B1420BAC2B804847A7D3343D987C96CCB452 (bool ___from0, int32_t* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_IsHidden(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.Achievements.StatThresholdsInternal,Epic.OnlineServices.Achievements.StatThresholds>(System.IntPtr,TTo[]&,System.UInt32)
+inline void Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4 (intptr_t ___from0, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9** ___to1, uint32_t ___arrayLength2, const RuntimeMethod* method)
+{
+	((  void (*) (intptr_t, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9**, uint32_t, const RuntimeMethod*))Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4_gshared)(___from0, ___to1, ___arrayLength2, method);
+}
+// Epic.OnlineServices.Achievements.StatThresholds[] Epic.OnlineServices.Achievements.DefinitionV2Internal::get_StatThresholds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* DefinitionV2Internal_get_StatThresholds_m39652DCD35BFF21913914878ACBC999F45FABDF4 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set<Epic.OnlineServices.Achievements.StatThresholds,Epic.OnlineServices.Achievements.StatThresholdsInternal>(TFrom[]&,System.IntPtr&,System.UInt32&)
+inline void Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E (StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9** ___from0, intptr_t* ___to1, uint32_t* ___arrayLength2, const RuntimeMethod* method)
+{
+	((  void (*) (StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9**, intptr_t*, uint32_t*, const RuntimeMethod*))Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E_gshared)(___from0, ___to1, ___arrayLength2, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_StatThresholds(Epic.OnlineServices.Achievements.StatThresholds[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_AchievementId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_AchievementId_mD0B9EA881CF11FAD1F9310BAC8672854DAAC4A8B_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_UnlockedDisplayName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedDisplayName_mC9E1BBAE1BD8E59288BA0CBFEAEED654C7C04646_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_UnlockedDescription()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedDescription_m6FA3FEF24675AC1EEB9136A00FBD078FC4E05C7D_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_LockedDisplayName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedDisplayName_m7F3DEC2132EA51E4F851E45F001EF8EB5CEE729D_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_LockedDescription()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedDescription_mBBD0BEA57D139DCBF775241CF0E7EEB1D6536037_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_FlavorText()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_FlavorText_m031BC1729C1BF3FA1EC518BFD8AC92AC5EE3F006_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_UnlockedIconURL()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedIconURL_mF9F01AE67C16E346671DA1525F4733F54AC5F7EF_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2::get_LockedIconURL()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedIconURL_m5C043E7C06DFE56932F068B80004AD325CFE4260_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// System.Boolean Epic.OnlineServices.Achievements.DefinitionV2::get_IsHidden()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DefinitionV2_get_IsHidden_m312496650ADFF2155564A4A61BC81D4A8951EEE1_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Achievements.StatThresholds[] Epic.OnlineServices.Achievements.DefinitionV2::get_StatThresholds()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* DefinitionV2_get_StatThresholds_m7092E4CA5C4926BE6D7FE99726EB4C189AF967EB_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Set(Epic.OnlineServices.Achievements.DefinitionV2&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Set_mE8163FED560B0DBDF0812E71BDB16FAD0BEF9F82 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_inline (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C*, const RuntimeMethod*))Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>::get_Value()
+inline DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3 (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* __this, const RuntimeMethod* method)
+{
+	return ((  DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC (*) (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C*, const RuntimeMethod*))Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Set_m6AD24ECE1DD44C28476B291F88AF6930F9B91847 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Dispose(System.IntPtr&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4 (intptr_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Dispose_mCA90D62BA145D79A641B85BC4D1FE4D8C35CC2A1 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2::Set(Epic.OnlineServices.Achievements.DefinitionV2Internal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2_Set_mD417C82EE99F2899066168AB7F28EAA7A9657715 (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Get(Epic.OnlineServices.Achievements.DefinitionV2&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Get_mF3B2F28EE575A6AECBABE6122434721EA54E5023 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___output0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Set_mA06E3F15510851F1B81C371528E4F0379E45097C (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_inline (Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756*, const RuntimeMethod*))Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_gshared_inline)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Set_m0B08CCD4944E61D8E3999395BC5B0651BA537AE1 (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Dispose_mE6F9EF742EB02EAF05183AFE76FDF978D8A18618 (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_inline (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptions_set_UserId_m9F8FFDF73E8201436A309853CC41847D1403B6D4_inline (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set(Epic.OnlineServices.Handle,System.IntPtr&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F (Handle_t393EE18E39D2D46456615E3178D60F98B2920361* ___from0, intptr_t* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Set_m294B710957A2A173604CA094D8A0E933FF523023 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_inline (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3*, const RuntimeMethod*))Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>::get_Value()
+inline GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543 (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* __this, const RuntimeMethod* method)
+{
+	return ((  GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 (*) (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3*, const RuntimeMethod*))Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Set_m08DC3DFCC9F856C8FB87C661D1A1A7D4C2922F04 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Dispose_m234421AA3F01DEA24BE643F0B0DDDC852B44237E (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_inline (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptions_set_UserId_mB2F5D307BAD2CACF1F4BD14CBFFDCA92DDF12AD9_inline (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Set_m23E9B9DCD301842F17CB69E1F7CF2ECDD4FDE5A0 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_inline (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486*, const RuntimeMethod*))Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>::get_Value()
+inline GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32 (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* __this, const RuntimeMethod* method)
+{
+	return ((  GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D (*) (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486*, const RuntimeMethod*))Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Set_m47F35FB01E2BB70BFBA2F6469F3D889C7459903C (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Dispose_m5B449537CBF421CD0B34C4A7BA9522E04BCC8936 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_ClientData()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_ClientData(System.Object)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_AchievementIds()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackInfo_GetResultCode_m010177C194E43F2B0105D5A9C76DCA3C2CDB9ADD (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInfoInternal_get_ClientData_m9C1531358B5DF31A86BDD02DDA9A740E3E2D1567 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfoInternal_get_UserId_m02ADCF5A033BB666F6944812240C023D4730A4C6 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_AchievementIds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfoInternal_get_AchievementIds_m32729BB319A9D06FFE2B940F5997B6A485C6D52F (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_Set_m2E392CE38E646A5D30B8397AB0F5B1CE39E4FC0E (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get(System.IntPtr,System.Object&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF (intptr_t ___from0, RuntimeObject** ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set(System.Object,System.IntPtr&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54 (RuntimeObject* ___from0, intptr_t* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackInfoInternal_get_ClientDataAddress_m1B1006DBB33B5AF56687BCE913CEACE0BD413A9A_inline (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.ProductUserId>(System.IntPtr,TTo&)
+inline void Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA (intptr_t ___from0, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC** ___to1, const RuntimeMethod* method)
+{
+	((  void (*) (intptr_t, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC**, const RuntimeMethod*))Helper_Get_TisRuntimeObject_mF7A5C96CB2B7768462AAD83EDFF6153F9F211A4D_gshared)(___from0, ___to1, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.Utf8String>(System.IntPtr,TTo[]&,System.UInt32,System.Boolean)
+inline void Helper_Get_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m384CBC5C7CF545FED32B8743CB05323061D2C863 (intptr_t ___from0, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3** ___to1, uint32_t ___arrayLength2, bool ___isArrayItemAllocated3, const RuntimeMethod* method)
+{
+	((  void (*) (intptr_t, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3**, uint32_t, bool, const RuntimeMethod*))Helper_Get_TisRuntimeObject_mD9382EA24E64967D3DFA6099B335F409380D4BF6_gshared)(___from0, ___to1, ___arrayLength2, ___isArrayItemAllocated3, method);
+}
+// System.Void Epic.OnlineServices.Helper::Set<Epic.OnlineServices.Utf8String>(T[],System.IntPtr&,System.Boolean,System.UInt32&)
+inline void Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F (Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___from0, intptr_t* ___to1, bool ___isArrayItemAllocated2, uint32_t* ___arrayLength3, const RuntimeMethod* method)
+{
+	((  void (*) (Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3*, intptr_t*, bool, uint32_t*, const RuntimeMethod*))Helper_Set_TisRuntimeObject_mA0871322A9B472A10425A1FEE597F705820AAD36_gshared)(___from0, ___to1, ___isArrayItemAllocated2, ___arrayLength3, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Set_m9D560E8BFF7ABDB40FC8A28BEE2F8928384D556C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_inline (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2*, const RuntimeMethod*))Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>::get_Value()
+inline OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* __this, const RuntimeMethod* method)
+{
+	return ((  OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 (*) (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2*, const RuntimeMethod*))Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Set_m3687C4E18275B1077C6796313471F780B6F2B7AF (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Dispose_m66E80806EC6EFF3E52914DDBA00CC1B538AF57B4 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Get_m1B0B667788A4D592FEBCFF4B8B6B49CAE1947F5C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___output0, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_ClientData()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_ClientData(System.Object)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_AchievementId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_UnlockTime()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackV2Info_GetResultCode_m5D48304648FCA512AB6579901DB2554EFA36805B (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientData_mDF438B528196ECB8A81FEE5D805BE2F5E6A67249 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2InfoInternal_get_UserId_m39C99761BB0F40227E70CE9CA81ACD90FFD8A5CD (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2InfoInternal_get_AchievementId_m995412532DE74251201F9B3DE606A416385D87DF (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2InfoInternal_get_UnlockTime_m0235C7ED5610409136CFD6AD8EF4C608CCC57D42 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_Set_mFB8D3D0F88D14CD6848739117537870620098166 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_ClientDataAddress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientDataAddress_m4F854EEF88345B5B22AC9B50A19F3C762A94188A_inline (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get(System.Int64,System.Nullable`1<System.DateTimeOffset>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Get_m92B3BC2A3B596E05BD019A01272AA5318BBA6456 (int64_t ___from0, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Set(System.Nullable`1<System.DateTimeOffset>,System.Int64&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Helper_Set_m98F54AEA86421F472116A16A1B20A00B86EE7E22 (Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___from0, int64_t* ___to1, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Set_m7FB2961455A2165CD03D42AF1D474091B8FE4424 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_inline (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D*, const RuntimeMethod*))Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>::get_Value()
+inline OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* __this, const RuntimeMethod* method)
+{
+	return ((  OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 (*) (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D*, const RuntimeMethod*))Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Set_mA2289268E5500AE20CE4B01A4DA6D7D0C68E6D35 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Dispose_m55D04FD341C25030639C0ED65E548DFE0CCB00D9 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Get(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Get_m8D2286C124D1081EA08975D52D8B57EA447F1378 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::get_ClientData()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.Void System.Nullable`1<Epic.OnlineServices.Result>::.ctor(T)
+inline void Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B (Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	((  void (*) (Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10*, int32_t, const RuntimeMethod*))Nullable_1__ctor_m5100B58428BDAD8C79F3D8576B0C2E1D4F3924EB_gshared)(__this, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryDefinitionsCompleteCallbackInfo_GetResultCode_mEAA124AD5CEE5ED9EA7C284DE85602C3774AD455 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientData_mB405AA03E262D2DF917C227D708E523543B76AD6 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_Set_mF892E10FC7A1FBD0A9784C7F64618FD86F0BB6F3 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.IntPtr Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientDataAddress_mD6F0CBA135CB5D6EFBF5D0710909A3F4480F05CD_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m797E6F3E4D6C485C9085D6CE4143D1D837CACB91 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_inline (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4*, const RuntimeMethod*))Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>::get_Value()
+inline OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* __this, const RuntimeMethod* method)
+{
+	return ((  OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 (*) (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4*, const RuntimeMethod*))Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m8B39ADF88C174858D2588CA28D481D88BC9D63EE (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Dispose_m178D4CD81EF5D543FAB86C8C9AB21B869635C3D8 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Get_m7FBB606D06EE13B121DB8B0471D7A10B74F556D7 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_ClientData()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryPlayerAchievementsCompleteCallbackInfo_GetResultCode_m3D64246BB826A9EB45DEE178DD24373BB1FC0B0B (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientData_m4B51025C42A1017BDCD6BD7B6B4BBE81A06C41DB (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_UserId_m0A3159186B581E485895DCF9AF8D5F53AB8F7CE1 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_Set_m223B4FAAA520095A9F179F1F3A523EAA102EB0D9 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.IntPtr Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m4B29682D9E1486C9F7D9B2F5072D0F5DC8BF6223_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_m58503DA8C1AC42236EAFF8242BF8F186CC3B9D8D (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_inline (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871*, const RuntimeMethod*))Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>::get_Value()
+inline OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722 (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* __this, const RuntimeMethod* method)
+{
+	return ((  OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 (*) (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871*, const RuntimeMethod*))Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_mAA060FDE7E9D80AC338E8DBD21270B9FE87E24DE (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Dispose_m7F946F7240EB0F25709132D003FEB7CDE60CB898 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Get_mA0C12ECED5B4B9CF42E96ADD0CA90C905B7865AA (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_ClientData()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_AchievementsCount()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_AchievementsCount(System.UInt32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, uint32_t ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnUnlockAchievementsCompleteCallbackInfo_GetResultCode_mD42BC5F6E8E4C95E2A3D684B8075AEC633A6FA5C (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// System.Object Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientData_m57BCD7622EAA384937F7271F7047663CC939A482 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfoInternal_get_UserId_mC61F578D0CB888C1E81AA9D5E26965AFE5F1869D (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_AchievementsCount()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_Set_m398AA919405DB3501FE3D17BBD31693C6488CCF6 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, RuntimeObject* ___value0, const RuntimeMethod* method) ;
+// System.IntPtr Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m79F530E181AF814ECF577F86CF7DFB3BC31B1A17_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_AchievementsCount(System.UInt32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, uint32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mDDDC8A5EBCDFA95B329266FA48FBA07436C48778 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_inline (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C*, const RuntimeMethod*))Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>::get_Value()
+inline OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* __this, const RuntimeMethod* method)
+{
+	return ((  OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 (*) (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C*, const RuntimeMethod*))Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mF06BE199CBBE3F2E46CCC4DE180029E5152D9369 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Dispose_m7DA01990C68982F715367F749DDC58D5D3D075D1 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Get_mD033CB15A7B8C3CEA4E425A825615D27D152493F (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_AchievementId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Double Epic.OnlineServices.Achievements.PlayerAchievement::get_Progress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_Progress(System.Double)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, double ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.PlayerAchievement::get_UnlockTime()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Achievements.PlayerStatInfo[] Epic.OnlineServices.Achievements.PlayerAchievement::get_StatInfo()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_StatInfo(Epic.OnlineServices.Achievements.PlayerStatInfo[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_DisplayName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_DisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_Description()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_Description(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_IconURL()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_IconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_FlavorText()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_AchievementId_mC95CB3B1C3C213A88F4B30B01C9CEDDC2EC1BAB7 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// System.Double Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_Progress()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE_inline (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievementInternal_get_UnlockTime_mA4834C5489D09DCE3224E14B98D74BED571FFB27 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Achievements.PlayerStatInfo[] Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_StatInfo()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievementInternal_get_StatInfo_m9CC41D3DAA88C48402FA667F171977DABA737E5D (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_DisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_DisplayName_m0C327E7C796B464CF2CC0A3CAF1A25900E24EF1D (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_Description()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_Description_mC4F51C6049326602B7ABD44E859E949212BC1609 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_IconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_IconURL_mE74C71E0A7A577AFD1AC5D291AA742A149AD81E2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_FlavorText()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_FlavorText_m59A42F3527C8AAE02414F2243B6ADA483DFB8F65 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::Set(Epic.OnlineServices.Achievements.PlayerAchievementInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_Set_mDA9A34331647CA8959FB206C293DF564A35B884D (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_Progress(System.Double)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_inline (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, double ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Helper::Get<Epic.OnlineServices.Achievements.PlayerStatInfoInternal,Epic.OnlineServices.Achievements.PlayerStatInfo>(System.IntPtr,TTo[]&,System.Int32)
+inline void Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B (intptr_t ___from0, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33** ___to1, int32_t ___arrayLength2, const RuntimeMethod* method)
+{
+	((  void (*) (intptr_t, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33**, int32_t, const RuntimeMethod*))Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B_gshared)(___from0, ___to1, ___arrayLength2, method);
+}
+// System.Void Epic.OnlineServices.Helper::Set<Epic.OnlineServices.Achievements.PlayerStatInfo,Epic.OnlineServices.Achievements.PlayerStatInfoInternal>(TFrom[]&,System.IntPtr&,System.Int32&)
+inline void Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75 (PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33** ___from0, intptr_t* ___to1, int32_t* ___arrayLength2, const RuntimeMethod* method)
+{
+	((  void (*) (PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33**, intptr_t*, int32_t*, const RuntimeMethod*))Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75_gshared)(___from0, ___to1, ___arrayLength2, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_StatInfo(Epic.OnlineServices.Achievements.PlayerStatInfo[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_DisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_Description(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_IconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Set(Epic.OnlineServices.Achievements.PlayerAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Set_m18D1266C388765ED6185172F75B80C749FCA9BA9 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_inline (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B*, const RuntimeMethod*))Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>::get_Value()
+inline PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F (*) (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B*, const RuntimeMethod*))Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Set_mE2E56612029C1F5E1ACDA24987D3AD67105F9467 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Dispose_mCEB3D0DBD3998438F8FFB8CE558437035EB0B2B2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Get(Epic.OnlineServices.Achievements.PlayerAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Get_m4D7FF3D7F1E48A209D9BE5DF88D0F1F5DC83F8A2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerStatInfo::get_Name()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::get_CurrentValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_CurrentValue(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::get_ThresholdValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_ThresholdValue(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfoInternal_get_Name_mBDA8E6EFF3A6AC6EE7A5A50AD0AED00FBEDE0292 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_CurrentValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_ThresholdValue()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::Set(Epic.OnlineServices.Achievements.PlayerStatInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfo_Set_m18D5B79551B6EDE0097A939968DDAE2FB5B5467A (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_CurrentValue(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_ThresholdValue(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Set(Epic.OnlineServices.Achievements.PlayerStatInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Set_m75F4EA03592EBA2BBCB1D9818A4A22B34667ECCB (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_inline (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503*, const RuntimeMethod*))Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>::get_Value()
+inline PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492 (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 (*) (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503*, const RuntimeMethod*))Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Set_mFB20AE35B1B7A082D5563656FA94D6779B25065B (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Dispose_m87C05F705D366B574816075A149BE187094A9725 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Get(Epic.OnlineServices.Achievements.PlayerStatInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Get_m556706D1827B5BE9C5CF3B5C290FC96AA6163383 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_LocalUserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_LocalUserId_m2C7D92EDBA277FAD268121E5D5295DA3E3087110_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.EpicAccountId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_EpicUserId_DEPRECATED()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_EpicUserId_DEPRECATED(Epic.OnlineServices.EpicAccountId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_EpicUserId_DEPRECATED_mF662C4391D3C7989F5178890E80100C53D1667F3_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_HiddenAchievementIds_DEPRECATED()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_HiddenAchievementIds_DEPRECATED(Epic.OnlineServices.Utf8String[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_HiddenAchievementIds_DEPRECATED_mA298B4507CB8F12346DCA0D05D8D23B92BF14F2F_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_EpicUserId_DEPRECATED(Epic.OnlineServices.EpicAccountId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_HiddenAchievementIds_DEPRECATED(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Set(Epic.OnlineServices.Achievements.QueryDefinitionsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Set_m1D5B2F6E8F996C34C11683AD6B4FC00EFC03A882 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_inline (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58*, const RuntimeMethod*))Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>::get_Value()
+inline QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* __this, const RuntimeMethod* method)
+{
+	return ((  QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 (*) (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58*, const RuntimeMethod*))Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Set_m7B997FE533068CD3CA9DD92516EA1A94911D34A3 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Dispose_m7E9A7EE91D718C2AF77077B7DD3DC8E0A21D9AB6 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::get_TargetUserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::set_TargetUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_TargetUserId_mACDD43D28E059034847A0C2C870F221697BA6A6B_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::get_LocalUserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_LocalUserId_m432BFCA7AE23C3B6FA9BCCE3A74FB1F26E1779BA_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::set_TargetUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Set(Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Set_m93A869368C0494D0109ABEBAD6D5DF2322698ACD (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_inline (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245*, const RuntimeMethod*))Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>::get_Value()
+inline QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6 (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* __this, const RuntimeMethod* method)
+{
+	return ((  QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 (*) (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245*, const RuntimeMethod*))Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Set_m12B945E2DBFF78E40DCB279DA721C520103DA201 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Dispose_mC42784F13B6005F8AAD04E427DFCD72A190B1C86 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.StatThresholds::get_Name()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.StatThresholds::get_Threshold()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::set_Threshold(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.StatThresholdsInternal::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholdsInternal_get_Name_mDCC2D69AB250AB2DC0BB5DCBFCF67FD8FCCD73E7 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) ;
+// System.Int32 Epic.OnlineServices.Achievements.StatThresholdsInternal::get_Threshold()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530_inline (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::Set(Epic.OnlineServices.Achievements.StatThresholdsInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholds_Set_m82446AFE8F91336A49410FFDAC0499FB1A41EB6A (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::set_Threshold(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_inline (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Set(Epic.OnlineServices.Achievements.StatThresholds&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Set_m67A21E38108ADB9A594963E3F0D34E47251040F5 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>::get_HasValue()
+inline bool Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_inline (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012*, const RuntimeMethod*))Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>::get_Value()
+inline StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498 (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* __this, const RuntimeMethod* method)
+{
+	return ((  StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 (*) (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012*, const RuntimeMethod*))Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Set_m7C0A398BCCE5AAE4FD2C6F7FAB6E130FB5893D11 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Dispose_m7564B8203594A4046CAC5E720E8F74837DCE99A4 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Get(Epic.OnlineServices.Achievements.StatThresholds&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Get_m0AAE5FD3AF548645785A4686A3A83C41D17A7752 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___output0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.UnlockAchievementsOptions::get_UserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_UserId_m3BA20E60B19B7F115661529E8C8CEEFA79D4FCC9_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.UnlockAchievementsOptions::get_AchievementIds()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptions::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_AchievementIds_m5025AEC13FD5FB3BA2741A0CD79F5FD835AF510A_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Set(Epic.OnlineServices.Achievements.UnlockAchievementsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Set_m01462EEC5719928AA5BEB235EDDB85889CF91A30 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_inline (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724*, const RuntimeMethod*))Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>::get_Value()
+inline UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* __this, const RuntimeMethod* method)
+{
+	return ((  UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 (*) (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724*, const RuntimeMethod*))Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Set_m609AEE71B0C2370C1BA6A5160BEC228076700310 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Dispose_mEE67B07BDDB9AF2B3F3E2BD61FF47CED674A339F (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.UnlockedAchievement::get_AchievementId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.UnlockedAchievement::get_UnlockTime()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.UnlockedAchievementInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievementInternal_get_AchievementId_mF1BAC7C3C5695D685BF2B65512993A2C5998D349 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) ;
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.UnlockedAchievementInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievementInternal_get_UnlockTime_m5FCFE4A9CC19A932FE8C0D37F8217E38BA614F6B (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::Set(Epic.OnlineServices.Achievements.UnlockedAchievementInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievement_Set_m2D520F1F922C1D07D29D31347FEBF949448AE07E (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Set(Epic.OnlineServices.Achievements.UnlockedAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Set_m7A3DADA3D4429745358CBF4519C51515224C9B46 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___other0, const RuntimeMethod* method) ;
+// System.Boolean System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>::get_HasValue()
+inline bool Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_inline (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314*, const RuntimeMethod*))Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_gshared_inline)(__this, method);
+}
+// T System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>::get_Value()
+inline UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185 (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* __this, const RuntimeMethod* method)
+{
+	return ((  UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F (*) (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314*, const RuntimeMethod*))Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_gshared)(__this, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Set_m07371D2901E4C2C69F639C2F9B8699C23188F723 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* ___other0, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Dispose_mAF1B3F731FF8456969D1D5E11CC460EE44634C01 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) ;
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Get(Epic.OnlineServices.Achievements.UnlockedAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Get_m88156DF9BD5AF086CE027BCEC1F5D2A39BC8D408 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___output0, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_AchievementId_m15E101B804C9F4D3286A7AD2590DE771FF5E5A0C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_AchievementId, out value);
+		intptr_t L_0 = __this->___m_AchievementId_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_AchievementId_m15E101B804C9F4D3286A7AD2590DE771FF5E5A0C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_AchievementId_m15E101B804C9F4D3286A7AD2590DE771FF5E5A0C(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementId);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedDisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDisplayName_m26CE1DE7408154AB1C03BAC57D57D95EAE6ABE4A (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_UnlockedDisplayName, out value);
+		intptr_t L_0 = __this->___m_UnlockedDisplayName_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDisplayName_m26CE1DE7408154AB1C03BAC57D57D95EAE6ABE4A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_UnlockedDisplayName_m26CE1DE7408154AB1C03BAC57D57D95EAE6ABE4A(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedDisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockedDisplayName);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UnlockedDisplayName_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedDescription()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDescription_mFE0A2CE290ED1CA0D53D95B133679B11D48CCAE0 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_UnlockedDescription, out value);
+		intptr_t L_0 = __this->___m_UnlockedDescription_3;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedDescription_mFE0A2CE290ED1CA0D53D95B133679B11D48CCAE0_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_UnlockedDescription_mFE0A2CE290ED1CA0D53D95B133679B11D48CCAE0(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedDescription(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockedDescription);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UnlockedDescription_3);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedDisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDisplayName_m1EBAD1A31316BD60C4EC7187180F3950077ED7D9 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_LockedDisplayName, out value);
+		intptr_t L_0 = __this->___m_LockedDisplayName_4;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDisplayName_m1EBAD1A31316BD60C4EC7187180F3950077ED7D9_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_LockedDisplayName_m1EBAD1A31316BD60C4EC7187180F3950077ED7D9(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedDisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_LockedDisplayName);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_LockedDisplayName_4);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedDescription()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDescription_m094EE8EFFE74A8A2383277AD1F1A2D6AEA264DFE (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_LockedDescription, out value);
+		intptr_t L_0 = __this->___m_LockedDescription_5;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedDescription_m094EE8EFFE74A8A2383277AD1F1A2D6AEA264DFE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_LockedDescription_m094EE8EFFE74A8A2383277AD1F1A2D6AEA264DFE(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedDescription(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_LockedDescription);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_LockedDescription_5);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_FlavorText()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_FlavorText_mDB176EFE169CDA5BE0613E62BD87A1F3472FB61E (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_FlavorText, out value);
+		intptr_t L_0 = __this->___m_FlavorText_6;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_FlavorText_mDB176EFE169CDA5BE0613E62BD87A1F3472FB61E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_FlavorText_mDB176EFE169CDA5BE0613E62BD87A1F3472FB61E(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_FlavorText);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_FlavorText_6);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_UnlockedIconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedIconURL_m3A222F9D6A9FA7A9223E6B2E0E8254A10F2C6D29 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_UnlockedIconURL, out value);
+		intptr_t L_0 = __this->___m_UnlockedIconURL_7;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_UnlockedIconURL_m3A222F9D6A9FA7A9223E6B2E0E8254A10F2C6D29_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_UnlockedIconURL_m3A222F9D6A9FA7A9223E6B2E0E8254A10F2C6D29(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_UnlockedIconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockedIconURL);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UnlockedIconURL_7);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.DefinitionV2Internal::get_LockedIconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedIconURL_mC9CBD8186B3296565826562F66293BF8ED97078C (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_LockedIconURL, out value);
+		intptr_t L_0 = __this->___m_LockedIconURL_8;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2Internal_get_LockedIconURL_mC9CBD8186B3296565826562F66293BF8ED97078C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = DefinitionV2Internal_get_LockedIconURL_mC9CBD8186B3296565826562F66293BF8ED97078C(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_LockedIconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_LockedIconURL);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_LockedIconURL_8);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755(_thisAdjusted, ___value0, method);
+}
+// System.Boolean Epic.OnlineServices.Achievements.DefinitionV2Internal::get_IsHidden()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefinitionV2Internal_get_IsHidden_m5733A3054533FE8C463656A7FCEC07D3B1A42D35 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		// Helper.Get(m_IsHidden, out value);
+		int32_t L_0 = __this->___m_IsHidden_9;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m380CB3F51D40DF06AFE3B6A7C1B03B53FC81294F(L_0, (&V_0), NULL);
+		// return value;
+		bool L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  bool DefinitionV2Internal_get_IsHidden_m5733A3054533FE8C463656A7FCEC07D3B1A42D35_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = DefinitionV2Internal_get_IsHidden_m5733A3054533FE8C463656A7FCEC07D3B1A42D35(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_IsHidden(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_IsHidden);
+		bool L_0 = ___value0;
+		int32_t* L_1 = (&__this->___m_IsHidden_9);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m8179B1420BAC2B804847A7D3343D987C96CCB452(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92_AdjustorThunk (RuntimeObject* __this, bool ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Achievements.StatThresholds[] Epic.OnlineServices.Achievements.DefinitionV2Internal::get_StatThresholds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* DefinitionV2Internal_get_StatThresholds_m39652DCD35BFF21913914878ACBC999F45FABDF4 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* V_0 = NULL;
+	{
+		// Helper.Get<StatThresholdsInternal, StatThresholds>(m_StatThresholds, out value, m_StatThresholdsCount);
+		intptr_t L_0 = __this->___m_StatThresholds_11;
+		uint32_t L_1 = __this->___m_StatThresholdsCount_10;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4(L_0, (&V_0), L_1, Helper_Get_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_m54EE9C840EFE5C6B5F615DDB30E92C62D22834A4_RuntimeMethod_var);
+		// return value;
+		StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* DefinitionV2Internal_get_StatThresholds_m39652DCD35BFF21913914878ACBC999F45FABDF4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* _returnValue;
+	_returnValue = DefinitionV2Internal_get_StatThresholds_m39652DCD35BFF21913914878ACBC999F45FABDF4(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::set_StatThresholds(Epic.OnlineServices.Achievements.StatThresholds[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set<StatThresholds, StatThresholdsInternal>(ref value, ref m_StatThresholds, out m_StatThresholdsCount);
+		intptr_t* L_0 = (&__this->___m_StatThresholds_11);
+		uint32_t* L_1 = (&__this->___m_StatThresholdsCount_10);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E((&___value0), L_0, L_1, Helper_Set_TisStatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_TisStatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82_m08763F1BDC98265F23B6E1AF6893CF3B69E4DB5E_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB_AdjustorThunk (RuntimeObject* __this, StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* ___value0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Set(Epic.OnlineServices.Achievements.DefinitionV2&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Set_mE8163FED560B0DBDF0812E71BDB16FAD0BEF9F82 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.Definitionv2ApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// AchievementId = other.AchievementId;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = DefinitionV2_get_AchievementId_mD0B9EA881CF11FAD1F9310BAC8672854DAAC4A8B_inline(L_0, NULL);
+		DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C(__this, L_1, NULL);
+		// UnlockedDisplayName = other.UnlockedDisplayName;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_2 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_3;
+		L_3 = DefinitionV2_get_UnlockedDisplayName_mC9E1BBAE1BD8E59288BA0CBFEAEED654C7C04646_inline(L_2, NULL);
+		DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C(__this, L_3, NULL);
+		// UnlockedDescription = other.UnlockedDescription;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_4 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_5;
+		L_5 = DefinitionV2_get_UnlockedDescription_m6FA3FEF24675AC1EEB9136A00FBD078FC4E05C7D_inline(L_4, NULL);
+		DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731(__this, L_5, NULL);
+		// LockedDisplayName = other.LockedDisplayName;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_6 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_7;
+		L_7 = DefinitionV2_get_LockedDisplayName_m7F3DEC2132EA51E4F851E45F001EF8EB5CEE729D_inline(L_6, NULL);
+		DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182(__this, L_7, NULL);
+		// LockedDescription = other.LockedDescription;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_8 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_9;
+		L_9 = DefinitionV2_get_LockedDescription_mBBD0BEA57D139DCBF775241CF0E7EEB1D6536037_inline(L_8, NULL);
+		DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D(__this, L_9, NULL);
+		// FlavorText = other.FlavorText;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_10 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_11;
+		L_11 = DefinitionV2_get_FlavorText_m031BC1729C1BF3FA1EC518BFD8AC92AC5EE3F006_inline(L_10, NULL);
+		DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883(__this, L_11, NULL);
+		// UnlockedIconURL = other.UnlockedIconURL;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_12 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_13;
+		L_13 = DefinitionV2_get_UnlockedIconURL_mF9F01AE67C16E346671DA1525F4733F54AC5F7EF_inline(L_12, NULL);
+		DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10(__this, L_13, NULL);
+		// LockedIconURL = other.LockedIconURL;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_14 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_15;
+		L_15 = DefinitionV2_get_LockedIconURL_m5C043E7C06DFE56932F068B80004AD325CFE4260_inline(L_14, NULL);
+		DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755(__this, L_15, NULL);
+		// IsHidden = other.IsHidden;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_16 = ___other0;
+		bool L_17;
+		L_17 = DefinitionV2_get_IsHidden_m312496650ADFF2155564A4A61BC81D4A8951EEE1_inline(L_16, NULL);
+		DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92(__this, L_17, NULL);
+		// StatThresholds = other.StatThresholds;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_18 = ___other0;
+		StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* L_19;
+		L_19 = DefinitionV2_get_StatThresholds_m7092E4CA5C4926BE6D7FE99726EB4C189AF967EB_inline(L_18, NULL);
+		DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB(__this, L_19, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_Set_mE8163FED560B0DBDF0812E71BDB16FAD0BEF9F82_AdjustorThunk (RuntimeObject* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___other0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_Set_mE8163FED560B0DBDF0812E71BDB16FAD0BEF9F82(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.DefinitionV2>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Set_m6AD24ECE1DD44C28476B291F88AF6930F9B91847 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_inline(L_0, Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.Definitionv2ApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// AchievementId = other.Value.AchievementId;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_2 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_3;
+		L_3 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_2, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_3;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_4;
+		L_4 = DefinitionV2_get_AchievementId_mD0B9EA881CF11FAD1F9310BAC8672854DAAC4A8B_inline((&V_0), NULL);
+		DefinitionV2Internal_set_AchievementId_mA2EA0824E41C74EB9CF9D4E45C5F2DD41734237C(__this, L_4, NULL);
+		// UnlockedDisplayName = other.Value.UnlockedDisplayName;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_5 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_6;
+		L_6 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_5, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_6;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_7;
+		L_7 = DefinitionV2_get_UnlockedDisplayName_mC9E1BBAE1BD8E59288BA0CBFEAEED654C7C04646_inline((&V_0), NULL);
+		DefinitionV2Internal_set_UnlockedDisplayName_m01234571BB97886B969BF6FC915DAEBED8D4A56C(__this, L_7, NULL);
+		// UnlockedDescription = other.Value.UnlockedDescription;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_8 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_9;
+		L_9 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_8, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_9;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_10;
+		L_10 = DefinitionV2_get_UnlockedDescription_m6FA3FEF24675AC1EEB9136A00FBD078FC4E05C7D_inline((&V_0), NULL);
+		DefinitionV2Internal_set_UnlockedDescription_mFEF726205AC67BBB669E15D4CC540E2A47E05731(__this, L_10, NULL);
+		// LockedDisplayName = other.Value.LockedDisplayName;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_11 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_12;
+		L_12 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_11, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_12;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_13;
+		L_13 = DefinitionV2_get_LockedDisplayName_m7F3DEC2132EA51E4F851E45F001EF8EB5CEE729D_inline((&V_0), NULL);
+		DefinitionV2Internal_set_LockedDisplayName_m624A3F6DFA10A32A6DB2043F8512F3A4C13DF182(__this, L_13, NULL);
+		// LockedDescription = other.Value.LockedDescription;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_14 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_15;
+		L_15 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_14, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_15;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_16;
+		L_16 = DefinitionV2_get_LockedDescription_mBBD0BEA57D139DCBF775241CF0E7EEB1D6536037_inline((&V_0), NULL);
+		DefinitionV2Internal_set_LockedDescription_mFA3138AC78CB39AFCD027F6E4B5597A2ACFF6B4D(__this, L_16, NULL);
+		// FlavorText = other.Value.FlavorText;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_17 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_18;
+		L_18 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_17, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_18;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_19;
+		L_19 = DefinitionV2_get_FlavorText_m031BC1729C1BF3FA1EC518BFD8AC92AC5EE3F006_inline((&V_0), NULL);
+		DefinitionV2Internal_set_FlavorText_m00CA894452E374360A9D905B80A35BCF61110883(__this, L_19, NULL);
+		// UnlockedIconURL = other.Value.UnlockedIconURL;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_20 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_21;
+		L_21 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_20, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_21;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_22;
+		L_22 = DefinitionV2_get_UnlockedIconURL_mF9F01AE67C16E346671DA1525F4733F54AC5F7EF_inline((&V_0), NULL);
+		DefinitionV2Internal_set_UnlockedIconURL_mABF416EA51A93AA7E53E761EE49FBCA8D49E1D10(__this, L_22, NULL);
+		// LockedIconURL = other.Value.LockedIconURL;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_23 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_24;
+		L_24 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_23, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_24;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_25;
+		L_25 = DefinitionV2_get_LockedIconURL_m5C043E7C06DFE56932F068B80004AD325CFE4260_inline((&V_0), NULL);
+		DefinitionV2Internal_set_LockedIconURL_m93E1F057F251D3DC70FA51969112B406F1CBB755(__this, L_25, NULL);
+		// IsHidden = other.Value.IsHidden;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_26 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_27;
+		L_27 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_26, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_27;
+		bool L_28;
+		L_28 = DefinitionV2_get_IsHidden_m312496650ADFF2155564A4A61BC81D4A8951EEE1_inline((&V_0), NULL);
+		DefinitionV2Internal_set_IsHidden_mA3001D6B4BC57B3AC9314CA3986411D73EB85F92(__this, L_28, NULL);
+		// StatThresholds = other.Value.StatThresholds;
+		Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* L_29 = ___other0;
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC L_30;
+		L_30 = Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3(L_29, Nullable_1_get_Value_mC26575355F749C4444F582BCD180CE7E6AE1B0B3_RuntimeMethod_var);
+		V_0 = L_30;
+		StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* L_31;
+		L_31 = DefinitionV2_get_StatThresholds_m7092E4CA5C4926BE6D7FE99726EB4C189AF967EB_inline((&V_0), NULL);
+		DefinitionV2Internal_set_StatThresholds_m70DE9F9E044B73F5B886DC65515AE15C71A878DB(__this, L_31, NULL);
+	}
+
+IL_00da:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_Set_m6AD24ECE1DD44C28476B291F88AF6930F9B91847_AdjustorThunk (RuntimeObject* __this, Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* ___other0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_Set_m6AD24ECE1DD44C28476B291F88AF6930F9B91847(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Dispose_mCA90D62BA145D79A641B85BC4D1FE4D8C35CC2A1 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_AchievementId);
+		intptr_t* L_0 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_UnlockedDisplayName);
+		intptr_t* L_1 = (&__this->___m_UnlockedDisplayName_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// Helper.Dispose(ref m_UnlockedDescription);
+		intptr_t* L_2 = (&__this->___m_UnlockedDescription_3);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_2, NULL);
+		// Helper.Dispose(ref m_LockedDisplayName);
+		intptr_t* L_3 = (&__this->___m_LockedDisplayName_4);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_3, NULL);
+		// Helper.Dispose(ref m_LockedDescription);
+		intptr_t* L_4 = (&__this->___m_LockedDescription_5);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_4, NULL);
+		// Helper.Dispose(ref m_FlavorText);
+		intptr_t* L_5 = (&__this->___m_FlavorText_6);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_5, NULL);
+		// Helper.Dispose(ref m_UnlockedIconURL);
+		intptr_t* L_6 = (&__this->___m_UnlockedIconURL_7);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_6, NULL);
+		// Helper.Dispose(ref m_LockedIconURL);
+		intptr_t* L_7 = (&__this->___m_LockedIconURL_8);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_7, NULL);
+		// Helper.Dispose(ref m_StatThresholds);
+		intptr_t* L_8 = (&__this->___m_StatThresholds_11);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_8, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_Dispose_mCA90D62BA145D79A641B85BC4D1FE4D8C35CC2A1_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_Dispose_mCA90D62BA145D79A641B85BC4D1FE4D8C35CC2A1(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.DefinitionV2Internal::Get(Epic.OnlineServices.Achievements.DefinitionV2&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefinitionV2Internal_Get_mF3B2F28EE575A6AECBABE6122434721EA54E5023 (DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new DefinitionV2();
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC));
+		// output.Set(ref this);
+		DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* L_1 = ___output0;
+		DefinitionV2_Set_mD417C82EE99F2899066168AB7F28EAA7A9657715(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void DefinitionV2Internal_Get_mF3B2F28EE575A6AECBABE6122434721EA54E5023_AdjustorThunk (RuntimeObject* __this, DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* ___output0, const RuntimeMethod* method)
+{
+	DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<DefinitionV2Internal_tE60EF9F9EC9052072BBFF37FF3B9D5D55C8ED942*>(__this + _offset);
+	DefinitionV2Internal_Get_mF3B2F28EE575A6AECBABE6122434721EA54E5023(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Set_mA06E3F15510851F1B81C371528E4F0379E45097C (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.GetachievementdefinitioncountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetAchievementDefinitionCountOptionsInternal_Set_mA06E3F15510851F1B81C371528E4F0379E45097C_AdjustorThunk (RuntimeObject* __this, GetAchievementDefinitionCountOptions_t273EF68845021E337A5655E1A9C1DD780BBA1E71* ___other0, const RuntimeMethod* method)
+{
+	GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA*>(__this + _offset);
+	GetAchievementDefinitionCountOptionsInternal_Set_mA06E3F15510851F1B81C371528E4F0379E45097C(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Set_m0B08CCD4944E61D8E3999395BC5B0651BA537AE1 (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// if (other.HasValue)
+		Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_inline(L_0, Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.GetachievementdefinitioncountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+	}
+
+IL_000f:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetAchievementDefinitionCountOptionsInternal_Set_m0B08CCD4944E61D8E3999395BC5B0651BA537AE1_AdjustorThunk (RuntimeObject* __this, Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* ___other0, const RuntimeMethod* method)
+{
+	GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA*>(__this + _offset);
+	GetAchievementDefinitionCountOptionsInternal_Set_m0B08CCD4944E61D8E3999395BC5B0651BA537AE1(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetAchievementDefinitionCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetAchievementDefinitionCountOptionsInternal_Dispose_mE6F9EF742EB02EAF05183AFE76FDF978D8A18618 (GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* __this, const RuntimeMethod* method) 
+{
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetAchievementDefinitionCountOptionsInternal_Dispose_mE6F9EF742EB02EAF05183AFE76FDF978D8A18618_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetAchievementDefinitionCountOptionsInternal_t3BC20A19F0940FCF8FD2F3FFCDB1EBEBA0EF05BA*>(__this + _offset);
+	GetAchievementDefinitionCountOptionsInternal_Dispose_mE6F9EF742EB02EAF05183AFE76FDF978D8A18618(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_pinvoke(const GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65& unmarshaled, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetPlayerAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_pinvoke_back(const GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_pinvoke& marshaled, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetPlayerAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_pinvoke_cleanup(GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_com(const GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65& unmarshaled, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetPlayerAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_com_back(const GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_com& marshaled, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetPlayerAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions
+IL2CPP_EXTERN_C void GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshal_com_cleanup(GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948 (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptions_set_UserId_m9F8FFDF73E8201436A309853CC41847D1403B6D4 (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPlayerAchievementCountOptions_set_UserId_m9F8FFDF73E8201436A309853CC41847D1403B6D4_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65*>(__this + _offset);
+	GetPlayerAchievementCountOptions_set_UserId_m9F8FFDF73E8201436A309853CC41847D1403B6D4_inline(_thisAdjusted, ___value0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB*>(__this + _offset);
+	GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Set_m294B710957A2A173604CA094D8A0E933FF523023 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.GetplayerachievementcountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.UserId;
+		GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* L_0 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1;
+		L_1 = GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_inline(L_0, NULL);
+		GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7(__this, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPlayerAchievementCountOptionsInternal_Set_m294B710957A2A173604CA094D8A0E933FF523023_AdjustorThunk (RuntimeObject* __this, GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* ___other0, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB*>(__this + _offset);
+	GetPlayerAchievementCountOptionsInternal_Set_m294B710957A2A173604CA094D8A0E933FF523023(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Set_m08DC3DFCC9F856C8FB87C661D1A1A7D4C2922F04 (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_inline(L_0, Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.GetplayerachievementcountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.Value.UserId;
+		Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* L_2 = ___other0;
+		GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65 L_3;
+		L_3 = Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543(L_2, Nullable_1_get_Value_m8163E3776B4F2AD02A809546424D9C42734DF543_RuntimeMethod_var);
+		V_0 = L_3;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_4;
+		L_4 = GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_inline((&V_0), NULL);
+		GetPlayerAchievementCountOptionsInternal_set_UserId_m4360A4FA5D241664B026B62A79B79007041C03A7(__this, L_4, NULL);
+	}
+
+IL_0023:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPlayerAchievementCountOptionsInternal_Set_m08DC3DFCC9F856C8FB87C661D1A1A7D4C2922F04_AdjustorThunk (RuntimeObject* __this, Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* ___other0, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB*>(__this + _offset);
+	GetPlayerAchievementCountOptionsInternal_Set_m08DC3DFCC9F856C8FB87C661D1A1A7D4C2922F04(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetPlayerAchievementCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptionsInternal_Dispose_m234421AA3F01DEA24BE643F0B0DDDC852B44237E (GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_0 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetPlayerAchievementCountOptionsInternal_Dispose_m234421AA3F01DEA24BE643F0B0DDDC852B44237E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetPlayerAchievementCountOptionsInternal_tAAC2A5C84CEC41A8869C64D6601B1BB76C60EEFB*>(__this + _offset);
+	GetPlayerAchievementCountOptionsInternal_Dispose_m234421AA3F01DEA24BE643F0B0DDDC852B44237E(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_pinvoke(const GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D& unmarshaled, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetUnlockedAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_pinvoke_back(const GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_pinvoke& marshaled, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetUnlockedAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_pinvoke_cleanup(GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_com(const GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D& unmarshaled, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetUnlockedAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_com_back(const GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_com& marshaled, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'GetUnlockedAchievementCountOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions
+IL2CPP_EXTERN_C void GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshal_com_cleanup(GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968 (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptions_set_UserId_mB2F5D307BAD2CACF1F4BD14CBFFDCA92DDF12AD9 (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetUnlockedAchievementCountOptions_set_UserId_mB2F5D307BAD2CACF1F4BD14CBFFDCA92DDF12AD9_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D*>(__this + _offset);
+	GetUnlockedAchievementCountOptions_set_UserId_mB2F5D307BAD2CACF1F4BD14CBFFDCA92DDF12AD9_inline(_thisAdjusted, ___value0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748*>(__this + _offset);
+	GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Set(Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Set_m23E9B9DCD301842F17CB69E1F7CF2ECDD4FDE5A0 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.GetunlockedachievementcountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.UserId;
+		GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* L_0 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1;
+		L_1 = GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_inline(L_0, NULL);
+		GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85(__this, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetUnlockedAchievementCountOptionsInternal_Set_m23E9B9DCD301842F17CB69E1F7CF2ECDD4FDE5A0_AdjustorThunk (RuntimeObject* __this, GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* ___other0, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748*>(__this + _offset);
+	GetUnlockedAchievementCountOptionsInternal_Set_m23E9B9DCD301842F17CB69E1F7CF2ECDD4FDE5A0(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Set_m47F35FB01E2BB70BFBA2F6469F3D889C7459903C (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_inline(L_0, Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.GetunlockedachievementcountApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.Value.UserId;
+		Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* L_2 = ___other0;
+		GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D L_3;
+		L_3 = Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32(L_2, Nullable_1_get_Value_m2C51FEEA302E42006310A1A09FE0E13FDBF21B32_RuntimeMethod_var);
+		V_0 = L_3;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_4;
+		L_4 = GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_inline((&V_0), NULL);
+		GetUnlockedAchievementCountOptionsInternal_set_UserId_m3BE1590D13211D348AAF8904201317DC142ABE85(__this, L_4, NULL);
+	}
+
+IL_0023:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetUnlockedAchievementCountOptionsInternal_Set_m47F35FB01E2BB70BFBA2F6469F3D889C7459903C_AdjustorThunk (RuntimeObject* __this, Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* ___other0, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748*>(__this + _offset);
+	GetUnlockedAchievementCountOptionsInternal_Set_m47F35FB01E2BB70BFBA2F6469F3D889C7459903C(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.GetUnlockedAchievementCountOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptionsInternal_Dispose_m5B449537CBF421CD0B34C4A7BA9522E04BCC8936 (GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_0 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void GetUnlockedAchievementCountOptionsInternal_Dispose_m5B449537CBF421CD0B34C4A7BA9522E04BCC8936_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<GetUnlockedAchievementCountOptionsInternal_t14800F42529E7CAE4D14601064E86A5FBA217748*>(__this + _offset);
+	GetUnlockedAchievementCountOptionsInternal_Dispose_m5B449537CBF421CD0B34C4A7BA9522E04BCC8936(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_Multicast(OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* currentDelegate = reinterpret_cast<OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenInst(OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenStatic(OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenStaticInvoker(OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_ClosedStaticInvoker(OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallback__ctor_m23B2053D65CB0A32217390DFBF87EEEFD78D29C8 (OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback::Invoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallback_Invoke_mD533F91C3F5380058F2340504A55CEFB7F54CF53 (OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback::BeginInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallback_BeginInvoke_m6EC68B74A7BA6C1EC941B0C2326E54B46329D288 (OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallback::EndInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallback_EndInvoke_m31B3B11AC8C46890F7A6AD655D69C5DA40E6B057 (OnAchievementsUnlockedCallback_tDD0A65AF993948A4DC18621AF082FB526BFB49EE* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_Multicast(OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* currentDelegate = reinterpret_cast<OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenInst(OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenStatic(OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenStaticInvoker(OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_ClosedStaticInvoker(OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D (OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___data0);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInternal__ctor_m8C7A5792D611595B365EFD7BB6814C038DA2E09D (OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal::Invoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInternal_Invoke_m1CAB03FA6DA319CF8DF2D56025D02280DA0B5B48 (OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal::BeginInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInternal_BeginInvoke_m8022B4CBD6E9898764D98FF934012B04AA1CE4F6 (OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInternal::EndInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInternal_EndInvoke_m8B6849C228023E879E7FDF9684E60976E9796B14 (OnAchievementsUnlockedCallbackInternal_tFBC098F870238E1F5022E991C8D900B976E3419D* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_pinvoke(const OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57& unmarshaled, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_pinvoke_back(const OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_pinvoke& marshaled, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_pinvoke_cleanup(OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_com(const OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57& unmarshaled, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_com_back(const OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_com& marshaled, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshal_com_cleanup(OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57_marshaled_com& marshaled)
+{
+}
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26 (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968 (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9 (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::get_AchievementIds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CAchievementIdsU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761 (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CAchievementIdsU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdsU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackInfo_GetResultCode_m010177C194E43F2B0105D5A9C76DCA3C2CDB9ADD (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// return null;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10));
+		Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 L_0 = V_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackInfo_GetResultCode_m010177C194E43F2B0105D5A9C76DCA3C2CDB9ADD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfo_GetResultCode_m010177C194E43F2B0105D5A9C76DCA3C2CDB9ADD(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_Set_m2E392CE38E646A5D30B8397AB0F5B1CE39E4FC0E (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ClientData = other.ClientData;
+		OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* L_0 = ___other0;
+		RuntimeObject* L_1;
+		L_1 = OnAchievementsUnlockedCallbackInfoInternal_get_ClientData_m9C1531358B5DF31A86BDD02DDA9A740E3E2D1567(L_0, NULL);
+		OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26_inline(__this, L_1, NULL);
+		// UserId = other.UserId;
+		OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* L_2 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_3;
+		L_3 = OnAchievementsUnlockedCallbackInfoInternal_get_UserId_m02ADCF5A033BB666F6944812240C023D4730A4C6(L_2, NULL);
+		OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9_inline(__this, L_3, NULL);
+		// AchievementIds = other.AchievementIds;
+		OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* L_4 = ___other0;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_5;
+		L_5 = OnAchievementsUnlockedCallbackInfoInternal_get_AchievementIds_m32729BB319A9D06FFE2B940F5997B6A485C6D52F(L_4, NULL);
+		OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761_inline(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfo_Set_m2E392CE38E646A5D30B8397AB0F5B1CE39E4FC0E_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfo_Set_m2E392CE38E646A5D30B8397AB0F5B1CE39E4FC0E(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInfoInternal_get_ClientData_m9C1531358B5DF31A86BDD02DDA9A740E3E2D1567 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		// Helper.Get(m_ClientData, out value);
+		intptr_t L_0 = __this->___m_ClientData_0;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF(L_0, (&V_0), NULL);
+		// return value;
+		RuntimeObject* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnAchievementsUnlockedCallbackInfoInternal_get_ClientData_m9C1531358B5DF31A86BDD02DDA9A740E3E2D1567_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfoInternal_get_ClientData_m9C1531358B5DF31A86BDD02DDA9A740E3E2D1567(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_ClientData);
+		RuntimeObject* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_ClientData_0);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C(_thisAdjusted, ___value0, method);
+}
+// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackInfoInternal_get_ClientDataAddress_m1B1006DBB33B5AF56687BCE913CEACE0BD413A9A (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  intptr_t OnAchievementsUnlockedCallbackInfoInternal_get_ClientDataAddress_m1B1006DBB33B5AF56687BCE913CEACE0BD413A9A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	intptr_t _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfoInternal_get_ClientDataAddress_m1B1006DBB33B5AF56687BCE913CEACE0BD413A9A_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfoInternal_get_UserId_m02ADCF5A033BB666F6944812240C023D4730A4C6 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* V_0 = NULL;
+	{
+		// Helper.Get(m_UserId, out value);
+		intptr_t L_0 = __this->___m_UserId_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA(L_0, (&V_0), Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		// return value;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfoInternal_get_UserId_m02ADCF5A033BB666F6944812240C023D4730A4C6_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfoInternal_get_UserId_m02ADCF5A033BB666F6944812240C023D4730A4C6(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::get_AchievementIds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfoInternal_get_AchievementIds_m32729BB319A9D06FFE2B940F5997B6A485C6D52F (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m384CBC5C7CF545FED32B8743CB05323061D2C863_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* V_0 = NULL;
+	{
+		// Helper.Get(m_AchievementIds, out value, m_AchievementsCount, true);
+		intptr_t L_0 = __this->___m_AchievementIds_3;
+		uint32_t L_1 = __this->___m_AchievementsCount_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m384CBC5C7CF545FED32B8743CB05323061D2C863(L_0, (&V_0), L_1, (bool)1, Helper_Get_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m384CBC5C7CF545FED32B8743CB05323061D2C863_RuntimeMethod_var);
+		// return value;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfoInternal_get_AchievementIds_m32729BB319A9D06FFE2B940F5997B6A485C6D52F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackInfoInternal_get_AchievementIds_m32729BB319A9D06FFE2B940F5997B6A485C6D52F(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementIds, true, out m_AchievementsCount);
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementIds_3);
+		uint32_t* L_2 = (&__this->___m_AchievementsCount_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F(L_0, L_1, (bool)1, L_2, Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Set_m9D560E8BFF7ABDB40FC8A28BEE2F8928384D556C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ClientData = other.ClientData;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* L_0 = ___other0;
+		RuntimeObject* L_1;
+		L_1 = OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_inline(L_0, NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C(__this, L_1, NULL);
+		// UserId = other.UserId;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* L_2 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_3;
+		L_3 = OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_inline(L_2, NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C(__this, L_3, NULL);
+		// AchievementIds = other.AchievementIds;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* L_4 = ___other0;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_5;
+		L_5 = OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_inline(L_4, NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_Set_m9D560E8BFF7ABDB40FC8A28BEE2F8928384D556C_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_Set_m9D560E8BFF7ABDB40FC8A28BEE2F8928384D556C(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Set_m3687C4E18275B1077C6796313471F780B6F2B7AF (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_inline(L_0, Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		// ClientData = other.Value.ClientData;
+		Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* L_2 = ___other0;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 L_3;
+		L_3 = Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A(L_2, Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_RuntimeMethod_var);
+		V_0 = L_3;
+		RuntimeObject* L_4;
+		L_4 = OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_ClientData_m59BC150C21239E871B092FFDB8944DD34E4B529C(__this, L_4, NULL);
+		// UserId = other.Value.UserId;
+		Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* L_5 = ___other0;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 L_6;
+		L_6 = Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A(L_5, Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_RuntimeMethod_var);
+		V_0 = L_6;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_7;
+		L_7 = OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_UserId_m77B492F2B2D6A1AB361F5A3E9A970F27D517028C(__this, L_7, NULL);
+		// AchievementIds = other.Value.AchievementIds;
+		Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* L_8 = ___other0;
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57 L_9;
+		L_9 = Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A(L_8, Nullable_1_get_Value_m01995B9AC7645DAEE59F441BCBE420809208C13A_RuntimeMethod_var);
+		V_0 = L_9;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_10;
+		L_10 = OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackInfoInternal_set_AchievementIds_mDD9D420C4F5DCA6A6036C8F022C4325061E303A4(__this, L_10, NULL);
+	}
+
+IL_0044:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_Set_m3687C4E18275B1077C6796313471F780B6F2B7AF_AdjustorThunk (RuntimeObject* __this, Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_Set_m3687C4E18275B1077C6796313471F780B6F2B7AF(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Dispose_m66E80806EC6EFF3E52914DDBA00CC1B538AF57B4 (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_ClientData);
+		intptr_t* L_0 = (&__this->___m_ClientData_0);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// Helper.Dispose(ref m_AchievementIds);
+		intptr_t* L_2 = (&__this->___m_AchievementIds_3);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_2, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_Dispose_m66E80806EC6EFF3E52914DDBA00CC1B538AF57B4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_Dispose_m66E80806EC6EFF3E52914DDBA00CC1B538AF57B4(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfoInternal_Get_m1B0B667788A4D592FEBCFF4B8B6B49CAE1947F5C (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new OnAchievementsUnlockedCallbackInfo();
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57));
+		// output.Set(ref this);
+		OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* L_1 = ___output0;
+		OnAchievementsUnlockedCallbackInfo_Set_m2E392CE38E646A5D30B8397AB0F5B1CE39E4FC0E(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackInfoInternal_Get_m1B0B667788A4D592FEBCFF4B8B6B49CAE1947F5C_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* ___output0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6*>(__this + _offset);
+	OnAchievementsUnlockedCallbackInfoInternal_Get_m1B0B667788A4D592FEBCFF4B8B6B49CAE1947F5C(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_Multicast(OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* currentDelegate = reinterpret_cast<OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenInst(OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenStatic(OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenStaticInvoker(OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_ClosedStaticInvoker(OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2__ctor_m9FA0DBEF1916659E2F0D7183868449DC9A50CCAB (OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2::Invoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2_Invoke_m4EA0C19A54BAB6710E119073F48E3DDB4C944AF1 (OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2::BeginInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2_BeginInvoke_mA02FBB073346D2C858F3973896DD45A31F6A3749 (OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2::EndInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2_EndInvoke_mBA0CB82E30B983EA6824EF4E4543A7845B63F5BE (OnAchievementsUnlockedCallbackV2_tECDF9E332C3A3D39612D34F71B988264C10E75DC* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_Multicast(OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* currentDelegate = reinterpret_cast<OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenInst(OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenStatic(OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenStaticInvoker(OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_ClosedStaticInvoker(OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9 (OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___data0);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Internal__ctor_mE829D8731E3B98016C118D52222A1C974DFE5C8A (OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal::Invoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Internal_Invoke_m229EF538AF5435533AB58D6D78E0EAE6582FED0B (OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal::BeginInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2Internal_BeginInvoke_mBE7DB5669CE81402DE0AA65F4914497758A0DC4E (OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Internal::EndInvoke(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Internal_EndInvoke_mBBD75A9ACAA0BAF5862BA08D061AD0E8294545E1 (OnAchievementsUnlockedCallbackV2Internal_tA96B2EA60717A2B6858C6D544B99A20096AB5DB9* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_pinvoke(const OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7& unmarshaled, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackV2Info': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_pinvoke_back(const OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_pinvoke& marshaled, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackV2Info': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_pinvoke_cleanup(OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_com(const OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7& unmarshaled, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackV2Info': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_com_back(const OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_com& marshaled, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnAchievementsUnlockedCallbackV2Info': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info
+IL2CPP_EXTERN_C void OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshal_com_cleanup(OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7_marshaled_com& marshaled)
+{
+}
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackV2Info_GetResultCode_m5D48304648FCA512AB6579901DB2554EFA36805B (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// return null;
+		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10));
+		Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 L_0 = V_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnAchievementsUnlockedCallbackV2Info_GetResultCode_m5D48304648FCA512AB6579901DB2554EFA36805B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2Info_GetResultCode_m5D48304648FCA512AB6579901DB2554EFA36805B(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_Set_mFB8D3D0F88D14CD6848739117537870620098166 (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ClientData = other.ClientData;
+		OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* L_0 = ___other0;
+		RuntimeObject* L_1;
+		L_1 = OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientData_mDF438B528196ECB8A81FEE5D805BE2F5E6A67249(L_0, NULL);
+		OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F_inline(__this, L_1, NULL);
+		// UserId = other.UserId;
+		OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* L_2 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_3;
+		L_3 = OnAchievementsUnlockedCallbackV2InfoInternal_get_UserId_m39C99761BB0F40227E70CE9CA81ACD90FFD8A5CD(L_2, NULL);
+		OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741_inline(__this, L_3, NULL);
+		// AchievementId = other.AchievementId;
+		OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* L_4 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_5;
+		L_5 = OnAchievementsUnlockedCallbackV2InfoInternal_get_AchievementId_m995412532DE74251201F9B3DE606A416385D87DF(L_4, NULL);
+		OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943_inline(__this, L_5, NULL);
+		// UnlockTime = other.UnlockTime;
+		OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* L_6 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_7;
+		L_7 = OnAchievementsUnlockedCallbackV2InfoInternal_get_UnlockTime_m0235C7ED5610409136CFD6AD8EF4C608CCC57D42(L_6, NULL);
+		OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7_inline(__this, L_7, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2Info_Set_mFB8D3D0F88D14CD6848739117537870620098166_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2Info_Set_mFB8D3D0F88D14CD6848739117537870620098166(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Object Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientData_mDF438B528196ECB8A81FEE5D805BE2F5E6A67249 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		// Helper.Get(m_ClientData, out value);
+		intptr_t L_0 = __this->___m_ClientData_0;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF(L_0, (&V_0), NULL);
+		// return value;
+		RuntimeObject* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientData_mDF438B528196ECB8A81FEE5D805BE2F5E6A67249_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientData_mDF438B528196ECB8A81FEE5D805BE2F5E6A67249(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_ClientData);
+		RuntimeObject* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_ClientData_0);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E(_thisAdjusted, ___value0, method);
+}
+// System.IntPtr Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_ClientDataAddress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientDataAddress_m4F854EEF88345B5B22AC9B50A19F3C762A94188A (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  intptr_t OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientDataAddress_m4F854EEF88345B5B22AC9B50A19F3C762A94188A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	intptr_t _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientDataAddress_m4F854EEF88345B5B22AC9B50A19F3C762A94188A_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2InfoInternal_get_UserId_m39C99761BB0F40227E70CE9CA81ACD90FFD8A5CD (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* V_0 = NULL;
+	{
+		// Helper.Get(m_UserId, out value);
+		intptr_t L_0 = __this->___m_UserId_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA(L_0, (&V_0), Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		// return value;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2InfoInternal_get_UserId_m39C99761BB0F40227E70CE9CA81ACD90FFD8A5CD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2InfoInternal_get_UserId_m39C99761BB0F40227E70CE9CA81ACD90FFD8A5CD(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2InfoInternal_get_AchievementId_m995412532DE74251201F9B3DE606A416385D87DF (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_AchievementId, out value);
+		intptr_t L_0 = __this->___m_AchievementId_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2InfoInternal_get_AchievementId_m995412532DE74251201F9B3DE606A416385D87DF_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2InfoInternal_get_AchievementId_m995412532DE74251201F9B3DE606A416385D87DF(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementId);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementId_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2InfoInternal_get_UnlockTime_m0235C7ED5610409136CFD6AD8EF4C608CCC57D42 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// Helper.Get(m_UnlockTime, out value);
+		int64_t L_0 = __this->___m_UnlockTime_3;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m92B3BC2A3B596E05BD019A01272AA5318BBA6456(L_0, (&V_0), NULL);
+		// return value;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2InfoInternal_get_UnlockTime_m0235C7ED5610409136CFD6AD8EF4C608CCC57D42_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = OnAchievementsUnlockedCallbackV2InfoInternal_get_UnlockTime_m0235C7ED5610409136CFD6AD8EF4C608CCC57D42(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockTime);
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		int64_t* L_1 = (&__this->___m_UnlockTime_3);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m98F54AEA86421F472116A16A1B20A00B86EE7E22(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Set(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Set_m7FB2961455A2165CD03D42AF1D474091B8FE4424 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ClientData = other.ClientData;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_0 = ___other0;
+		RuntimeObject* L_1;
+		L_1 = OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_inline(L_0, NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E(__this, L_1, NULL);
+		// UserId = other.UserId;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_2 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_3;
+		L_3 = OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_inline(L_2, NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE(__this, L_3, NULL);
+		// AchievementId = other.AchievementId;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_4 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_5;
+		L_5 = OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_inline(L_4, NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654(__this, L_5, NULL);
+		// UnlockTime = other.UnlockTime;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_6 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_7;
+		L_7 = OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_inline(L_6, NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244(__this, L_7, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_Set_m7FB2961455A2165CD03D42AF1D474091B8FE4424_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_Set_m7FB2961455A2165CD03D42AF1D474091B8FE4424(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Set_mA2289268E5500AE20CE4B01A4DA6D7D0C68E6D35 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_inline(L_0, Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		// ClientData = other.Value.ClientData;
+		Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* L_2 = ___other0;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 L_3;
+		L_3 = Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA(L_2, Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var);
+		V_0 = L_3;
+		RuntimeObject* L_4;
+		L_4 = OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_ClientData_m9CDBA313FC52EA5583ECE8A208A3D9776BF9582E(__this, L_4, NULL);
+		// UserId = other.Value.UserId;
+		Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* L_5 = ___other0;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 L_6;
+		L_6 = Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA(L_5, Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var);
+		V_0 = L_6;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_7;
+		L_7 = OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_UserId_m79153403F134837C992FAD153D3EF7AE38B345BE(__this, L_7, NULL);
+		// AchievementId = other.Value.AchievementId;
+		Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* L_8 = ___other0;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 L_9;
+		L_9 = Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA(L_8, Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var);
+		V_0 = L_9;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_10;
+		L_10 = OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_AchievementId_m590FEBA7EFFED083C5A865675C4F49900DBF8654(__this, L_10, NULL);
+		// UnlockTime = other.Value.UnlockTime;
+		Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* L_11 = ___other0;
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7 L_12;
+		L_12 = Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA(L_11, Nullable_1_get_Value_m2F1E2FB2E2AA81294F58739E227CF069AA4D45FA_RuntimeMethod_var);
+		V_0 = L_12;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_13;
+		L_13 = OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_inline((&V_0), NULL);
+		OnAchievementsUnlockedCallbackV2InfoInternal_set_UnlockTime_m1400609EDC395AAEFF611C1062E977002CF81244(__this, L_13, NULL);
+	}
+
+IL_0058:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_Set_mA2289268E5500AE20CE4B01A4DA6D7D0C68E6D35_AdjustorThunk (RuntimeObject* __this, Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* ___other0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_Set_mA2289268E5500AE20CE4B01A4DA6D7D0C68E6D35(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Dispose_m55D04FD341C25030639C0ED65E548DFE0CCB00D9 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_ClientData);
+		intptr_t* L_0 = (&__this->___m_ClientData_0);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// Helper.Dispose(ref m_AchievementId);
+		intptr_t* L_2 = (&__this->___m_AchievementId_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_2, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_Dispose_m55D04FD341C25030639C0ED65E548DFE0CCB00D9_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_Dispose_m55D04FD341C25030639C0ED65E548DFE0CCB00D9(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2InfoInternal::Get(Epic.OnlineServices.Achievements.OnAchievementsUnlockedCallbackV2Info&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2InfoInternal_Get_m8D2286C124D1081EA08975D52D8B57EA447F1378 (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new OnAchievementsUnlockedCallbackV2Info();
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7));
+		// output.Set(ref this);
+		OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* L_1 = ___output0;
+		OnAchievementsUnlockedCallbackV2Info_Set_mFB8D3D0F88D14CD6848739117537870620098166(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnAchievementsUnlockedCallbackV2InfoInternal_Get_m8D2286C124D1081EA08975D52D8B57EA447F1378_AdjustorThunk (RuntimeObject* __this, OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* ___output0, const RuntimeMethod* method)
+{
+	OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2*>(__this + _offset);
+	OnAchievementsUnlockedCallbackV2InfoInternal_Get_m8D2286C124D1081EA08975D52D8B57EA447F1378(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_Multicast(OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* currentDelegate = reinterpret_cast<OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenInst(OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenStatic(OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenStaticInvoker(OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_ClosedStaticInvoker(OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662 (OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method)
+{
+
+
+	typedef void (DEFAULT_CALL *PInvokeFunc)(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___data0' to native representation
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke* ____data0_marshaled = NULL;
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke ____data0_marshaled_dereferenced = {};
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke(*___data0, ____data0_marshaled_dereferenced);
+	____data0_marshaled = &____data0_marshaled_dereferenced;
+
+	// Native function invocation
+	il2cppPInvokeFunc(____data0_marshaled);
+
+	// Marshaling of parameter '___data0' back from native representation
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 _____data0_marshaled_unmarshaled_dereferenced;
+	memset((&_____data0_marshaled_unmarshaled_dereferenced), 0, sizeof(_____data0_marshaled_unmarshaled_dereferenced));
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_back(*____data0_marshaled, _____data0_marshaled_unmarshaled_dereferenced);
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_cleanup(*____data0_marshaled);
+	*___data0 = _____data0_marshaled_unmarshaled_dereferenced;
+	Il2CppCodeGenWriteBarrier((void**)&((___data0)->___U3CClientDataU3Ek__BackingField_1), (void*)NULL);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallback__ctor_m2909782C94824DB900EDF2C63A1879D3A41C1C51 (OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback::Invoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallback_Invoke_mE8CCD7E05DD4D4119530C09B2BBB6B4BBC0C8915 (OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback::BeginInvoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallback_BeginInvoke_mCFCE06BDFABB62AB268C454BF44FCFAD393E8D07 (OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallback::EndInvoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallback_EndInvoke_mEEF85E09F67FBDA26AEE26E854C19C04AD67DDA3 (OnQueryDefinitionsCompleteCallback_t234C1C8E41566BC8ABDB3A7FBFCB3BEDC5780662* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_Multicast(OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* currentDelegate = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenInst(OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenStatic(OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenStaticInvoker(OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_ClosedStaticInvoker(OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8 (OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___data0);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInternal__ctor_m1F4DF5FD640566C0868535E5C1A183F26F100BFE (OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal::Invoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInternal_Invoke_m4BF1BDF63C9F485FF7F1476EBBE803582BCD74C2 (OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal::BeginInvoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInternal_BeginInvoke_mE6E8A25EDAE0EAA4D6AD414C34B0E3B7B7E1325A (OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInternal::EndInvoke(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInternal_EndInvoke_m60473A6F8685261001D0E99F970928A2EACF0825 (OnQueryDefinitionsCompleteCallbackInternal_t1B4847384734F2F1A39F33F37024407D63CF3CD8* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled)
+{
+	marshaled.___U3CResultCodeU3Ek__BackingField_0 = unmarshaled.___U3CResultCodeU3Ek__BackingField_0;
+	if (unmarshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		if (il2cpp_codegen_is_import_or_windows_runtime(unmarshaled.___U3CClientDataU3Ek__BackingField_1))
+		{
+			marshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_query_interface<Il2CppIUnknown>(static_cast<Il2CppComObject*>(unmarshaled.___U3CClientDataU3Ek__BackingField_1));
+			(marshaled.___U3CClientDataU3Ek__BackingField_1)->AddRef();
+		}
+		else
+		{
+			marshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_get_or_create_ccw<Il2CppIUnknown>(unmarshaled.___U3CClientDataU3Ek__BackingField_1);
+		}
+	}
+	else
+	{
+		marshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+	}
+}
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_back(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Il2CppComObject_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t unmarshaledU3CResultCodeU3Ek__BackingField_temp_0 = 0;
+	unmarshaledU3CResultCodeU3Ek__BackingField_temp_0 = marshaled.___U3CResultCodeU3Ek__BackingField_0;
+	unmarshaled.___U3CResultCodeU3Ek__BackingField_0 = unmarshaledU3CResultCodeU3Ek__BackingField_temp_0;
+	if (marshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		unmarshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_get_or_create_rcw_from_iunknown<RuntimeObject>(marshaled.___U3CClientDataU3Ek__BackingField_1, Il2CppComObject_il2cpp_TypeInfo_var);
+		Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CClientDataU3Ek__BackingField_1), (void*)il2cpp_codegen_com_get_or_create_rcw_from_iunknown<RuntimeObject>(marshaled.___U3CClientDataU3Ek__BackingField_1, Il2CppComObject_il2cpp_TypeInfo_var));
+
+		if (il2cpp_codegen_is_import_or_windows_runtime(unmarshaled.___U3CClientDataU3Ek__BackingField_1))
+		{
+			il2cpp_codegen_com_cache_queried_interface(static_cast<Il2CppComObject*>(unmarshaled.___U3CClientDataU3Ek__BackingField_1), Il2CppIUnknown::IID, marshaled.___U3CClientDataU3Ek__BackingField_1);
+		}
+	}
+	else
+	{
+		unmarshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CClientDataU3Ek__BackingField_1), (void*)NULL);
+	}
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_pinvoke_cleanup(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_pinvoke& marshaled)
+{
+	if (marshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		(marshaled.___U3CClientDataU3Ek__BackingField_1)->Release();
+		marshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+	}
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_com(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_com& marshaled)
+{
+	marshaled.___U3CResultCodeU3Ek__BackingField_0 = unmarshaled.___U3CResultCodeU3Ek__BackingField_0;
+	if (unmarshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		if (il2cpp_codegen_is_import_or_windows_runtime(unmarshaled.___U3CClientDataU3Ek__BackingField_1))
+		{
+			marshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_query_interface<Il2CppIUnknown>(static_cast<Il2CppComObject*>(unmarshaled.___U3CClientDataU3Ek__BackingField_1));
+			(marshaled.___U3CClientDataU3Ek__BackingField_1)->AddRef();
+		}
+		else
+		{
+			marshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_get_or_create_ccw<Il2CppIUnknown>(unmarshaled.___U3CClientDataU3Ek__BackingField_1);
+		}
+	}
+	else
+	{
+		marshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+	}
+}
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_com_back(const OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_com& marshaled, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Il2CppComObject_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t unmarshaledU3CResultCodeU3Ek__BackingField_temp_0 = 0;
+	unmarshaledU3CResultCodeU3Ek__BackingField_temp_0 = marshaled.___U3CResultCodeU3Ek__BackingField_0;
+	unmarshaled.___U3CResultCodeU3Ek__BackingField_0 = unmarshaledU3CResultCodeU3Ek__BackingField_temp_0;
+	if (marshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		unmarshaled.___U3CClientDataU3Ek__BackingField_1 = il2cpp_codegen_com_get_or_create_rcw_from_iunknown<RuntimeObject>(marshaled.___U3CClientDataU3Ek__BackingField_1, Il2CppComObject_il2cpp_TypeInfo_var);
+		Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CClientDataU3Ek__BackingField_1), (void*)il2cpp_codegen_com_get_or_create_rcw_from_iunknown<RuntimeObject>(marshaled.___U3CClientDataU3Ek__BackingField_1, Il2CppComObject_il2cpp_TypeInfo_var));
+
+		if (il2cpp_codegen_is_import_or_windows_runtime(unmarshaled.___U3CClientDataU3Ek__BackingField_1))
+		{
+			il2cpp_codegen_com_cache_queried_interface(static_cast<Il2CppComObject*>(unmarshaled.___U3CClientDataU3Ek__BackingField_1), Il2CppIUnknown::IID, marshaled.___U3CClientDataU3Ek__BackingField_1);
+		}
+	}
+	else
+	{
+		unmarshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CClientDataU3Ek__BackingField_1), (void*)NULL);
+	}
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshal_com_cleanup(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92_marshaled_com& marshaled)
+{
+	if (marshaled.___U3CClientDataU3Ek__BackingField_1 != NULL)
+	{
+		(marshaled.___U3CClientDataU3Ek__BackingField_1)->Release();
+		marshaled.___U3CClientDataU3Ek__BackingField_1 = NULL;
+	}
+}
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryDefinitionsCompleteCallbackInfo_GetResultCode_mEAA124AD5CEE5ED9EA7C284DE85602C3774AD455 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return ResultCode;
+		int32_t L_0;
+		L_0 = OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline(__this, NULL);
+		Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B((&L_1), L_0, /*hidden argument*/Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryDefinitionsCompleteCallbackInfo_GetResultCode_mEAA124AD5CEE5ED9EA7C284DE85602C3774AD455_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfo_GetResultCode_mEAA124AD5CEE5ED9EA7C284DE85602C3774AD455(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_Set_mF892E10FC7A1FBD0A9784C7F64618FD86F0BB6F3 (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36_inline(L_0, NULL);
+		OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientData_mB405AA03E262D2DF917C227D708E523543B76AD6(L_2, NULL);
+		OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D_inline(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfo_Set_mF892E10FC7A1FBD0A9784C7F64618FD86F0BB6F3_AdjustorThunk (RuntimeObject* __this, OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* ___other0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfo_Set_mF892E10FC7A1FBD0A9784C7F64618FD86F0BB6F3(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientData_mB405AA03E262D2DF917C227D708E523543B76AD6 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		// Helper.Get(m_ClientData, out value);
+		intptr_t L_0 = __this->___m_ClientData_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF(L_0, (&V_0), NULL);
+		// return value;
+		RuntimeObject* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientData_mB405AA03E262D2DF917C227D708E523543B76AD6_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientData_mB405AA03E262D2DF917C227D708E523543B76AD6(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_ClientData);
+		RuntimeObject* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C(_thisAdjusted, ___value0, method);
+}
+// System.IntPtr Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientDataAddress_mD6F0CBA135CB5D6EFBF5D0710909A3F4480F05CD (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  intptr_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientDataAddress_mD6F0CBA135CB5D6EFBF5D0710909A3F4480F05CD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	intptr_t _returnValue;
+	_returnValue = OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientDataAddress_mD6F0CBA135CB5D6EFBF5D0710909A3F4480F05CD_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m797E6F3E4D6C485C9085D6CE4143D1D837CACB91 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline(L_0, NULL);
+		OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_inline(L_2, NULL);
+		OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m797E6F3E4D6C485C9085D6CE4143D1D837CACB91_AdjustorThunk (RuntimeObject* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___other0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m797E6F3E4D6C485C9085D6CE4143D1D837CACB91(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m8B39ADF88C174858D2588CA28D481D88BC9D63EE (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_inline(L_0, Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		// ResultCode = other.Value.ResultCode;
+		Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* L_2 = ___other0;
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 L_3;
+		L_3 = Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B(L_2, Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_RuntimeMethod_var);
+		V_0 = L_3;
+		int32_t L_4;
+		L_4 = OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline((&V_0), NULL);
+		OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_inline(__this, L_4, NULL);
+		// ClientData = other.Value.ClientData;
+		Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* L_5 = ___other0;
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92 L_6;
+		L_6 = Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B(L_5, Nullable_1_get_Value_m7B25787697120B1D3AEF47F32C632A2A67C4443B_RuntimeMethod_var);
+		V_0 = L_6;
+		RuntimeObject* L_7;
+		L_7 = OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_inline((&V_0), NULL);
+		OnQueryDefinitionsCompleteCallbackInfoInternal_set_ClientData_m45B5CAE8299BA6C0F23D2857A81034D8072D478C(__this, L_7, NULL);
+	}
+
+IL_0030:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m8B39ADF88C174858D2588CA28D481D88BC9D63EE_AdjustorThunk (RuntimeObject* __this, Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* ___other0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_Set_m8B39ADF88C174858D2588CA28D481D88BC9D63EE(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Dispose_m178D4CD81EF5D543FAB86C8C9AB21B869635C3D8 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_ClientData);
+		intptr_t* L_0 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_Dispose_m178D4CD81EF5D543FAB86C8C9AB21B869635C3D8_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_Dispose_m178D4CD81EF5D543FAB86C8C9AB21B869635C3D8(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnQueryDefinitionsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_Get_m7FBB606D06EE13B121DB8B0471D7A10B74F556D7 (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new OnQueryDefinitionsCompleteCallbackInfo();
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92));
+		// output.Set(ref this);
+		OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* L_1 = ___output0;
+		OnQueryDefinitionsCompleteCallbackInfo_Set_mF892E10FC7A1FBD0A9784C7F64618FD86F0BB6F3(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryDefinitionsCompleteCallbackInfoInternal_Get_m7FBB606D06EE13B121DB8B0471D7A10B74F556D7_AdjustorThunk (RuntimeObject* __this, OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* ___output0, const RuntimeMethod* method)
+{
+	OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653*>(__this + _offset);
+	OnQueryDefinitionsCompleteCallbackInfoInternal_Get_m7FBB606D06EE13B121DB8B0471D7A10B74F556D7(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_Multicast(OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* currentDelegate = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenInst(OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenStatic(OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenStaticInvoker(OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_ClosedStaticInvoker(OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallback__ctor_mF10AF362E09A108BE30B3093C1A79128795881B2 (OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback::Invoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallback_Invoke_mAFFAEAEBC533DE8C2D9CBC03889D50853FF07B6D (OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback::BeginInvoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallback_BeginInvoke_m0489A5B583E0B425F14D90671BB0A5FB030FF064 (OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallback::EndInvoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallback_EndInvoke_m0C379780287CD855C41D5DF1B282547ED004D935 (OnQueryPlayerAchievementsCompleteCallback_tDFE0EDA9C67A2D810B6D0C003DBFC91F40C80F8A* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_Multicast(OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* currentDelegate = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenInst(OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenStatic(OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenStaticInvoker(OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_ClosedStaticInvoker(OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B (OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___data0);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInternal__ctor_mB71A753D673DF94B2211D34441F0B4F78E89524D (OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal::Invoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInternal_Invoke_m834BCB7406FEF25E4EF05F519DEEB0CBA39DC1F2 (OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal::BeginInvoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInternal_BeginInvoke_mD3989B8386B734BD61047DBB92609156576C814E (OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInternal::EndInvoke(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInternal_EndInvoke_m696DA88AFCF1694782767B2D3F5322B222CBE90B (OnQueryPlayerAchievementsCompleteCallbackInternal_t4C9F692420AA3B2E43F6E95B9127FD992D2B968B* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_pinvoke(const OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38& unmarshaled, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnQueryPlayerAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_pinvoke_back(const OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_pinvoke& marshaled, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnQueryPlayerAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_pinvoke_cleanup(OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_com(const OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38& unmarshaled, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnQueryPlayerAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_com_back(const OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_com& marshaled, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnQueryPlayerAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshal_com_cleanup(OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryPlayerAchievementsCompleteCallbackInfo_GetResultCode_m3D64246BB826A9EB45DEE178DD24373BB1FC0B0B (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return ResultCode;
+		int32_t L_0;
+		L_0 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline(__this, NULL);
+		Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B((&L_1), L_0, /*hidden argument*/Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnQueryPlayerAchievementsCompleteCallbackInfo_GetResultCode_m3D64246BB826A9EB45DEE178DD24373BB1FC0B0B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfo_GetResultCode_m3D64246BB826A9EB45DEE178DD24373BB1FC0B0B(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_Set_m223B4FAAA520095A9F179F1F3A523EAA102EB0D9 (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D_inline(L_0, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientData_m4B51025C42A1017BDCD6BD7B6B4BBE81A06C41DB(L_2, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3_inline(__this, L_3, NULL);
+		// UserId = other.UserId;
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* L_4 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_5;
+		L_5 = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_UserId_m0A3159186B581E485895DCF9AF8D5F53AB8F7CE1(L_4, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695_inline(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfo_Set_m223B4FAAA520095A9F179F1F3A523EAA102EB0D9_AdjustorThunk (RuntimeObject* __this, OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* ___other0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfo_Set_m223B4FAAA520095A9F179F1F3A523EAA102EB0D9(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientData_m4B51025C42A1017BDCD6BD7B6B4BBE81A06C41DB (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		// Helper.Get(m_ClientData, out value);
+		intptr_t L_0 = __this->___m_ClientData_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF(L_0, (&V_0), NULL);
+		// return value;
+		RuntimeObject* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientData_m4B51025C42A1017BDCD6BD7B6B4BBE81A06C41DB_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientData_m4B51025C42A1017BDCD6BD7B6B4BBE81A06C41DB(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_ClientData);
+		RuntimeObject* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC(_thisAdjusted, ___value0, method);
+}
+// System.IntPtr Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m4B29682D9E1486C9F7D9B2F5072D0F5DC8BF6223 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  intptr_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m4B29682D9E1486C9F7D9B2F5072D0F5DC8BF6223_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	intptr_t _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m4B29682D9E1486C9F7D9B2F5072D0F5DC8BF6223_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_UserId_m0A3159186B581E485895DCF9AF8D5F53AB8F7CE1 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* V_0 = NULL;
+	{
+		// Helper.Get(m_UserId, out value);
+		intptr_t L_0 = __this->___m_UserId_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA(L_0, (&V_0), Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		// return value;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_UserId_m0A3159186B581E485895DCF9AF8D5F53AB8F7CE1_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_UserId_m0A3159186B581E485895DCF9AF8D5F53AB8F7CE1(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_m58503DA8C1AC42236EAFF8242BF8F186CC3B9D8D (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline(L_0, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_inline(L_2, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC(__this, L_3, NULL);
+		// UserId = other.UserId;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* L_4 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_5;
+		L_5 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_inline(L_4, NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_m58503DA8C1AC42236EAFF8242BF8F186CC3B9D8D_AdjustorThunk (RuntimeObject* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___other0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_m58503DA8C1AC42236EAFF8242BF8F186CC3B9D8D(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_mAA060FDE7E9D80AC338E8DBD21270B9FE87E24DE (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_inline(L_0, Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		// ResultCode = other.Value.ResultCode;
+		Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* L_2 = ___other0;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 L_3;
+		L_3 = Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722(L_2, Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_RuntimeMethod_var);
+		V_0 = L_3;
+		int32_t L_4;
+		L_4 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline((&V_0), NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_inline(__this, L_4, NULL);
+		// ClientData = other.Value.ClientData;
+		Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* L_5 = ___other0;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 L_6;
+		L_6 = Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722(L_5, Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_RuntimeMethod_var);
+		V_0 = L_6;
+		RuntimeObject* L_7;
+		L_7 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_inline((&V_0), NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ClientData_m67BB4B70E0EAC1E4785C526047DA5ABFB805CBCC(__this, L_7, NULL);
+		// UserId = other.Value.UserId;
+		Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* L_8 = ___other0;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38 L_9;
+		L_9 = Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722(L_8, Nullable_1_get_Value_m0C1EFF5DFE78FE665340D5B206BCEC8AA3F71722_RuntimeMethod_var);
+		V_0 = L_9;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_10;
+		L_10 = OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_inline((&V_0), NULL);
+		OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_UserId_mF1CFA722D9B3F554CBE3546C8ADE7B65C21D7426(__this, L_10, NULL);
+	}
+
+IL_0044:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_mAA060FDE7E9D80AC338E8DBD21270B9FE87E24DE_AdjustorThunk (RuntimeObject* __this, Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* ___other0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Set_mAA060FDE7E9D80AC338E8DBD21270B9FE87E24DE(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Dispose_m7F946F7240EB0F25709132D003FEB7CDE60CB898 (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_ClientData);
+		intptr_t* L_0 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_1 = (&__this->___m_UserId_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Dispose_m7F946F7240EB0F25709132D003FEB7CDE60CB898_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Dispose_m7F946F7240EB0F25709132D003FEB7CDE60CB898(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnQueryPlayerAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Get_mA0C12ECED5B4B9CF42E96ADD0CA90C905B7865AA (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new OnQueryPlayerAchievementsCompleteCallbackInfo();
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38));
+		// output.Set(ref this);
+		OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* L_1 = ___output0;
+		OnQueryPlayerAchievementsCompleteCallbackInfo_Set_m223B4FAAA520095A9F179F1F3A523EAA102EB0D9(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Get_mA0C12ECED5B4B9CF42E96ADD0CA90C905B7865AA_AdjustorThunk (RuntimeObject* __this, OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* ___output0, const RuntimeMethod* method)
+{
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95*>(__this + _offset);
+	OnQueryPlayerAchievementsCompleteCallbackInfoInternal_Get_mA0C12ECED5B4B9CF42E96ADD0CA90C905B7865AA(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_Multicast(OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* currentDelegate = reinterpret_cast<OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenInst(OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenStatic(OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenStaticInvoker(OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_ClosedStaticInvoker(OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallback__ctor_mC4AEC916CEC2B0A868AFC232EB5AE7C074A10F08 (OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback::Invoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallback_Invoke_mA7CAAEA43B2E8B6D5192D3811A7B21E1F79A2FE0 (OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback::BeginInvoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallback_BeginInvoke_m7C8877A4CDBBF0F4ED87AFC4CCFB0BA9BC3384D3 (OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallback::EndInvoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallback_EndInvoke_m60EC71ACE1D3C2ED07FE873A4186E035DA5B28E2 (OnUnlockAchievementsCompleteCallback_t782AB1BD736B182C11532B23B5F1BDE04012C2A9* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_Multicast(OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* currentDelegate = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenInst(OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenStatic(OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___data0, method);
+}
+void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenStaticInvoker(OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* >::Invoke(__this->___method_ptr_0, method, NULL, ___data0);
+}
+void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_ClosedStaticInvoker(OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___data0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276 (OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___data0);
+
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInternal__ctor_m8477FF3181671D96C96F4E825733B1CF0BA2DBAE (OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0_Multicast;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal::Invoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInternal_Invoke_mBD7703FD9C918881CB5F93A6939F5C82AEBA7CC0 (OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___data0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+// System.IAsyncResult Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal::BeginInvoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal&,System.AsyncCallback,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInternal_BeginInvoke_m848036FF54C7EFC0FEEF0D1B57F0D660D1E8C987 (OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___callback1, RuntimeObject* ___object2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	void *__d_args[2] = {0};
+	__d_args[0] = Box(OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4_il2cpp_TypeInfo_var, &*___data0);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___callback1, (RuntimeObject*)___object2);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInternal::EndInvoke(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal&,System.IAsyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInternal_EndInvoke_m8BD1550BF3649D225538FE64F5BA01B6ACD902A4 (OnUnlockAchievementsCompleteCallbackInternal_t01A8146FA9DC0FE8067A6334CCB5C01AA3212276* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___data0, RuntimeObject* ___result1, const RuntimeMethod* method) 
+{
+	void* ___out_args[] = {
+	___data0,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___result1, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_pinvoke(const OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00& unmarshaled, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnUnlockAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_pinvoke_back(const OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_pinvoke& marshaled, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnUnlockAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_pinvoke_cleanup(OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_com(const OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00& unmarshaled, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnUnlockAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_com_back(const OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_com& marshaled, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_2Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'OnUnlockAchievementsCompleteCallbackInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_2Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo
+IL2CPP_EXTERN_C void OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshal_com_cleanup(OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060_inline(_thisAdjusted, ___value0, method);
+}
+// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::get_AchievementsCount()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public uint AchievementsCount { get; set; }
+		uint32_t L_0 = __this->___U3CAchievementsCountU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  uint32_t OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	uint32_t _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::set_AchievementsCount(System.UInt32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, uint32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public uint AchievementsCount { get; set; }
+		uint32_t L_0 = ___value0;
+		__this->___U3CAchievementsCountU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134_AdjustorThunk (RuntimeObject* __this, uint32_t ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<Epic.OnlineServices.Result> Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::GetResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnUnlockAchievementsCompleteCallbackInfo_GetResultCode_mD42BC5F6E8E4C95E2A3D684B8075AEC633A6FA5C (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// return ResultCode;
+		int32_t L_0;
+		L_0 = OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline(__this, NULL);
+		Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B((&L_1), L_0, /*hidden argument*/Nullable_1__ctor_mF78EDFBACB8B2E739C63E897559FDB23360E7D9B_RuntimeMethod_var);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 OnUnlockAchievementsCompleteCallbackInfo_GetResultCode_mD42BC5F6E8E4C95E2A3D684B8075AEC633A6FA5C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	Nullable_1_t3FC14EDF9BBFBAC6ADC5C9F523AF7114560A5E10 _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfo_GetResultCode_mD42BC5F6E8E4C95E2A3D684B8075AEC633A6FA5C(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo::Set(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_Set_m398AA919405DB3501FE3D17BBD31693C6488CCF6 (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819_inline(L_0, NULL);
+		OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientData_m57BCD7622EAA384937F7271F7047663CC939A482(L_2, NULL);
+		OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72_inline(__this, L_3, NULL);
+		// UserId = other.UserId;
+		OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* L_4 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_5;
+		L_5 = OnUnlockAchievementsCompleteCallbackInfoInternal_get_UserId_mC61F578D0CB888C1E81AA9D5E26965AFE5F1869D(L_4, NULL);
+		OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060_inline(__this, L_5, NULL);
+		// AchievementsCount = other.AchievementsCount;
+		OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* L_6 = ___other0;
+		uint32_t L_7;
+		L_7 = OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5_inline(L_6, NULL);
+		OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134_inline(__this, L_7, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfo_Set_m398AA919405DB3501FE3D17BBD31693C6488CCF6_AdjustorThunk (RuntimeObject* __this, OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* ___other0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfo_Set_m398AA919405DB3501FE3D17BBD31693C6488CCF6(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Result Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ResultCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_ResultCode(Epic.OnlineServices.Result)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_inline(_thisAdjusted, ___value0, method);
+}
+// System.Object Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ClientData()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientData_m57BCD7622EAA384937F7271F7047663CC939A482 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		// Helper.Get(m_ClientData, out value);
+		intptr_t L_0 = __this->___m_ClientData_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m78FD2D14FFFF799BB187CCA5C88758257AAC60DF(L_0, (&V_0), NULL);
+		// return value;
+		RuntimeObject* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientData_m57BCD7622EAA384937F7271F7047663CC939A482_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientData_m57BCD7622EAA384937F7271F7047663CC939A482(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_ClientData(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_ClientData);
+		RuntimeObject* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mC2B7D7CAD19CB670F588FF3E1D6D8FB486932A54(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1(_thisAdjusted, ___value0, method);
+}
+// System.IntPtr Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_ClientDataAddress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m79F530E181AF814ECF577F86CF7DFB3BC31B1A17 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  intptr_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m79F530E181AF814ECF577F86CF7DFB3BC31B1A17_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	intptr_t _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m79F530E181AF814ECF577F86CF7DFB3BC31B1A17_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfoInternal_get_UserId_mC61F578D0CB888C1E81AA9D5E26965AFE5F1869D (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* V_0 = NULL;
+	{
+		// Helper.Get(m_UserId, out value);
+		intptr_t L_0 = __this->___m_UserId_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA(L_0, (&V_0), Helper_Get_TisProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC_mBCDDC933F54020E5E5B9FB83235A97DD15BD9DCA_RuntimeMethod_var);
+		// return value;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfoInternal_get_UserId_mC61F578D0CB888C1E81AA9D5E26965AFE5F1869D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfoInternal_get_UserId_mC61F578D0CB888C1E81AA9D5E26965AFE5F1869D(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726(_thisAdjusted, ___value0, method);
+}
+// System.UInt32 Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::get_AchievementsCount()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_AchievementsCount;
+		uint32_t L_0 = __this->___m_AchievementsCount_3;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  uint32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	uint32_t _returnValue;
+	_returnValue = OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::set_AchievementsCount(System.UInt32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, uint32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_AchievementsCount = value;
+		uint32_t L_0 = ___value0;
+		__this->___m_AchievementsCount_3 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_AdjustorThunk (RuntimeObject* __this, uint32_t ___value0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Set(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mDDDC8A5EBCDFA95B329266FA48FBA07436C48778 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// ResultCode = other.ResultCode;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_0 = ___other0;
+		int32_t L_1;
+		L_1 = OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline(L_0, NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_inline(__this, L_1, NULL);
+		// ClientData = other.ClientData;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_2 = ___other0;
+		RuntimeObject* L_3;
+		L_3 = OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_inline(L_2, NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1(__this, L_3, NULL);
+		// UserId = other.UserId;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_4 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_5;
+		L_5 = OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_inline(L_4, NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726(__this, L_5, NULL);
+		// AchievementsCount = other.AchievementsCount;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_6 = ___other0;
+		uint32_t L_7;
+		L_7 = OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_inline(L_6, NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_inline(__this, L_7, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mDDDC8A5EBCDFA95B329266FA48FBA07436C48778_AdjustorThunk (RuntimeObject* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___other0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mDDDC8A5EBCDFA95B329266FA48FBA07436C48778(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mF06BE199CBBE3F2E46CCC4DE180029E5152D9369 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_inline(L_0, Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		// ResultCode = other.Value.ResultCode;
+		Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* L_2 = ___other0;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 L_3;
+		L_3 = Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF(L_2, Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var);
+		V_0 = L_3;
+		int32_t L_4;
+		L_4 = OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline((&V_0), NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_inline(__this, L_4, NULL);
+		// ClientData = other.Value.ClientData;
+		Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* L_5 = ___other0;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 L_6;
+		L_6 = Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF(L_5, Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var);
+		V_0 = L_6;
+		RuntimeObject* L_7;
+		L_7 = OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_inline((&V_0), NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_ClientData_m4D97E47777158AD4B1A1560FA5908276A63F71D1(__this, L_7, NULL);
+		// UserId = other.Value.UserId;
+		Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* L_8 = ___other0;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 L_9;
+		L_9 = Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF(L_8, Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var);
+		V_0 = L_9;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_10;
+		L_10 = OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_inline((&V_0), NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_UserId_m224610BBD36E923A8EE92BB6EAC7EAC065FCD726(__this, L_10, NULL);
+		// AchievementsCount = other.Value.AchievementsCount;
+		Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* L_11 = ___other0;
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00 L_12;
+		L_12 = Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF(L_11, Nullable_1_get_Value_m9E3DEF75136C1EF614E1D876C68525223B96A7CF_RuntimeMethod_var);
+		V_0 = L_12;
+		uint32_t L_13;
+		L_13 = OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_inline((&V_0), NULL);
+		OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_inline(__this, L_13, NULL);
+	}
+
+IL_0058:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mF06BE199CBBE3F2E46CCC4DE180029E5152D9369_AdjustorThunk (RuntimeObject* __this, Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* ___other0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_Set_mF06BE199CBBE3F2E46CCC4DE180029E5152D9369(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Dispose_m7DA01990C68982F715367F749DDC58D5D3D075D1 (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_ClientData);
+		intptr_t* L_0 = (&__this->___m_ClientData_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_1 = (&__this->___m_UserId_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_Dispose_m7DA01990C68982F715367F749DDC58D5D3D075D1_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_Dispose_m7DA01990C68982F715367F749DDC58D5D3D075D1(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfoInternal::Get(Epic.OnlineServices.Achievements.OnUnlockAchievementsCompleteCallbackInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_Get_mD033CB15A7B8C3CEA4E425A825615D27D152493F (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new OnUnlockAchievementsCompleteCallbackInfo();
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00));
+		// output.Set(ref this);
+		OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* L_1 = ___output0;
+		OnUnlockAchievementsCompleteCallbackInfo_Set_m398AA919405DB3501FE3D17BBD31693C6488CCF6(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void OnUnlockAchievementsCompleteCallbackInfoInternal_Get_mD033CB15A7B8C3CEA4E425A825615D27D152493F_AdjustorThunk (RuntimeObject* __this, OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* ___output0, const RuntimeMethod* method)
+{
+	OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4*>(__this + _offset);
+	OnUnlockAchievementsCompleteCallbackInfoInternal_Get_mD033CB15A7B8C3CEA4E425A825615D27D152493F(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.PlayerAchievement
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_pinvoke(const PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F& unmarshaled, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'PlayerAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_pinvoke_back(const PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_pinvoke& marshaled, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F& unmarshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'PlayerAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.PlayerAchievement
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_pinvoke_cleanup(PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_pinvoke& marshaled)
+{
+}
+
+
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.PlayerAchievement
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_com(const PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F& unmarshaled, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'PlayerAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_com_back(const PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_com& marshaled, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F& unmarshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'PlayerAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.PlayerAchievement
+IL2CPP_EXTERN_C void PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshal_com_cleanup(PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66 (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66_inline(_thisAdjusted, ___value0, method);
+}
+// System.Double Epic.OnlineServices.Achievements.PlayerAchievement::get_Progress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public double Progress { get; set; }
+		double L_0 = __this->___U3CProgressU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  double PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	double _returnValue;
+	_returnValue = PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_Progress(System.Double)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11 (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, double ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public double Progress { get; set; }
+		double L_0 = ___value0;
+		__this->___U3CProgressU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11_AdjustorThunk (RuntimeObject* __this, double ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.PlayerAchievement::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870 (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169 (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Achievements.PlayerStatInfo[] Epic.OnlineServices.Achievements.PlayerAchievement::get_StatInfo()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public PlayerStatInfo[] StatInfo { get; set; }
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_0 = __this->___U3CStatInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* _returnValue;
+	_returnValue = PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_StatInfo(Epic.OnlineServices.Achievements.PlayerStatInfo[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public PlayerStatInfo[] StatInfo { get; set; }
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_0 = ___value0;
+		__this->___U3CStatInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CStatInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD_AdjustorThunk (RuntimeObject* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_DisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02 (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String DisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CDisplayNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_DisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String DisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CDisplayNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_Description()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Description { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CDescriptionU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_Description(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Description { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CDescriptionU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDescriptionU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_IconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String IconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CIconURLU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_IconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String IconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CIconURLU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIconURLU3Ek__BackingField_6), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievement::get_FlavorText()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String FlavorText { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CFlavorTextU3Ek__BackingField_7;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String FlavorText { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CFlavorTextU3Ek__BackingField_7 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFlavorTextU3Ek__BackingField_7), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievement::Set(Epic.OnlineServices.Achievements.PlayerAchievementInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievement_Set_mDA9A34331647CA8959FB206C293DF564A35B884D (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// AchievementId = other.AchievementId;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = PlayerAchievementInternal_get_AchievementId_mC95CB3B1C3C213A88F4B30B01C9CEDDC2EC1BAB7(L_0, NULL);
+		PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66_inline(__this, L_1, NULL);
+		// Progress = other.Progress;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_2 = ___other0;
+		double L_3;
+		L_3 = PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE_inline(L_2, NULL);
+		PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11_inline(__this, L_3, NULL);
+		// UnlockTime = other.UnlockTime;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_4 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_5;
+		L_5 = PlayerAchievementInternal_get_UnlockTime_mA4834C5489D09DCE3224E14B98D74BED571FFB27(L_4, NULL);
+		PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169_inline(__this, L_5, NULL);
+		// StatInfo = other.StatInfo;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_6 = ___other0;
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_7;
+		L_7 = PlayerAchievementInternal_get_StatInfo_m9CC41D3DAA88C48402FA667F171977DABA737E5D(L_6, NULL);
+		PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD_inline(__this, L_7, NULL);
+		// DisplayName = other.DisplayName;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_8 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_9;
+		L_9 = PlayerAchievementInternal_get_DisplayName_m0C327E7C796B464CF2CC0A3CAF1A25900E24EF1D(L_8, NULL);
+		PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B_inline(__this, L_9, NULL);
+		// Description = other.Description;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_10 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_11;
+		L_11 = PlayerAchievementInternal_get_Description_mC4F51C6049326602B7ABD44E859E949212BC1609(L_10, NULL);
+		PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC_inline(__this, L_11, NULL);
+		// IconURL = other.IconURL;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_12 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_13;
+		L_13 = PlayerAchievementInternal_get_IconURL_mE74C71E0A7A577AFD1AC5D291AA742A149AD81E2(L_12, NULL);
+		PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF_inline(__this, L_13, NULL);
+		// FlavorText = other.FlavorText;
+		PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* L_14 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_15;
+		L_15 = PlayerAchievementInternal_get_FlavorText_m59A42F3527C8AAE02414F2243B6ADA483DFB8F65(L_14, NULL);
+		PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F_inline(__this, L_15, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievement_Set_mDA9A34331647CA8959FB206C293DF564A35B884D_AdjustorThunk (RuntimeObject* __this, PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* ___other0, const RuntimeMethod* method)
+{
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F*>(__this + _offset);
+	PlayerAchievement_Set_mDA9A34331647CA8959FB206C293DF564A35B884D(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_AchievementId_mC95CB3B1C3C213A88F4B30B01C9CEDDC2EC1BAB7 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_AchievementId, out value);
+		intptr_t L_0 = __this->___m_AchievementId_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_AchievementId_mC95CB3B1C3C213A88F4B30B01C9CEDDC2EC1BAB7_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_AchievementId_mC95CB3B1C3C213A88F4B30B01C9CEDDC2EC1BAB7(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementId);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561(_thisAdjusted, ___value0, method);
+}
+// System.Double Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_Progress()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_Progress;
+		double L_0 = __this->___m_Progress_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  double PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	double _returnValue;
+	_returnValue = PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_Progress(System.Double)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, double ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_Progress = value;
+		double L_0 = ___value0;
+		__this->___m_Progress_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_AdjustorThunk (RuntimeObject* __this, double ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievementInternal_get_UnlockTime_mA4834C5489D09DCE3224E14B98D74BED571FFB27 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// Helper.Get(m_UnlockTime, out value);
+		int64_t L_0 = __this->___m_UnlockTime_3;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m92B3BC2A3B596E05BD019A01272AA5318BBA6456(L_0, (&V_0), NULL);
+		// return value;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievementInternal_get_UnlockTime_mA4834C5489D09DCE3224E14B98D74BED571FFB27_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = PlayerAchievementInternal_get_UnlockTime_mA4834C5489D09DCE3224E14B98D74BED571FFB27(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockTime);
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		int64_t* L_1 = (&__this->___m_UnlockTime_3);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m98F54AEA86421F472116A16A1B20A00B86EE7E22(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Achievements.PlayerStatInfo[] Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_StatInfo()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievementInternal_get_StatInfo_m9CC41D3DAA88C48402FA667F171977DABA737E5D (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* V_0 = NULL;
+	{
+		// Helper.Get<PlayerStatInfoInternal, PlayerStatInfo>(m_StatInfo, out value, m_StatInfoCount);
+		intptr_t L_0 = __this->___m_StatInfo_5;
+		int32_t L_1 = __this->___m_StatInfoCount_4;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B(L_0, (&V_0), L_1, Helper_Get_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_m1F0FBB6D1A09A8F15C6AB080F524A6F25C7FE09B_RuntimeMethod_var);
+		// return value;
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievementInternal_get_StatInfo_m9CC41D3DAA88C48402FA667F171977DABA737E5D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_StatInfo_m9CC41D3DAA88C48402FA667F171977DABA737E5D(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_StatInfo(Epic.OnlineServices.Achievements.PlayerStatInfo[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set<PlayerStatInfo, PlayerStatInfoInternal>(ref value, ref m_StatInfo, out m_StatInfoCount);
+		intptr_t* L_0 = (&__this->___m_StatInfo_5);
+		int32_t* L_1 = (&__this->___m_StatInfoCount_4);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75((&___value0), L_0, L_1, Helper_Set_TisPlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_TisPlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633_m1D36AB37C9A72B923A6053E1614F68CF1E177E75_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC_AdjustorThunk (RuntimeObject* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_DisplayName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_DisplayName_m0C327E7C796B464CF2CC0A3CAF1A25900E24EF1D (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_DisplayName, out value);
+		intptr_t L_0 = __this->___m_DisplayName_6;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_DisplayName_m0C327E7C796B464CF2CC0A3CAF1A25900E24EF1D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_DisplayName_m0C327E7C796B464CF2CC0A3CAF1A25900E24EF1D(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_DisplayName(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_DisplayName);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_DisplayName_6);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_Description()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_Description_mC4F51C6049326602B7ABD44E859E949212BC1609 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_Description, out value);
+		intptr_t L_0 = __this->___m_Description_7;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_Description_mC4F51C6049326602B7ABD44E859E949212BC1609_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_Description_mC4F51C6049326602B7ABD44E859E949212BC1609(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_Description(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_Description);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_Description_7);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_IconURL()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_IconURL_mE74C71E0A7A577AFD1AC5D291AA742A149AD81E2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_IconURL, out value);
+		intptr_t L_0 = __this->___m_IconURL_8;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_IconURL_mE74C71E0A7A577AFD1AC5D291AA742A149AD81E2_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_IconURL_mE74C71E0A7A577AFD1AC5D291AA742A149AD81E2(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_IconURL(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_IconURL);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_IconURL_8);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerAchievementInternal::get_FlavorText()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_FlavorText_m59A42F3527C8AAE02414F2243B6ADA483DFB8F65 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_FlavorText, out value);
+		intptr_t L_0 = __this->___m_FlavorText_9;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievementInternal_get_FlavorText_m59A42F3527C8AAE02414F2243B6ADA483DFB8F65_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerAchievementInternal_get_FlavorText_m59A42F3527C8AAE02414F2243B6ADA483DFB8F65(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::set_FlavorText(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_FlavorText);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_FlavorText_9);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Set(Epic.OnlineServices.Achievements.PlayerAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Set_m18D1266C388765ED6185172F75B80C749FCA9BA9 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.PlayerachievementApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// AchievementId = other.AchievementId;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_inline(L_0, NULL);
+		PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561(__this, L_1, NULL);
+		// Progress = other.Progress;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_2 = ___other0;
+		double L_3;
+		L_3 = PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_inline(L_2, NULL);
+		PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_inline(__this, L_3, NULL);
+		// UnlockTime = other.UnlockTime;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_4 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_5;
+		L_5 = PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_inline(L_4, NULL);
+		PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7(__this, L_5, NULL);
+		// StatInfo = other.StatInfo;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_6 = ___other0;
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_7;
+		L_7 = PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_inline(L_6, NULL);
+		PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC(__this, L_7, NULL);
+		// DisplayName = other.DisplayName;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_8 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_9;
+		L_9 = PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_inline(L_8, NULL);
+		PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4(__this, L_9, NULL);
+		// Description = other.Description;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_10 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_11;
+		L_11 = PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_inline(L_10, NULL);
+		PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43(__this, L_11, NULL);
+		// IconURL = other.IconURL;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_12 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_13;
+		L_13 = PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_inline(L_12, NULL);
+		PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364(__this, L_13, NULL);
+		// FlavorText = other.FlavorText;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_14 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_15;
+		L_15 = PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_inline(L_14, NULL);
+		PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE(__this, L_15, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_Set_m18D1266C388765ED6185172F75B80C749FCA9BA9_AdjustorThunk (RuntimeObject* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___other0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_Set_m18D1266C388765ED6185172F75B80C749FCA9BA9(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.PlayerAchievement>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Set_mE2E56612029C1F5E1ACDA24987D3AD67105F9467 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_inline(L_0, Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.PlayerachievementApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// AchievementId = other.Value.AchievementId;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_2 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_3;
+		L_3 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_2, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_3;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_4;
+		L_4 = PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_AchievementId_m241F4D3C7F109159676FDEA72C7E01BF22E60561(__this, L_4, NULL);
+		// Progress = other.Value.Progress;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_5 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_6;
+		L_6 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_5, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_6;
+		double L_7;
+		L_7 = PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_inline(__this, L_7, NULL);
+		// UnlockTime = other.Value.UnlockTime;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_8 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_9;
+		L_9 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_8, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_9;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_10;
+		L_10 = PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_UnlockTime_m0E59E76E78356901161268D2ECD7445819D0EAB7(__this, L_10, NULL);
+		// StatInfo = other.Value.StatInfo;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_11 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_12;
+		L_12 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_11, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_12;
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_13;
+		L_13 = PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_StatInfo_m0260D6D76C1C1BE3EEB1DE6BDB666539046154BC(__this, L_13, NULL);
+		// DisplayName = other.Value.DisplayName;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_14 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_15;
+		L_15 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_14, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_15;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_16;
+		L_16 = PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_DisplayName_m4FE18AD7E8C9E45D435041F9A05EC797A0023CE4(__this, L_16, NULL);
+		// Description = other.Value.Description;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_17 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_18;
+		L_18 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_17, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_18;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_19;
+		L_19 = PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_Description_m364322EE0903D0100A4679DE3DF670A380153A43(__this, L_19, NULL);
+		// IconURL = other.Value.IconURL;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_20 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_21;
+		L_21 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_20, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_21;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_22;
+		L_22 = PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_IconURL_m3831D64A19A4BFF6A930BD972680D4CF3F48A364(__this, L_22, NULL);
+		// FlavorText = other.Value.FlavorText;
+		Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* L_23 = ___other0;
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F L_24;
+		L_24 = Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB(L_23, Nullable_1_get_Value_m56916C9DC555DBF1CD811C5683D8ADAD484822BB_RuntimeMethod_var);
+		V_0 = L_24;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_25;
+		L_25 = PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_inline((&V_0), NULL);
+		PlayerAchievementInternal_set_FlavorText_mB64ED2619277A6A91A8F3F14EB07D1D4F3A6E7AE(__this, L_25, NULL);
+	}
+
+IL_00b2:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_Set_mE2E56612029C1F5E1ACDA24987D3AD67105F9467_AdjustorThunk (RuntimeObject* __this, Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* ___other0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_Set_mE2E56612029C1F5E1ACDA24987D3AD67105F9467(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Dispose_mCEB3D0DBD3998438F8FFB8CE558437035EB0B2B2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_AchievementId);
+		intptr_t* L_0 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_StatInfo);
+		intptr_t* L_1 = (&__this->___m_StatInfo_5);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// Helper.Dispose(ref m_DisplayName);
+		intptr_t* L_2 = (&__this->___m_DisplayName_6);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_2, NULL);
+		// Helper.Dispose(ref m_Description);
+		intptr_t* L_3 = (&__this->___m_Description_7);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_3, NULL);
+		// Helper.Dispose(ref m_IconURL);
+		intptr_t* L_4 = (&__this->___m_IconURL_8);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_4, NULL);
+		// Helper.Dispose(ref m_FlavorText);
+		intptr_t* L_5 = (&__this->___m_FlavorText_9);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_Dispose_mCEB3D0DBD3998438F8FFB8CE558437035EB0B2B2_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_Dispose_mCEB3D0DBD3998438F8FFB8CE558437035EB0B2B2(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerAchievementInternal::Get(Epic.OnlineServices.Achievements.PlayerAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAchievementInternal_Get_m4D7FF3D7F1E48A209D9BE5DF88D0F1F5DC83F8A2 (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new PlayerAchievement();
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F));
+		// output.Set(ref this);
+		PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* L_1 = ___output0;
+		PlayerAchievement_Set_mDA9A34331647CA8959FB206C293DF564A35B884D(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerAchievementInternal_Get_m4D7FF3D7F1E48A209D9BE5DF88D0F1F5DC83F8A2_AdjustorThunk (RuntimeObject* __this, PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* ___output0, const RuntimeMethod* method)
+{
+	PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78*>(__this + _offset);
+	PlayerAchievementInternal_Get_m4D7FF3D7F1E48A209D9BE5DF88D0F1F5DC83F8A2(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.PlayerStatInfo
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'PlayerStatInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke_back(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'PlayerStatInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.PlayerStatInfo
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_pinvoke_cleanup(PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.PlayerStatInfo
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'PlayerStatInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com_back(const PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47& unmarshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'PlayerStatInfo': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.PlayerStatInfo
+IL2CPP_EXTERN_C void PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshal_com_cleanup(PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerStatInfo::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141 (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CNameU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10 (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10_inline(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::get_CurrentValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26 (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int CurrentValue { get; set; }
+		int32_t L_0 = __this->___U3CCurrentValueU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_CurrentValue(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144 (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int CurrentValue { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CCurrentValueU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144_inline(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfo::get_ThresholdValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int ThresholdValue { get; set; }
+		int32_t L_0 = __this->___U3CThresholdValueU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::set_ThresholdValue(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int ThresholdValue { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CThresholdValueU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfo::Set(Epic.OnlineServices.Achievements.PlayerStatInfoInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfo_Set_m18D5B79551B6EDE0097A939968DDAE2FB5B5467A (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// Name = other.Name;
+		PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = PlayerStatInfoInternal_get_Name_mBDA8E6EFF3A6AC6EE7A5A50AD0AED00FBEDE0292(L_0, NULL);
+		PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10_inline(__this, L_1, NULL);
+		// CurrentValue = other.CurrentValue;
+		PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* L_2 = ___other0;
+		int32_t L_3;
+		L_3 = PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908_inline(L_2, NULL);
+		PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144_inline(__this, L_3, NULL);
+		// ThresholdValue = other.ThresholdValue;
+		PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* L_4 = ___other0;
+		int32_t L_5;
+		L_5 = PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C_inline(L_4, NULL);
+		PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D_inline(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfo_Set_m18D5B79551B6EDE0097A939968DDAE2FB5B5467A_AdjustorThunk (RuntimeObject* __this, PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* ___other0, const RuntimeMethod* method)
+{
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47*>(__this + _offset);
+	PlayerStatInfo_Set_m18D5B79551B6EDE0097A939968DDAE2FB5B5467A(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfoInternal_get_Name_mBDA8E6EFF3A6AC6EE7A5A50AD0AED00FBEDE0292 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_Name, out value);
+		intptr_t L_0 = __this->___m_Name_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfoInternal_get_Name_mBDA8E6EFF3A6AC6EE7A5A50AD0AED00FBEDE0292_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = PlayerStatInfoInternal_get_Name_mBDA8E6EFF3A6AC6EE7A5A50AD0AED00FBEDE0292(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_Name);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_Name_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_CurrentValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_CurrentValue;
+		int32_t L_0 = __this->___m_CurrentValue_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_CurrentValue(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_CurrentValue = value;
+		int32_t L_0 = ___value0;
+		__this->___m_CurrentValue_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_inline(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.PlayerStatInfoInternal::get_ThresholdValue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ThresholdValue;
+		int32_t L_0 = __this->___m_ThresholdValue_3;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::set_ThresholdValue(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ThresholdValue = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ThresholdValue_3 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Set(Epic.OnlineServices.Achievements.PlayerStatInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Set_m75F4EA03592EBA2BBCB1D9818A4A22B34667ECCB (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.PlayerstatinfoApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// Name = other.Name;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_inline(L_0, NULL);
+		PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D(__this, L_1, NULL);
+		// CurrentValue = other.CurrentValue;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* L_2 = ___other0;
+		int32_t L_3;
+		L_3 = PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_inline(L_2, NULL);
+		PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_inline(__this, L_3, NULL);
+		// ThresholdValue = other.ThresholdValue;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* L_4 = ___other0;
+		int32_t L_5;
+		L_5 = PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_inline(L_4, NULL);
+		PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_inline(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_Set_m75F4EA03592EBA2BBCB1D9818A4A22B34667ECCB_AdjustorThunk (RuntimeObject* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___other0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_Set_m75F4EA03592EBA2BBCB1D9818A4A22B34667ECCB(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.PlayerStatInfo>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Set_mFB20AE35B1B7A082D5563656FA94D6779B25065B (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_inline(L_0, Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.PlayerstatinfoApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// Name = other.Value.Name;
+		Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* L_2 = ___other0;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 L_3;
+		L_3 = Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492(L_2, Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_RuntimeMethod_var);
+		V_0 = L_3;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_4;
+		L_4 = PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_inline((&V_0), NULL);
+		PlayerStatInfoInternal_set_Name_m20CDF5D919793C03020A967EAA049451E3E78E9D(__this, L_4, NULL);
+		// CurrentValue = other.Value.CurrentValue;
+		Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* L_5 = ___other0;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 L_6;
+		L_6 = Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492(L_5, Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_RuntimeMethod_var);
+		V_0 = L_6;
+		int32_t L_7;
+		L_7 = PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_inline((&V_0), NULL);
+		PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_inline(__this, L_7, NULL);
+		// ThresholdValue = other.Value.ThresholdValue;
+		Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* L_8 = ___other0;
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47 L_9;
+		L_9 = Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492(L_8, Nullable_1_get_Value_m460247DBFB431CEB5EF5540557CB9921144A1492_RuntimeMethod_var);
+		V_0 = L_9;
+		int32_t L_10;
+		L_10 = PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_inline((&V_0), NULL);
+		PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_inline(__this, L_10, NULL);
+	}
+
+IL_004b:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_Set_mFB20AE35B1B7A082D5563656FA94D6779B25065B_AdjustorThunk (RuntimeObject* __this, Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* ___other0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_Set_mFB20AE35B1B7A082D5563656FA94D6779B25065B(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Dispose_m87C05F705D366B574816075A149BE187094A9725 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_Name);
+		intptr_t* L_0 = (&__this->___m_Name_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_Dispose_m87C05F705D366B574816075A149BE187094A9725_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_Dispose_m87C05F705D366B574816075A149BE187094A9725(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.PlayerStatInfoInternal::Get(Epic.OnlineServices.Achievements.PlayerStatInfo&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_Get_m556706D1827B5BE9C5CF3B5C290FC96AA6163383 (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new PlayerStatInfo();
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47));
+		// output.Set(ref this);
+		PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* L_1 = ___output0;
+		PlayerStatInfo_Set_m18D5B79551B6EDE0097A939968DDAE2FB5B5467A(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void PlayerStatInfoInternal_Get_m556706D1827B5BE9C5CF3B5C290FC96AA6163383_AdjustorThunk (RuntimeObject* __this, PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* ___output0, const RuntimeMethod* method)
+{
+	PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633*>(__this + _offset);
+	PlayerStatInfoInternal_Get_m556706D1827B5BE9C5CF3B5C290FC96AA6163383(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_pinvoke(const QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920& unmarshaled, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CLocalUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<LocalUserId>k__BackingField' of type 'QueryDefinitionsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CLocalUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_pinvoke_back(const QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_pinvoke& marshaled, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920& unmarshaled)
+{
+	Exception_t* ___U3CLocalUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<LocalUserId>k__BackingField' of type 'QueryDefinitionsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CLocalUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_pinvoke_cleanup(QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_com(const QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920& unmarshaled, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CLocalUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<LocalUserId>k__BackingField' of type 'QueryDefinitionsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CLocalUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_com_back(const QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_com& marshaled, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920& unmarshaled)
+{
+	Exception_t* ___U3CLocalUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<LocalUserId>k__BackingField' of type 'QueryDefinitionsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CLocalUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.QueryDefinitionsOptions
+IL2CPP_EXTERN_C void QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshal_com_cleanup(QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_LocalUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44 (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CLocalUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_LocalUserId_m2C7D92EDBA277FAD268121E5D5295DA3E3087110 (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CLocalUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CLocalUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptions_set_LocalUserId_m2C7D92EDBA277FAD268121E5D5295DA3E3087110_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	QueryDefinitionsOptions_set_LocalUserId_m2C7D92EDBA277FAD268121E5D5295DA3E3087110_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.EpicAccountId Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_EpicUserId_DEPRECATED()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public EpicAccountId EpicUserId_DEPRECATED { get; set; }
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_0 = __this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* _returnValue;
+	_returnValue = QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_EpicUserId_DEPRECATED(Epic.OnlineServices.EpicAccountId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_EpicUserId_DEPRECATED_mF662C4391D3C7989F5178890E80100C53D1667F3 (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public EpicAccountId EpicUserId_DEPRECATED { get; set; }
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_0 = ___value0;
+		__this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptions_set_EpicUserId_DEPRECATED_mF662C4391D3C7989F5178890E80100C53D1667F3_AdjustorThunk (RuntimeObject* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	QueryDefinitionsOptions_set_EpicUserId_DEPRECATED_mF662C4391D3C7989F5178890E80100C53D1667F3_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.QueryDefinitionsOptions::get_HiddenAchievementIds_DEPRECATED()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20 (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] HiddenAchievementIds_DEPRECATED { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* _returnValue;
+	_returnValue = QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptions::set_HiddenAchievementIds_DEPRECATED(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_HiddenAchievementIds_DEPRECATED_mA298B4507CB8F12346DCA0D05D8D23B92BF14F2F (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] HiddenAchievementIds_DEPRECATED { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptions_set_HiddenAchievementIds_DEPRECATED_mA298B4507CB8F12346DCA0D05D8D23B92BF14F2F_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920*>(__this + _offset);
+	QueryDefinitionsOptions_set_HiddenAchievementIds_DEPRECATED_mA298B4507CB8F12346DCA0D05D8D23B92BF14F2F_inline(_thisAdjusted, ___value0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_LocalUserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_LocalUserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_EpicUserId_DEPRECATED(Epic.OnlineServices.EpicAccountId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_EpicUserId_DEPRECATED);
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_EpicUserId_DEPRECATED_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A_AdjustorThunk (RuntimeObject* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::set_HiddenAchievementIds_DEPRECATED(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_HiddenAchievementIds_DEPRECATED, true, out m_HiddenAchievementsCount_DEPRECATED);
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_HiddenAchievementIds_DEPRECATED_3);
+		uint32_t* L_2 = (&__this->___m_HiddenAchievementsCount_DEPRECATED_4);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F(L_0, L_1, (bool)1, L_2, Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Set(Epic.OnlineServices.Achievements.QueryDefinitionsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Set_m1D5B2F6E8F996C34C11683AD6B4FC00EFC03A882 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.QuerydefinitionsApiLatest;
+		__this->___m_ApiVersion_0 = 3;
+		// LocalUserId = other.LocalUserId;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* L_0 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1;
+		L_1 = QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_inline(L_0, NULL);
+		QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330(__this, L_1, NULL);
+		// EpicUserId_DEPRECATED = other.EpicUserId_DEPRECATED;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* L_2 = ___other0;
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_3;
+		L_3 = QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_inline(L_2, NULL);
+		QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A(__this, L_3, NULL);
+		// HiddenAchievementIds_DEPRECATED = other.HiddenAchievementIds_DEPRECATED;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* L_4 = ___other0;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_5;
+		L_5 = QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_inline(L_4, NULL);
+		QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4(__this, L_5, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_Set_m1D5B2F6E8F996C34C11683AD6B4FC00EFC03A882_AdjustorThunk (RuntimeObject* __this, QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* ___other0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_Set_m1D5B2F6E8F996C34C11683AD6B4FC00EFC03A882(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.QueryDefinitionsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Set_m7B997FE533068CD3CA9DD92516EA1A94911D34A3 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_inline(L_0, Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.QuerydefinitionsApiLatest;
+		__this->___m_ApiVersion_0 = 3;
+		// LocalUserId = other.Value.LocalUserId;
+		Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* L_2 = ___other0;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 L_3;
+		L_3 = Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F(L_2, Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_RuntimeMethod_var);
+		V_0 = L_3;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_4;
+		L_4 = QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_inline((&V_0), NULL);
+		QueryDefinitionsOptionsInternal_set_LocalUserId_mE9B94D6F2268B002B269A0B897AD6AB346476330(__this, L_4, NULL);
+		// EpicUserId_DEPRECATED = other.Value.EpicUserId_DEPRECATED;
+		Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* L_5 = ___other0;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 L_6;
+		L_6 = Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F(L_5, Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_RuntimeMethod_var);
+		V_0 = L_6;
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_7;
+		L_7 = QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_inline((&V_0), NULL);
+		QueryDefinitionsOptionsInternal_set_EpicUserId_DEPRECATED_mE2467F5F87007285D8533ADA0B856874C48DF15A(__this, L_7, NULL);
+		// HiddenAchievementIds_DEPRECATED = other.Value.HiddenAchievementIds_DEPRECATED;
+		Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* L_8 = ___other0;
+		QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920 L_9;
+		L_9 = Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F(L_8, Nullable_1_get_Value_m89ABC85CC9732BB19846C88A02FE80940B8A5C9F_RuntimeMethod_var);
+		V_0 = L_9;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_10;
+		L_10 = QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_inline((&V_0), NULL);
+		QueryDefinitionsOptionsInternal_set_HiddenAchievementIds_DEPRECATED_mB607217D3A87F538CDD83B756572F8DEAAF8F1A4(__this, L_10, NULL);
+	}
+
+IL_004b:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_Set_m7B997FE533068CD3CA9DD92516EA1A94911D34A3_AdjustorThunk (RuntimeObject* __this, Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* ___other0, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_Set_m7B997FE533068CD3CA9DD92516EA1A94911D34A3(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryDefinitionsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryDefinitionsOptionsInternal_Dispose_m7E9A7EE91D718C2AF77077B7DD3DC8E0A21D9AB6 (QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_LocalUserId);
+		intptr_t* L_0 = (&__this->___m_LocalUserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_EpicUserId_DEPRECATED);
+		intptr_t* L_1 = (&__this->___m_EpicUserId_DEPRECATED_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// Helper.Dispose(ref m_HiddenAchievementIds_DEPRECATED);
+		intptr_t* L_2 = (&__this->___m_HiddenAchievementIds_DEPRECATED_3);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_2, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryDefinitionsOptionsInternal_Dispose_m7E9A7EE91D718C2AF77077B7DD3DC8E0A21D9AB6_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryDefinitionsOptionsInternal_t1B6FE1F310F844DEA77B7730683ABDC9F5BD78DA*>(__this + _offset);
+	QueryDefinitionsOptionsInternal_Dispose_m7E9A7EE91D718C2AF77077B7DD3DC8E0A21D9AB6(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_pinvoke(const QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230& unmarshaled, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CTargetUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<TargetUserId>k__BackingField' of type 'QueryPlayerAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CTargetUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_pinvoke_back(const QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_pinvoke& marshaled, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230& unmarshaled)
+{
+	Exception_t* ___U3CTargetUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<TargetUserId>k__BackingField' of type 'QueryPlayerAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CTargetUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_pinvoke_cleanup(QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_com(const QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230& unmarshaled, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CTargetUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<TargetUserId>k__BackingField' of type 'QueryPlayerAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CTargetUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_com_back(const QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_com& marshaled, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230& unmarshaled)
+{
+	Exception_t* ___U3CTargetUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<TargetUserId>k__BackingField' of type 'QueryPlayerAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CTargetUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions
+IL2CPP_EXTERN_C void QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshal_com_cleanup(QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::get_TargetUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374 (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId TargetUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CTargetUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::set_TargetUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_TargetUserId_mACDD43D28E059034847A0C2C870F221697BA6A6B (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId TargetUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CTargetUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTargetUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptions_set_TargetUserId_mACDD43D28E059034847A0C2C870F221697BA6A6B_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230*>(__this + _offset);
+	QueryPlayerAchievementsOptions_set_TargetUserId_mACDD43D28E059034847A0C2C870F221697BA6A6B_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::get_LocalUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4 (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CLocalUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_LocalUserId_m432BFCA7AE23C3B6FA9BCCE3A74FB1F26E1779BA (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CLocalUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CLocalUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptions_set_LocalUserId_m432BFCA7AE23C3B6FA9BCCE3A74FB1F26E1779BA_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230*>(__this + _offset);
+	QueryPlayerAchievementsOptions_set_LocalUserId_m432BFCA7AE23C3B6FA9BCCE3A74FB1F26E1779BA_inline(_thisAdjusted, ___value0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::set_TargetUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_TargetUserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_TargetUserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD*>(__this + _offset);
+	QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::set_LocalUserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_LocalUserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_LocalUserId_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD*>(__this + _offset);
+	QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Set(Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Set_m93A869368C0494D0109ABEBAD6D5DF2322698ACD (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.QueryplayerachievementsApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// TargetUserId = other.TargetUserId;
+		QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* L_0 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1;
+		L_1 = QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_inline(L_0, NULL);
+		QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9(__this, L_1, NULL);
+		// LocalUserId = other.LocalUserId;
+		QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* L_2 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_3;
+		L_3 = QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_inline(L_2, NULL);
+		QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptionsInternal_Set_m93A869368C0494D0109ABEBAD6D5DF2322698ACD_AdjustorThunk (RuntimeObject* __this, QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* ___other0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD*>(__this + _offset);
+	QueryPlayerAchievementsOptionsInternal_Set_m93A869368C0494D0109ABEBAD6D5DF2322698ACD(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Set_m12B945E2DBFF78E40DCB279DA721C520103DA201 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_inline(L_0, Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.QueryplayerachievementsApiLatest;
+		__this->___m_ApiVersion_0 = 2;
+		// TargetUserId = other.Value.TargetUserId;
+		Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* L_2 = ___other0;
+		QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 L_3;
+		L_3 = Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6(L_2, Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_RuntimeMethod_var);
+		V_0 = L_3;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_4;
+		L_4 = QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_inline((&V_0), NULL);
+		QueryPlayerAchievementsOptionsInternal_set_TargetUserId_m17B5A36FF6A22432806A5CA8ABD807A0D55D1CC9(__this, L_4, NULL);
+		// LocalUserId = other.Value.LocalUserId;
+		Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* L_5 = ___other0;
+		QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230 L_6;
+		L_6 = Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6(L_5, Nullable_1_get_Value_mA1010C6BC2B0EC1351E048AEDF43BB76676AE2C6_RuntimeMethod_var);
+		V_0 = L_6;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_7;
+		L_7 = QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_inline((&V_0), NULL);
+		QueryPlayerAchievementsOptionsInternal_set_LocalUserId_m11B49C5ED00FE652E4FF1D432C2BBB1D60015877(__this, L_7, NULL);
+	}
+
+IL_0037:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptionsInternal_Set_m12B945E2DBFF78E40DCB279DA721C520103DA201_AdjustorThunk (RuntimeObject* __this, Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* ___other0, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD*>(__this + _offset);
+	QueryPlayerAchievementsOptionsInternal_Set_m12B945E2DBFF78E40DCB279DA721C520103DA201(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.QueryPlayerAchievementsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptionsInternal_Dispose_mC42784F13B6005F8AAD04E427DFCD72A190B1C86 (QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_TargetUserId);
+		intptr_t* L_0 = (&__this->___m_TargetUserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_LocalUserId);
+		intptr_t* L_1 = (&__this->___m_LocalUserId_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void QueryPlayerAchievementsOptionsInternal_Dispose_mC42784F13B6005F8AAD04E427DFCD72A190B1C86_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<QueryPlayerAchievementsOptionsInternal_t25E08A4A96986B246AB6D2782C097A01724AA6DD*>(__this + _offset);
+	QueryPlayerAchievementsOptionsInternal_Dispose_mC42784F13B6005F8AAD04E427DFCD72A190B1C86(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.StatThresholds
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_pinvoke(const StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3& unmarshaled, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'StatThresholds': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_pinvoke_back(const StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke& marshaled, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3& unmarshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'StatThresholds': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.StatThresholds
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_pinvoke_cleanup(StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.StatThresholds
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_com(const StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3& unmarshaled, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'StatThresholds': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_com_back(const StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com& marshaled, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3& unmarshaled)
+{
+	Exception_t* ___U3CNameU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<Name>k__BackingField' of type 'StatThresholds': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CNameU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.StatThresholds
+IL2CPP_EXTERN_C void StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshal_com_cleanup(StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.StatThresholds::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449 (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CNameU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372 (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3*>(__this + _offset);
+	StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372_inline(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.StatThresholds::get_Threshold()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int Threshold { get; set; }
+		int32_t L_0 = __this->___U3CThresholdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::set_Threshold(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653 (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int Threshold { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CThresholdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3*>(__this + _offset);
+	StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholds::Set(Epic.OnlineServices.Achievements.StatThresholdsInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholds_Set_m82446AFE8F91336A49410FFDAC0499FB1A41EB6A (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// Name = other.Name;
+		StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = StatThresholdsInternal_get_Name_mDCC2D69AB250AB2DC0BB5DCBFCF67FD8FCCD73E7(L_0, NULL);
+		StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372_inline(__this, L_1, NULL);
+		// Threshold = other.Threshold;
+		StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* L_2 = ___other0;
+		int32_t L_3;
+		L_3 = StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530_inline(L_2, NULL);
+		StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653_inline(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholds_Set_m82446AFE8F91336A49410FFDAC0499FB1A41EB6A_AdjustorThunk (RuntimeObject* __this, StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* ___other0, const RuntimeMethod* method)
+{
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3*>(__this + _offset);
+	StatThresholds_Set_m82446AFE8F91336A49410FFDAC0499FB1A41EB6A(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.StatThresholdsInternal::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholdsInternal_get_Name_mDCC2D69AB250AB2DC0BB5DCBFCF67FD8FCCD73E7 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_Name, out value);
+		intptr_t L_0 = __this->___m_Name_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholdsInternal_get_Name_mDCC2D69AB250AB2DC0BB5DCBFCF67FD8FCCD73E7_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = StatThresholdsInternal_get_Name_mDCC2D69AB250AB2DC0BB5DCBFCF67FD8FCCD73E7(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::set_Name(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_Name);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_Name_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6(_thisAdjusted, ___value0, method);
+}
+// System.Int32 Epic.OnlineServices.Achievements.StatThresholdsInternal::get_Threshold()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_Threshold;
+		int32_t L_0 = __this->___m_Threshold_2;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::set_Threshold(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_Threshold = value;
+		int32_t L_0 = ___value0;
+		__this->___m_Threshold_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_AdjustorThunk (RuntimeObject* __this, int32_t ___value0, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Set(Epic.OnlineServices.Achievements.StatThresholds&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Set_m67A21E38108ADB9A594963E3F0D34E47251040F5 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.StatthresholdsApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// Name = other.Name;
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_inline(L_0, NULL);
+		StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6(__this, L_1, NULL);
+		// Threshold = other.Threshold;
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* L_2 = ___other0;
+		int32_t L_3;
+		L_3 = StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_inline(L_2, NULL);
+		StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_inline(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_Set_m67A21E38108ADB9A594963E3F0D34E47251040F5_AdjustorThunk (RuntimeObject* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___other0, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_Set_m67A21E38108ADB9A594963E3F0D34E47251040F5(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.StatThresholds>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Set_m7C0A398BCCE5AAE4FD2C6F7FAB6E130FB5893D11 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_inline(L_0, Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.StatthresholdsApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// Name = other.Value.Name;
+		Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* L_2 = ___other0;
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 L_3;
+		L_3 = Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498(L_2, Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_RuntimeMethod_var);
+		V_0 = L_3;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_4;
+		L_4 = StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_inline((&V_0), NULL);
+		StatThresholdsInternal_set_Name_m201C670C684580F73AB8CB3C168A1463B5201DA6(__this, L_4, NULL);
+		// Threshold = other.Value.Threshold;
+		Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* L_5 = ___other0;
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3 L_6;
+		L_6 = Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498(L_5, Nullable_1_get_Value_mE48E7679D4173F81EC9A9E14EDC4EA2C730BC498_RuntimeMethod_var);
+		V_0 = L_6;
+		int32_t L_7;
+		L_7 = StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_inline((&V_0), NULL);
+		StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_inline(__this, L_7, NULL);
+	}
+
+IL_0037:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_Set_m7C0A398BCCE5AAE4FD2C6F7FAB6E130FB5893D11_AdjustorThunk (RuntimeObject* __this, Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* ___other0, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_Set_m7C0A398BCCE5AAE4FD2C6F7FAB6E130FB5893D11(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Dispose_m7564B8203594A4046CAC5E720E8F74837DCE99A4 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_Name);
+		intptr_t* L_0 = (&__this->___m_Name_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_Dispose_m7564B8203594A4046CAC5E720E8F74837DCE99A4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_Dispose_m7564B8203594A4046CAC5E720E8F74837DCE99A4(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.StatThresholdsInternal::Get(Epic.OnlineServices.Achievements.StatThresholds&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StatThresholdsInternal_Get_m0AAE5FD3AF548645785A4686A3A83C41D17A7752 (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new StatThresholds();
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3));
+		// output.Set(ref this);
+		StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* L_1 = ___output0;
+		StatThresholds_Set_m82446AFE8F91336A49410FFDAC0499FB1A41EB6A(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StatThresholdsInternal_Get_m0AAE5FD3AF548645785A4686A3A83C41D17A7752_AdjustorThunk (RuntimeObject* __this, StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* ___output0, const RuntimeMethod* method)
+{
+	StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82*>(__this + _offset);
+	StatThresholdsInternal_Get_m0AAE5FD3AF548645785A4686A3A83C41D17A7752(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_pinvoke(const UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2& unmarshaled, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'UnlockAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_pinvoke_back(const UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_pinvoke& marshaled, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'UnlockAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_pinvoke_cleanup(UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_com(const UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2& unmarshaled, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'UnlockAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_com_back(const UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_com& marshaled, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2& unmarshaled)
+{
+	Exception_t* ___U3CUserIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<UserId>k__BackingField' of type 'UnlockAchievementsOptions': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CUserIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.UnlockAchievementsOptions
+IL2CPP_EXTERN_C void UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshal_com_cleanup(UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.ProductUserId Epic.OnlineServices.Achievements.UnlockAchievementsOptions::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2*>(__this + _offset);
+	ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* _returnValue;
+	_returnValue = UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptions::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_UserId_m3BA20E60B19B7F115661529E8C8CEEFA79D4FCC9 (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptions_set_UserId_m3BA20E60B19B7F115661529E8C8CEEFA79D4FCC9_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2*>(__this + _offset);
+	UnlockAchievementsOptions_set_UserId_m3BA20E60B19B7F115661529E8C8CEEFA79D4FCC9_inline(_thisAdjusted, ___value0, method);
+}
+// Epic.OnlineServices.Utf8String[] Epic.OnlineServices.Achievements.UnlockAchievementsOptions::get_AchievementIds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CAchievementIdsU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2*>(__this + _offset);
+	Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* _returnValue;
+	_returnValue = UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptions::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_AchievementIds_m5025AEC13FD5FB3BA2741A0CD79F5FD835AF510A (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CAchievementIdsU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdsU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptions_set_AchievementIds_m5025AEC13FD5FB3BA2741A0CD79F5FD835AF510A_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2*>(__this + _offset);
+	UnlockAchievementsOptions_set_AchievementIds_m5025AEC13FD5FB3BA2741A0CD79F5FD835AF510A_inline(_thisAdjusted, ___value0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::set_UserId(Epic.OnlineServices.ProductUserId)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UserId);
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m9F8211DB34BA9213228148FEFB791CFA9E79076F(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B_AdjustorThunk (RuntimeObject* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648*>(__this + _offset);
+	UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::set_AchievementIds(Epic.OnlineServices.Utf8String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementIds, true, out m_AchievementsCount);
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementIds_2);
+		uint32_t* L_2 = (&__this->___m_AchievementsCount_3);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F(L_0, L_1, (bool)1, L_2, Helper_Set_TisUtf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE_m19CBAB2FFF0EC6AEC0D2A60FCAE5239CC644059F_RuntimeMethod_var);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0_AdjustorThunk (RuntimeObject* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648*>(__this + _offset);
+	UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Set(Epic.OnlineServices.Achievements.UnlockAchievementsOptions&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Set_m01462EEC5719928AA5BEB235EDDB85889CF91A30 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.UnlockachievementsApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.UserId;
+		UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* L_0 = ___other0;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_1;
+		L_1 = UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_inline(L_0, NULL);
+		UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B(__this, L_1, NULL);
+		// AchievementIds = other.AchievementIds;
+		UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* L_2 = ___other0;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_3;
+		L_3 = UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_inline(L_2, NULL);
+		UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptionsInternal_Set_m01462EEC5719928AA5BEB235EDDB85889CF91A30_AdjustorThunk (RuntimeObject* __this, UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* ___other0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648*>(__this + _offset);
+	UnlockAchievementsOptionsInternal_Set_m01462EEC5719928AA5BEB235EDDB85889CF91A30(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.UnlockAchievementsOptions>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Set_m609AEE71B0C2370C1BA6A5160BEC228076700310 (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_inline(L_0, Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.UnlockachievementsApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// UserId = other.Value.UserId;
+		Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* L_2 = ___other0;
+		UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 L_3;
+		L_3 = Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B(L_2, Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_RuntimeMethod_var);
+		V_0 = L_3;
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_4;
+		L_4 = UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_inline((&V_0), NULL);
+		UnlockAchievementsOptionsInternal_set_UserId_mC8C4D12159071C11772EDA7E4602BEBF7ABACD8B(__this, L_4, NULL);
+		// AchievementIds = other.Value.AchievementIds;
+		Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* L_5 = ___other0;
+		UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2 L_6;
+		L_6 = Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B(L_5, Nullable_1_get_Value_m92A6AA1476A4E9FC377486FBADA7CF780ED01D1B_RuntimeMethod_var);
+		V_0 = L_6;
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_7;
+		L_7 = UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_inline((&V_0), NULL);
+		UnlockAchievementsOptionsInternal_set_AchievementIds_m5B2B8F37F8B3A7C4A924830AC137143B55C24AF0(__this, L_7, NULL);
+	}
+
+IL_0037:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptionsInternal_Set_m609AEE71B0C2370C1BA6A5160BEC228076700310_AdjustorThunk (RuntimeObject* __this, Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* ___other0, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648*>(__this + _offset);
+	UnlockAchievementsOptionsInternal_Set_m609AEE71B0C2370C1BA6A5160BEC228076700310(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockAchievementsOptionsInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockAchievementsOptionsInternal_Dispose_mEE67B07BDDB9AF2B3F3E2BD61FF47CED674A339F (UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_UserId);
+		intptr_t* L_0 = (&__this->___m_UserId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// Helper.Dispose(ref m_AchievementIds);
+		intptr_t* L_1 = (&__this->___m_AchievementIds_2);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockAchievementsOptionsInternal_Dispose_mEE67B07BDDB9AF2B3F3E2BD61FF47CED674A339F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockAchievementsOptionsInternal_t58CE855521F0E9F52FB668676DDCBA248460A648*>(__this + _offset);
+	UnlockAchievementsOptionsInternal_Dispose_mEE67B07BDDB9AF2B3F3E2BD61FF47CED674A339F(_thisAdjusted, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.UnlockedAchievement
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_pinvoke(const UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F& unmarshaled, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_pinvoke& marshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'UnlockedAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_pinvoke_back(const UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_pinvoke& marshaled, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F& unmarshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'UnlockedAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.UnlockedAchievement
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_pinvoke_cleanup(UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_pinvoke& marshaled)
+{
+}
+// Conversion methods for marshalling of: Epic.OnlineServices.Achievements.UnlockedAchievement
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_com(const UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F& unmarshaled, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_com& marshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'UnlockedAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_com_back(const UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_com& marshaled, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F& unmarshaled)
+{
+	Exception_t* ___U3CAchievementIdU3Ek__BackingField_0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '<AchievementId>k__BackingField' of type 'UnlockedAchievement': Reference type field marshaling is not supported.");
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CAchievementIdU3Ek__BackingField_0Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: Epic.OnlineServices.Achievements.UnlockedAchievement
+IL2CPP_EXTERN_C void UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshal_com_cleanup(UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F_marshaled_com& marshaled)
+{
+}
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.UnlockedAchievement::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F*>(__this + _offset);
+	UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C_inline(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.UnlockedAchievement::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F*>(__this + _offset);
+	UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D_inline(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievement::Set(Epic.OnlineServices.Achievements.UnlockedAchievementInternal&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievement_Set_m2D520F1F922C1D07D29D31347FEBF949448AE07E (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// AchievementId = other.AchievementId;
+		UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = UnlockedAchievementInternal_get_AchievementId_mF1BAC7C3C5695D685BF2B65512993A2C5998D349(L_0, NULL);
+		UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C_inline(__this, L_1, NULL);
+		// UnlockTime = other.UnlockTime;
+		UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* L_2 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_3;
+		L_3 = UnlockedAchievementInternal_get_UnlockTime_m5FCFE4A9CC19A932FE8C0D37F8217E38BA614F6B(L_2, NULL);
+		UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D_inline(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievement_Set_m2D520F1F922C1D07D29D31347FEBF949448AE07E_AdjustorThunk (RuntimeObject* __this, UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* ___other0, const RuntimeMethod* method)
+{
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F*>(__this + _offset);
+	UnlockedAchievement_Set_m2D520F1F922C1D07D29D31347FEBF949448AE07E(_thisAdjusted, ___other0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Epic.OnlineServices.Utf8String Epic.OnlineServices.Achievements.UnlockedAchievementInternal::get_AchievementId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievementInternal_get_AchievementId_mF1BAC7C3C5695D685BF2B65512993A2C5998D349 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* V_0 = NULL;
+	{
+		// Helper.Get(m_AchievementId, out value);
+		intptr_t L_0 = __this->___m_AchievementId_1;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m52B527B3392912EC5DB25D08339E4BC2FDA08F5C(L_0, (&V_0), NULL);
+		// return value;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievementInternal_get_AchievementId_mF1BAC7C3C5695D685BF2B65512993A2C5998D349_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* _returnValue;
+	_returnValue = UnlockedAchievementInternal_get_AchievementId_mF1BAC7C3C5695D685BF2B65512993A2C5998D349(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::set_AchievementId(Epic.OnlineServices.Utf8String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_AchievementId);
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		intptr_t* L_1 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_mD7AD72400A61BDECA0C578BB6C0605513B01FF53(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998_AdjustorThunk (RuntimeObject* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998(_thisAdjusted, ___value0, method);
+}
+// System.Nullable`1<System.DateTimeOffset> Epic.OnlineServices.Achievements.UnlockedAchievementInternal::get_UnlockTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievementInternal_get_UnlockTime_m5FCFE4A9CC19A932FE8C0D37F8217E38BA614F6B (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// Helper.Get(m_UnlockTime, out value);
+		int64_t L_0 = __this->___m_UnlockTime_2;
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Get_m92B3BC2A3B596E05BD019A01272AA5318BBA6456(L_0, (&V_0), NULL);
+		// return value;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievementInternal_get_UnlockTime_m5FCFE4A9CC19A932FE8C0D37F8217E38BA614F6B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B _returnValue;
+	_returnValue = UnlockedAchievementInternal_get_UnlockTime_m5FCFE4A9CC19A932FE8C0D37F8217E38BA614F6B(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::set_UnlockTime(System.Nullable`1<System.DateTimeOffset>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Set(value, ref m_UnlockTime);
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		int64_t* L_1 = (&__this->___m_UnlockTime_2);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Set_m98F54AEA86421F472116A16A1B20A00B86EE7E22(L_0, L_1, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7_AdjustorThunk (RuntimeObject* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7(_thisAdjusted, ___value0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Set(Epic.OnlineServices.Achievements.UnlockedAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Set_m7A3DADA3D4429745358CBF4519C51515224C9B46 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___other0, const RuntimeMethod* method) 
+{
+	{
+		// m_ApiVersion = AchievementsInterface.UnlockedachievementApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// AchievementId = other.AchievementId;
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* L_0 = ___other0;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_1;
+		L_1 = UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_inline(L_0, NULL);
+		UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998(__this, L_1, NULL);
+		// UnlockTime = other.UnlockTime;
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* L_2 = ___other0;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_3;
+		L_3 = UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_inline(L_2, NULL);
+		UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7(__this, L_3, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_Set_m7A3DADA3D4429745358CBF4519C51515224C9B46_AdjustorThunk (RuntimeObject* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___other0, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_Set_m7A3DADA3D4429745358CBF4519C51515224C9B46(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Set(System.Nullable`1<Epic.OnlineServices.Achievements.UnlockedAchievement>&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Set_m07371D2901E4C2C69F639C2F9B8699C23188F723 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* ___other0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		// if (other.HasValue)
+		Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* L_0 = ___other0;
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_inline(L_0, Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		// m_ApiVersion = AchievementsInterface.UnlockedachievementApiLatest;
+		__this->___m_ApiVersion_0 = 1;
+		// AchievementId = other.Value.AchievementId;
+		Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* L_2 = ___other0;
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F L_3;
+		L_3 = Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185(L_2, Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_RuntimeMethod_var);
+		V_0 = L_3;
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_4;
+		L_4 = UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_inline((&V_0), NULL);
+		UnlockedAchievementInternal_set_AchievementId_m33A387043E91BC3377644DA8F2B9DBEACB955998(__this, L_4, NULL);
+		// UnlockTime = other.Value.UnlockTime;
+		Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* L_5 = ___other0;
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F L_6;
+		L_6 = Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185(L_5, Nullable_1_get_Value_mAA2878D98E1983E25D0DF53D14EDF0955C250185_RuntimeMethod_var);
+		V_0 = L_6;
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_7;
+		L_7 = UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_inline((&V_0), NULL);
+		UnlockedAchievementInternal_set_UnlockTime_m1979ACF51DE7F9737D7DD728C06E769A3A588ED7(__this, L_7, NULL);
+	}
+
+IL_0037:
+	{
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_Set_m07371D2901E4C2C69F639C2F9B8699C23188F723_AdjustorThunk (RuntimeObject* __this, Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* ___other0, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_Set_m07371D2901E4C2C69F639C2F9B8699C23188F723(_thisAdjusted, ___other0, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Dispose_mAF1B3F731FF8456969D1D5E11CC460EE44634C01 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		// Helper.Dispose(ref m_AchievementId);
+		intptr_t* L_0 = (&__this->___m_AchievementId_1);
+		il2cpp_codegen_runtime_class_init_inline(Helper_t9C59134E8476CA14EDEFE40E46629991DA95769B_il2cpp_TypeInfo_var);
+		Helper_Dispose_m2E25BF8781F466172751E9B486AE798440488EF4(L_0, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_Dispose_mAF1B3F731FF8456969D1D5E11CC460EE44634C01_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_Dispose_mAF1B3F731FF8456969D1D5E11CC460EE44634C01(_thisAdjusted, method);
+}
+// System.Void Epic.OnlineServices.Achievements.UnlockedAchievementInternal::Get(Epic.OnlineServices.Achievements.UnlockedAchievement&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnlockedAchievementInternal_Get_m88156DF9BD5AF086CE027BCEC1F5D2A39BC8D408 (UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___output0, const RuntimeMethod* method) 
+{
+	{
+		// output = new UnlockedAchievement();
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* L_0 = ___output0;
+		il2cpp_codegen_initobj(L_0, sizeof(UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F));
+		// output.Set(ref this);
+		UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* L_1 = ___output0;
+		UnlockedAchievement_Set_m2D520F1F922C1D07D29D31347FEBF949448AE07E(L_1, __this, NULL);
+		// }
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void UnlockedAchievementInternal_Get_m88156DF9BD5AF086CE027BCEC1F5D2A39BC8D408_AdjustorThunk (RuntimeObject* __this, UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* ___output0, const RuntimeMethod* method)
+{
+	UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<UnlockedAchievementInternal_tD50989B9500FCD71D7F32CC840274F03E1B87095*>(__this + _offset);
+	UnlockedAchievementInternal_Get_m88156DF9BD5AF086CE027BCEC1F5D2A39BC8D408(_thisAdjusted, ___output0, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_AchievementId_mD0B9EA881CF11FAD1F9310BAC8672854DAAC4A8B_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedDisplayName_mC9E1BBAE1BD8E59288BA0CBFEAEED654C7C04646_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String UnlockedDisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CUnlockedDisplayNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedDescription_m6FA3FEF24675AC1EEB9136A00FBD078FC4E05C7D_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String UnlockedDescription { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CUnlockedDescriptionU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedDisplayName_m7F3DEC2132EA51E4F851E45F001EF8EB5CEE729D_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String LockedDisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CLockedDisplayNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedDescription_mBBD0BEA57D139DCBF775241CF0E7EEB1D6536037_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String LockedDescription { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CLockedDescriptionU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_FlavorText_m031BC1729C1BF3FA1EC518BFD8AC92AC5EE3F006_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String FlavorText { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CFlavorTextU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_UnlockedIconURL_mF9F01AE67C16E346671DA1525F4733F54AC5F7EF_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String UnlockedIconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CUnlockedIconURLU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* DefinitionV2_get_LockedIconURL_m5C043E7C06DFE56932F068B80004AD325CFE4260_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String LockedIconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CLockedIconURLU3Ek__BackingField_7;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DefinitionV2_get_IsHidden_m312496650ADFF2155564A4A61BC81D4A8951EEE1_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public bool IsHidden { get; set; }
+		bool L_0 = __this->___U3CIsHiddenU3Ek__BackingField_8;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* DefinitionV2_get_StatThresholds_m7092E4CA5C4926BE6D7FE99726EB4C189AF967EB_inline (DefinitionV2_t957CF1B5CA7F14796CDB828C8B27DCF8185819BC* __this, const RuntimeMethod* method) 
+{
+	{
+		// public StatThresholds[] StatThresholds { get; set; }
+		StatThresholdsU5BU5D_tA649949A9EF7669BA0CAEECB7C2F9CF859DC57D9* L_0 = __this->___U3CStatThresholdsU3Ek__BackingField_9;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetPlayerAchievementCountOptions_get_UserId_m620E0521157CFA09D8FF77058798521E3C54E948_inline (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GetPlayerAchievementCountOptions_set_UserId_m9F8FFDF73E8201436A309853CC41847D1403B6D4_inline (GetPlayerAchievementCountOptions_tD79FF9B7F7D005CE78D9B315CD4C0485BC14FE65* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* GetUnlockedAchievementCountOptions_get_UserId_m09D74EBBFA0D7121D33ABB0DE3A113E348EF9968_inline (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GetUnlockedAchievementCountOptions_set_UserId_mB2F5D307BAD2CACF1F4BD14CBFFDCA92DDF12AD9_inline (GetUnlockedAchievementCountOptions_tFCE2927853D746E7E50C123E60260E8701672C6D* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackInfo_get_ClientData_m4C9144943F64278CC6AAF843F049F9B1321D074E_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_ClientData_mBFC66DF6676031D0688C4C670243ADAA9595AF26_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackInfo_get_UserId_mDC9B5E734BBBD226B8DE8CFA7A2BA2CDACA81968_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_UserId_m9C2773B3D04E0466CF6C8625007D324B754C75B9_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* OnAchievementsUnlockedCallbackInfo_get_AchievementIds_m474AAC9A42EF4316D65C71E5E89D47630E87B81C_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CAchievementIdsU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackInfo_set_AchievementIds_m47ECF09A961CC3E0E308C6A31E28B3237BFDB761_inline (OnAchievementsUnlockedCallbackInfo_t69CF9FDBF201E8DDD95E82BE473B0CAD77440C57* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CAchievementIdsU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdsU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackInfoInternal_get_ClientDataAddress_m1B1006DBB33B5AF56687BCE913CEACE0BD413A9A_inline (OnAchievementsUnlockedCallbackInfoInternal_t7A04C629C985A70EF8EF776D6E59162B3B76FEB6* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnAchievementsUnlockedCallbackV2Info_get_ClientData_m93017DE0B03C90D2BDE2040C13AB65F3B6C5E37C_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_ClientData_m63D827C08437CFB034BC27A9345BCEADCA07006F_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnAchievementsUnlockedCallbackV2Info_get_UserId_mCD7C06DBABD7A411CC282FF6FC6CA64E981083BB_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UserId_m1F9B0E75823E127E8CC688761DDED0FD7F2D8741_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* OnAchievementsUnlockedCallbackV2Info_get_AchievementId_mCE2FE4221EDDA90B0C492033257C84EC0C2980D5_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_AchievementId_m5B72ED9DE6FCA2EF29C8293D417903067E3C8943_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B OnAchievementsUnlockedCallbackV2Info_get_UnlockTime_m08E3DBEC2BD0250D5BA3CC042CF42CE873440229_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnAchievementsUnlockedCallbackV2Info_set_UnlockTime_m50E69A0000C7545699DE74C6541CD6AF99B15EB7_inline (OnAchievementsUnlockedCallbackV2Info_t6842872F1A8CBA19188F19C60DA28B7F28B523F7* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnAchievementsUnlockedCallbackV2InfoInternal_get_ClientDataAddress_m4F854EEF88345B5B22AC9B50A19F3C762A94188A_inline (OnAchievementsUnlockedCallbackV2InfoInternal_t11D6919C1A47ADF0252F97A43D3A77ACF456DAE2* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfo_get_ResultCode_m0909BB69C4CC06AD36E47B3DEC37E428F3C21FD3_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ResultCode_m9986B9970F140585B583CCEF62A26E7F9CE4DD65_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnQueryDefinitionsCompleteCallbackInfo_get_ClientData_m720B2C98754FCECB15B0C0A18B98E6B24B781EA0_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfo_set_ClientData_m53FBD0820FD314B6E1CB1DF09ADE0A041E1B723D_inline (OnQueryDefinitionsCompleteCallbackInfo_tBB94799C55A0A8FE9940933952960D948DBF2F92* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ResultCode_mDC433767C3F86B92AE760B2C041E4176E0C02D36_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryDefinitionsCompleteCallbackInfoInternal_set_ResultCode_m105FED02EF33FAE2111179223EC05A13884AB05B_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnQueryDefinitionsCompleteCallbackInfoInternal_get_ClientDataAddress_mD6F0CBA135CB5D6EFBF5D0710909A3F4480F05CD_inline (OnQueryDefinitionsCompleteCallbackInfoInternal_t9EA6BFE04BAB134A1D15AB9A73B6CACB557DC653* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfo_get_ResultCode_m591C0BEEA8E0673468E546457AA4C696DA093C4C_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ResultCode_mC81B8D4EDFBEA0AB7757F16449E1D6B124296397_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnQueryPlayerAchievementsCompleteCallbackInfo_get_ClientData_m463FAE495C2750D9569286A6961FB7C043D93313_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_ClientData_m47C42D4A493FB5CE6F20BB0CBE051BEA03DBDCE3_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnQueryPlayerAchievementsCompleteCallbackInfo_get_UserId_m1D13FD608A0639CFE7D6F68CF18558F4FA6B682C_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfo_set_UserId_mDD3683A2C291740186D734E975BF2064FD44E695_inline (OnQueryPlayerAchievementsCompleteCallbackInfo_t8556B7D3CAC7EF48DD9637C85326F82466E7DE38* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ResultCode_m4146B16C84BCF5B4CA0B30669D26F65F8FB37B6D_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnQueryPlayerAchievementsCompleteCallbackInfoInternal_set_ResultCode_mE248035151F75D62BF3F1661AF52913BB10C9931_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnQueryPlayerAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m4B29682D9E1486C9F7D9B2F5072D0F5DC8BF6223_inline (OnQueryPlayerAchievementsCompleteCallbackInfoInternal_t5EEB724EEBCA9E8BBE5293D42F4210C964C87B95* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfo_get_ResultCode_m38A6B02546762E39B07490247C3A0CB6B00C163B_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ResultCode_m0015D4EF20ADEF5A6448D0D849729A0A376BF441_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Result ResultCode { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CResultCodeU3Ek__BackingField_0 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* OnUnlockAchievementsCompleteCallbackInfo_get_ClientData_m04B1A018945D34CB1A7CED5DBBE3802AB2149D55_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = __this->___U3CClientDataU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_ClientData_mC1581D759C0E2F5D39DB1088F2FCD3A8A3D65D72_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, RuntimeObject* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public object ClientData { get; set; }
+		RuntimeObject* L_0 = ___value0;
+		__this->___U3CClientDataU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CClientDataU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* OnUnlockAchievementsCompleteCallbackInfo_get_UserId_m6496E20CD0B06628BB29647F41074511C6D500AE_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_UserId_m666C3CA9039382CE0FE09A688811E1B84B77D060_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfo_get_AchievementsCount_mCA63D8E01A043F76381D45C958A3144F88988F87_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, const RuntimeMethod* method) 
+{
+	{
+		// public uint AchievementsCount { get; set; }
+		uint32_t L_0 = __this->___U3CAchievementsCountU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfo_set_AchievementsCount_m011B1583E89FBFAA44EDF477F0D09FA3A0D7D134_inline (OnUnlockAchievementsCompleteCallbackInfo_t910662672925A5C003D05D7D82BCCA88A765FE00* __this, uint32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public uint AchievementsCount { get; set; }
+		uint32_t L_0 = ___value0;
+		__this->___U3CAchievementsCountU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ResultCode_m8C521D4C83B7958D048733C58E885C49DDD3F819_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ResultCode;
+		int32_t L_0 = __this->___m_ResultCode_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_AchievementsCount_m50BCCC939871EE38F8873BCF4A0AD9BB53DF34D5_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_AchievementsCount;
+		uint32_t L_0 = __this->___m_AchievementsCount_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_ResultCode_mC6C62FBF651A016A625374571476BB1DA7C22742_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ResultCode = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ResultCode_0 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t OnUnlockAchievementsCompleteCallbackInfoInternal_get_ClientDataAddress_m79F530E181AF814ECF577F86CF7DFB3BC31B1A17_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ClientData;
+		intptr_t L_0 = __this->___m_ClientData_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnUnlockAchievementsCompleteCallbackInfoInternal_set_AchievementsCount_m411A77BEF0A9EE145A15B89A86E1221E7BFBFF08_inline (OnUnlockAchievementsCompleteCallbackInfoInternal_t603245E45937E0D5BF37E9B627C8ECF577AF3AD4* __this, uint32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_AchievementsCount = value;
+		uint32_t L_0 = ___value0;
+		__this->___m_AchievementsCount_3 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_AchievementId_mC2745AA1C9F6494758E613905ABD99656BDB571F_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_AchievementId_mE8B9C8179C8C41BB4D26FC9A05656C77774E2C66_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double PlayerAchievement_get_Progress_m0B76BEDB1E635A2D4FBCA636D6BEAD572A91BD2B_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public double Progress { get; set; }
+		double L_0 = __this->___U3CProgressU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_Progress_mCF8F7952811F2C44ECAAEEBEEA66484C6D3B2E11_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, double ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public double Progress { get; set; }
+		double L_0 = ___value0;
+		__this->___U3CProgressU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B PlayerAchievement_get_UnlockTime_m24AE8DF37D256A2726D7C3B5746F3FC9401F8870_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_UnlockTime_m5E3195F2FC751B741B8B6A139A5EB4E7A9C83169_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* PlayerAchievement_get_StatInfo_m4ECB3AE61A1EADA557AED80F3B9AD64F8D0D87FC_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public PlayerStatInfo[] StatInfo { get; set; }
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_0 = __this->___U3CStatInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_StatInfo_mC000ABB7B267C8DB272D32EF9D3A9D33A1F2FDFD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public PlayerStatInfo[] StatInfo { get; set; }
+		PlayerStatInfoU5BU5D_t97D16D225547B1BD1366E06CAE13D20D3BF49F33* L_0 = ___value0;
+		__this->___U3CStatInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CStatInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_DisplayName_m8ABE9A67B2520D8E74012AC71994DDB944910A02_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String DisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CDisplayNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_DisplayName_m09873B1BC81CD9F8897FC22B65B214AB402C4C0B_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String DisplayName { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CDisplayNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_Description_mE5C100CE7C6DCF450C3047DE45203806E7AD692E_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Description { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CDescriptionU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_Description_mBFCFE7A74534D3CF6D3D2C868857D3EF4FED87AC_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Description { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CDescriptionU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDescriptionU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_IconURL_m1E29D1D747E11629CF9995769EC4411AB5DF48CD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String IconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CIconURLU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_IconURL_mD82117FEE693594AEAC15D82ADC47514012090FF_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String IconURL { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CIconURLU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CIconURLU3Ek__BackingField_6), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerAchievement_get_FlavorText_mA7CBE513D28627C551AE983191D2EBC1BB7927BD_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String FlavorText { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CFlavorTextU3Ek__BackingField_7;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievement_set_FlavorText_mF29B0697B1900B289D6727DC7D546982530AD53F_inline (PlayerAchievement_tDB0039F01BDBB679D23F81C498B7134EF193A79F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String FlavorText { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CFlavorTextU3Ek__BackingField_7 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFlavorTextU3Ek__BackingField_7), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double PlayerAchievementInternal_get_Progress_mF3EF892EC13163801061ABD07486D839C13C84BE_inline (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_Progress;
+		double L_0 = __this->___m_Progress_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerAchievementInternal_set_Progress_mD1A7E87D08D71119D4321F6DBA3DAC8144CFB980_inline (PlayerAchievementInternal_t7C67C2BE26B73CA6CC0756169F14590F0943EA78* __this, double ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_Progress = value;
+		double L_0 = ___value0;
+		__this->___m_Progress_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* PlayerStatInfo_get_Name_m50103716C85B98799AFEE5DF7C3EA24DDC788141_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CNameU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_Name_m0DB757C128522401DB12525B23F8AC9BD14B0C10_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_CurrentValue_mDF9EC57CFE2B59207EF05D57BA397D2219BB1C26_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int CurrentValue { get; set; }
+		int32_t L_0 = __this->___U3CCurrentValueU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_CurrentValue_m2D702ED8041F2CA15E159CE0F8E231825FBE2144_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int CurrentValue { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CCurrentValueU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfo_get_ThresholdValue_m446CC1D28F4987CC7A72E0FD05E0E30B0C2899DA_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int ThresholdValue { get; set; }
+		int32_t L_0 = __this->___U3CThresholdValueU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfo_set_ThresholdValue_mFA826D8B62D71D53BCC2C12B4B91913401C2539D_inline (PlayerStatInfo_tA6DAE4EE873C17A2DBF3552B243572D79EC92D47* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int ThresholdValue { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CThresholdValueU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_CurrentValue_m740A743B856D4CEE5CA5E61DBDD8F4A4E7C0C908_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_CurrentValue;
+		int32_t L_0 = __this->___m_CurrentValue_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PlayerStatInfoInternal_get_ThresholdValue_mA35EFC0DDB28377CC40EAD4D2B11093305F9610C_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_ThresholdValue;
+		int32_t L_0 = __this->___m_ThresholdValue_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_CurrentValue_m05DE4CE747F567D276CEDF045345D6746F6960A6_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_CurrentValue = value;
+		int32_t L_0 = ___value0;
+		__this->___m_CurrentValue_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerStatInfoInternal_set_ThresholdValue_m4459FF56DA4EE854E8B4CDE6432627D27CFE2459_inline (PlayerStatInfoInternal_tF52A13288936A71FFD0973E7BF686DD3F88C8633* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_ThresholdValue = value;
+		int32_t L_0 = ___value0;
+		__this->___m_ThresholdValue_3 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryDefinitionsOptions_get_LocalUserId_mF10BA02AF3ECFCBE47FC47AEE6A369D33EE7DF44_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CLocalUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_LocalUserId_m2C7D92EDBA277FAD268121E5D5295DA3E3087110_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CLocalUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CLocalUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* QueryDefinitionsOptions_get_EpicUserId_DEPRECATED_mED7AFD474EF1220FBBCC0F9863F648C4111CDB3F_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public EpicAccountId EpicUserId_DEPRECATED { get; set; }
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_0 = __this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_EpicUserId_DEPRECATED_mF662C4391D3C7989F5178890E80100C53D1667F3_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public EpicAccountId EpicUserId_DEPRECATED { get; set; }
+		EpicAccountId_t3386C32E0FACE05337E7A49EA966DF72C8CEDE9D* L_0 = ___value0;
+		__this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEpicUserId_DEPRECATEDU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* QueryDefinitionsOptions_get_HiddenAchievementIds_DEPRECATED_mE2F5FDBFC2C3AB54CD7FF5A8AAE57E23F06FBF20_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] HiddenAchievementIds_DEPRECATED { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryDefinitionsOptions_set_HiddenAchievementIds_DEPRECATED_mA298B4507CB8F12346DCA0D05D8D23B92BF14F2F_inline (QueryDefinitionsOptions_t47D0D48033123454C7BFBBF7900FE6E91B365920* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] HiddenAchievementIds_DEPRECATED { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CHiddenAchievementIds_DEPRECATEDU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_TargetUserId_mAB39518E212DAD726CA08520201CEC8B9D4EE374_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId TargetUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CTargetUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_TargetUserId_mACDD43D28E059034847A0C2C870F221697BA6A6B_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId TargetUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CTargetUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTargetUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* QueryPlayerAchievementsOptions_get_LocalUserId_m15BE43ECAD6468154FA340E76E550911449215A4_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CLocalUserIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void QueryPlayerAchievementsOptions_set_LocalUserId_m432BFCA7AE23C3B6FA9BCCE3A74FB1F26E1779BA_inline (QueryPlayerAchievementsOptions_t4A37540D70200A7D115F046AB91652D5A531E230* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId LocalUserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CLocalUserIdU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CLocalUserIdU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* StatThresholds_get_Name_m594252538A3BE929613421D803A5A82B3B8A2449_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CNameU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholds_set_Name_mC15D1A57F035C3E6DF15EC8102B1ECCD12403372_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String Name { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t StatThresholds_get_Threshold_m588CEB359B9A053B1E0970C2ABD6C6DC3FAFE27D_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, const RuntimeMethod* method) 
+{
+	{
+		// public int Threshold { get; set; }
+		int32_t L_0 = __this->___U3CThresholdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholds_set_Threshold_m4F5E296CC7AE325FC8C7F069D83F629B313ED653_inline (StatThresholds_tCB785268BC4FF6683A88167C86E8B721B644ECF3* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public int Threshold { get; set; }
+		int32_t L_0 = ___value0;
+		__this->___U3CThresholdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t StatThresholdsInternal_get_Threshold_m17787457C042BECAB13D94BE34DF115391DBC530_inline (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, const RuntimeMethod* method) 
+{
+	{
+		// return m_Threshold;
+		int32_t L_0 = __this->___m_Threshold_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void StatThresholdsInternal_set_Threshold_mF67BA1074D58C1617246624F9A6F4E5838BC4F1C_inline (StatThresholdsInternal_t301AAE6D6CF1BFDF9AF93450AC48583965248A82* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		// m_Threshold = value;
+		int32_t L_0 = ___value0;
+		__this->___m_Threshold_2 = L_0;
+		// }
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* UnlockAchievementsOptions_get_UserId_mD4A784076B40909BA8B1D78A3E214FABEAC4A1AF_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = __this->___U3CUserIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_UserId_m3BA20E60B19B7F115661529E8C8CEEFA79D4FCC9_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public ProductUserId UserId { get; set; }
+		ProductUserId_t9299AE37E7AFD8523B0B6576907A672E884C57BC* L_0 = ___value0;
+		__this->___U3CUserIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* UnlockAchievementsOptions_get_AchievementIds_m258917FACD0C0C99348829E73ABC2B2262D5659E_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = __this->___U3CAchievementIdsU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockAchievementsOptions_set_AchievementIds_m5025AEC13FD5FB3BA2741A0CD79F5FD835AF510A_inline (UnlockAchievementsOptions_tEFF67F0A1EB8EADF45F46459A98A9A5F0D165CC2* __this, Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String[] AchievementIds { get; set; }
+		Utf8StringU5BU5D_tC3791B0A8C34007B8BBF3E34E484BE7D161F46E3* L_0 = ___value0;
+		__this->___U3CAchievementIdsU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdsU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* UnlockedAchievement_get_AchievementId_m310A1D5E4A61D444BCE57B395C5DFF1C725A258A_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = __this->___U3CAchievementIdU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockedAchievement_set_AchievementId_mAFAD7893C7307DB7E301EB64B208F20D6050100C_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public Utf8String AchievementId { get; set; }
+		Utf8String_tC2EC1236998F8E7BE5BE4ABBB13B6D990353A0BE* L_0 = ___value0;
+		__this->___U3CAchievementIdU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAchievementIdU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UnlockedAchievement_get_UnlockTime_m943E4BB6157A283561CD55BBC820C4F5834EC34F_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = __this->___U3CUnlockTimeU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnlockedAchievement_set_UnlockTime_m9522DC5A50D88C93F86A6C459AAC914B3357227D_inline (UnlockedAchievement_t06F494AEAB2F4686B0B174B09BBCE53292D2B50F* __this, Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B ___value0, const RuntimeMethod* method) 
+{
+	{
+		// public System.DateTimeOffset? UnlockTime { get; set; }
+		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0 = ___value0;
+		__this->___U3CUnlockTimeU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m6E4D49C0EDBCC2BC74E563B0F69217A3491D276B_gshared_inline (Nullable_1_t0E8005895B3BC2C1FE73141D32E757F04351F42C* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mCA9A6EE8CA2723E38747C40BE8FA503D59589C8B_gshared_inline (Nullable_1_t1F2E3340ACF2DB97779D9BB61B413C2A297A6756* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m4170B77C06CFE6DE2FF28A3FA9DE002F5E8B767E_gshared_inline (Nullable_1_tBCB241C58CD6A5482304ACA5686F3A06C56EF7A3* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m8CE7FF78A9FF15E0B07101AAE63830EBB762CF9D_gshared_inline (Nullable_1_tAD23E4F9FB346F56CEC383291E9F2CDDD354D486* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m7AA6A903CB1C12C939BCBCFE735667DC2D8A4CD0_gshared_inline (Nullable_1_tDC6E76EFD4B709D06F16B6D0B866A8D5915ECCC2* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m6B93C5B0C249221B2FFE7D0AE22D87717DBBA624_gshared_inline (Nullable_1_t29C50258EEE933E56C903AD3FE55B36DE834F71D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mDBB9C36A7AFA2815C7313E82DB6B18DD0A306DCF_gshared_inline (Nullable_1_t393DFF7DEB817F7BEC2E1A492C5604743AC8C7B4* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m0C30DA21E29772EA5257474C6C9A3392647F0926_gshared_inline (Nullable_1_tD82AF0AA4468C34E4BF04C07B0BA55D801D95871* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mDB6894A367A92402BB1A03BE47BE953F1DA47697_gshared_inline (Nullable_1_tC94139FC70C5B82C4998831CFD2CF955907FA30C* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mC3E30B1B4F028AFA9A1EB319EF2CE23335B892ED_gshared_inline (Nullable_1_tFEF2F1AA0204DC5A552BFC0E0147F1D763BCC40B* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mD85899A892969DF2582B3502F31CC1F74CFD6649_gshared_inline (Nullable_1_t48F4134DFFA5C540ADBB0187FE7E5C5D88277503* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mBB8EA67DD94156AB7B49D34FDCE62027EF9209F6_gshared_inline (Nullable_1_tBE92C8CD516D7E6E651A0915690835C7AF23CA58* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m27D43E57BCB3DC49BA90CB9B3CEEE14F1945E6C3_gshared_inline (Nullable_1_tA7CE2F1C6FC825859F81E6284DB6693C396F6245* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mAA8A45EC09D1C7F119E65B4F2FF6CDB7CD564DB0_gshared_inline (Nullable_1_t7D7E589CAA94D9B2F8B5ED2FACA7144D11400012* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m9950D03E6EDC3DA6335F7E8CD228103B8B2A31D0_gshared_inline (Nullable_1_tC7DC5621158969B3B39F944560C5093A8647E724* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_m9F95DEE9F3B922C8306EE507350153D2FC059D18_gshared_inline (Nullable_1_tF323510DBED97F6D03A3417EA1D200150C552314* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = (bool)__this->___hasValue_0;
+		return L_0;
+	}
+}

@@ -5,16 +5,16 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 638021604554951651
-    m_Hash: 4162438458
+      ticks: 638028375192474905
+    m_Hash: 1539450919
   m_LockFileStatus:
     m_FilePath: E:/MeusProjetosRepositorio/DudlesWar/DudlesWar/DudlesWar/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 638021604555021612
-    m_Hash: 2122897821
+      ticks: 638028375192564854
+    m_Hash: 2574504733
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
@@ -22,6 +22,64 @@ m_LocalPackages:
 m_ProjectPath: E:/MeusProjetosRepositorio/DudlesWar/DudlesWar/DudlesWar/Packages
 m_EditorVersion: 2021.3.11f1 (0a5ca18544bf)
 m_ResolvedPackages:
+- packageId: com.playeveryware.eos@https://github.com/PlayEveryWare/eos_plugin_for_unity_upm.git
+  testable: 0
+  isDirectDependency: 1
+  version: 2.1.4
+  source: 5
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.playeveryware.eos@b850254eaa
+  assetPath: Packages/com.playeveryware.eos
+  name: com.playeveryware.eos
+  displayName: Epic Online Services Plugin for Unity
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: 
+  description: "Friendly Plugin for Epic Online Services\n Unity 2020.1.11f1\n EOS
+    SDK 1.15.2.1\n"
+  status: 4
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    verified: 
+  dependencies:
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.editorcoroutines
+    version: 1.0.0
+  resolvedDependencies:
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.editorcoroutines
+    version: 1.0.0
+  keywords:
+  - EOS
+  - Epic
+  - Epic Online Service
+  - Windows
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+  hideInEditor: 1
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: https://eospluginforunity.playeveryware.com
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
 - packageId: com.unity.collab-proxy@1.17.6
   testable: 0
   isDirectDependency: 1
@@ -3960,7 +4018,7 @@ m_ResolvedPackages:
     email: 
     url: 
   category: 
-  type: 
+  type: asset
   description: Unity network transport layer - the low-level interface for sending
     UDP data
   status: 4
@@ -3999,6 +4057,7 @@ m_ResolvedPackages:
     - 1.3.0
     - 2.0.0-exp.6
     - 2.0.0-exp.7
+    - 2.0.0-exp.8
     compatible:
     - 1.2.0
     - 1.3.0
@@ -4033,7 +4092,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
-  hideInEditor: 1
+  hideInEditor: 0
   isAssetStorePackage: 0
   datePublishedTicks: 637962608330000000
   documentationUrl: 
@@ -4455,6 +4514,64 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 1.4.2
+    nextVersion: 
+- packageId: com.unity.editorcoroutines@1.0.0
+  testable: 0
+  isDirectDependency: 0
+  version: 1.0.0
+  source: 1
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.editorcoroutines@1.0.0
+  assetPath: Packages/com.unity.editorcoroutines
+  name: com.unity.editorcoroutines
+  displayName: Editor Coroutines
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: 
+  description: 'The editor coroutines package allows developers to start constructs
+    similar to Unity''s monobehaviour based coroutines within the editor using abitrary
+    objects. '
+  status: 4
+  errors: []
+  versions:
+    all:
+    - 0.0.1-preview.3
+    - 0.0.1-preview.4
+    - 0.0.1-preview.5
+    - 0.0.2-preview.1
+    - 0.1.0-preview.1
+    - 0.1.0-preview.2
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    verified: 1.0.0
+  dependencies: []
+  resolvedDependencies: []
+  keywords:
+  - coroutine
+  - coroutines
+  - editor
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+  hideInEditor: 1
+  isAssetStorePackage: 0
+  datePublishedTicks: 637232611380000000
+  documentationUrl: 
+  hasRepository: 1
+  repository:
+    type: git
+    url: https://github.cds.internal.unity3d.com/unity/com.unity.editorcoroutines.git
+    revision: f67fc9992bbc7a553b17375de53a8b2db136528e
+    path: 
+  unityLifecycle:
+    version: 1.0.0
     nextVersion: 
 - packageId: com.unity.searcher@4.9.1
   testable: 0
@@ -4936,62 +5053,4 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 1.0.2
-    nextVersion: 
-- packageId: com.unity.editorcoroutines@1.0.0
-  testable: 0
-  isDirectDependency: 0
-  version: 1.0.0
-  source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.editorcoroutines@1.0.0
-  assetPath: Packages/com.unity.editorcoroutines
-  name: com.unity.editorcoroutines
-  displayName: Editor Coroutines
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: 
-  description: 'The editor coroutines package allows developers to start constructs
-    similar to Unity''s monobehaviour based coroutines within the editor using abitrary
-    objects. '
-  status: 4
-  errors: []
-  versions:
-    all:
-    - 0.0.1-preview.3
-    - 0.0.1-preview.4
-    - 0.0.1-preview.5
-    - 0.0.2-preview.1
-    - 0.1.0-preview.1
-    - 0.1.0-preview.2
-    - 1.0.0
-    compatible:
-    - 1.0.0
-    verified: 1.0.0
-  dependencies: []
-  resolvedDependencies: []
-  keywords:
-  - coroutine
-  - coroutines
-  - editor
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-  hideInEditor: 1
-  isAssetStorePackage: 0
-  datePublishedTicks: 637232611380000000
-  documentationUrl: 
-  hasRepository: 1
-  repository:
-    type: git
-    url: https://github.cds.internal.unity3d.com/unity/com.unity.editorcoroutines.git
-    revision: f67fc9992bbc7a553b17375de53a8b2db136528e
-    path: 
-  unityLifecycle:
-    version: 1.0.0
     nextVersion: 

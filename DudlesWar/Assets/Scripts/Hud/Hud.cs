@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using Unity.Netcode;
+using PlayEveryWare.EpicOnlineServices;
 
 public class Hud : MonoBehaviour
 {    
@@ -49,7 +50,8 @@ public class Hud : MonoBehaviour
     }
 
     private void Update()
-    {
+    {           
+
         if(Input.GetKeyDown(KeyCode.LeftAlt))
             cursorVisible = !cursorVisible;          
 
