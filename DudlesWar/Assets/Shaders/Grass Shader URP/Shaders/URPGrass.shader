@@ -56,13 +56,8 @@ Shader "Unlit/URPGrass"
 
             #define SHADOW
 
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
-
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
-
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitInput.hlsl"
-
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Shadows.hlsl"
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 
             #include "GrassPass.hlsl"
 

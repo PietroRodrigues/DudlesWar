@@ -5,22 +5,22 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 638028375192474905
-    m_Hash: 1539450919
+      ticks: 638038017521343349
+    m_Hash: 254909237
   m_LockFileStatus:
     m_FilePath: E:/MeusProjetosRepositorio/DudlesWar/DudlesWar/DudlesWar/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 638028375192564854
-    m_Hash: 2574504733
+      ticks: 638038017521433300
+    m_Hash: 1661995737
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
   m_LocalFileStatus: []
 m_ProjectPath: E:/MeusProjetosRepositorio/DudlesWar/DudlesWar/DudlesWar/Packages
-m_EditorVersion: 2021.3.11f1 (0a5ca18544bf)
+m_EditorVersion: 2021.3.13f1 (9e7d58001ecf)
 m_ResolvedPackages:
 - packageId: com.playeveryware.eos@https://github.com/PlayEveryWare/eos_plugin_for_unity_upm.git
   testable: 0
@@ -39,7 +39,7 @@ m_ResolvedPackages:
   type: 
   description: "Friendly Plugin for Epic Online Services\n Unity 2020.1.11f1\n EOS
     SDK 1.15.2.1\n"
-  status: 4
+  status: 0
   errors: []
   versions:
     all: []
@@ -67,6 +67,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -80,12 +81,12 @@ m_ResolvedPackages:
   unityLifecycle:
     version: 
     nextVersion: 
-- packageId: com.unity.collab-proxy@1.17.6
+- packageId: com.unity.collab-proxy@1.17.7
   testable: 0
   isDirectDependency: 1
-  version: 1.17.6
+  version: 1.17.7
   source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.collab-proxy@1.17.6
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.collab-proxy@1.17.7
   assetPath: Packages/com.unity.collab-proxy
   name: com.unity.collab-proxy
   displayName: Version Control
@@ -94,12 +95,12 @@ m_ResolvedPackages:
     email: 
     url: 
   category: Editor
-  type: 
+  type: asset
   description: The Version Control package gives you the ability to use either Collaborate
     or Plastic SCM for Unity (beta) in the Unity editor. To use Plastic SCM for Unity
     (beta), a Plastic SCM subscription is required. Learn more about how you can
     get started for free by visiting plasticscm.com.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -154,6 +155,7 @@ m_ResolvedPackages:
     - 1.17.1
     - 1.17.2
     - 1.17.6
+    - 1.17.7
     - 2.0.0-preview.6
     - 2.0.0-preview.8
     - 2.0.0-preview.15
@@ -165,8 +167,8 @@ m_ResolvedPackages:
     - 2.1.0-preview.5
     - 2.1.0-preview.6
     compatible:
-    - 1.17.2
     - 1.17.6
+    - 1.17.7
     - 2.0.0-preview.6
     - 2.0.0-preview.8
     - 2.0.0-preview.15
@@ -177,13 +179,13 @@ m_ResolvedPackages:
     - 2.1.0-preview.3
     - 2.1.0-preview.5
     - 2.1.0-preview.6
-    verified: 1.17.6
+    verified: 1.17.7
   dependencies:
   - name: com.unity.services.core
     version: 1.0.1
   resolvedDependencies:
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.5.2
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.nuget.newtonsoft-json
@@ -211,18 +213,19 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
-  hideInEditor: 1
+    configSource: 0
+  hideInEditor: 0
   isAssetStorePackage: 0
-  datePublishedTicks: 638009928240000000
+  datePublishedTicks: 638036787040000000
   documentationUrl: 
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.cloud.collaborate.git
-    revision: 3744f24b80468ef1336fbc234c93625c4a6287b0
+    revision: 1641a631fd39029595decb52bdfb641b32ed194c
     path: 
   unityLifecycle:
-    version: 1.17.2
+    version: 1.17.6
     nextVersion: 
 - packageId: com.unity.ide.rider@3.0.16
   testable: 0
@@ -242,7 +245,7 @@ m_ResolvedPackages:
   description: The JetBrains Rider Editor package provides an integration for using
     the JetBrains Rider IDE as a code editor for Unity. It adds support for generating
     .csproj files for code completion and auto-discovery of installations.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -296,6 +299,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 638011833630000000
@@ -327,7 +331,7 @@ m_ResolvedPackages:
   description: Code editor integration for supporting Visual Studio as code editor
     for unity. Adds support for generating csproj files for intellisense purposes,
     auto discovery of installations, etc.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -373,6 +377,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637914298680000000
@@ -404,7 +409,7 @@ m_ResolvedPackages:
   description: Code editor integration for supporting Visual Studio Code as code
     editor for unity. Adds support for generating csproj files for intellisense purposes,
     auto discovery of installations, etc.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -434,6 +439,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637800255360000000
@@ -450,9 +456,9 @@ m_ResolvedPackages:
 - packageId: com.unity.multiplayer.samples.coop@https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop.git?path=/Packages/com.unity.multiplayer.samples.coop#main
   testable: 0
   isDirectDependency: 1
-  version: 1.4.0
+  version: 1.4.1
   source: 5
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.multiplayer.samples.coop@9bdfe99812
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.multiplayer.samples.coop@eeaddc0c48
   assetPath: Packages/com.unity.multiplayer.samples.coop
   name: com.unity.multiplayer.samples.coop
   displayName: Multiplayer Samples Utilities
@@ -464,7 +470,7 @@ m_ResolvedPackages:
   type: template
   description: Utilities package built on top of Netcode for GameObjects, providing
     useful scripts and tools.
-  status: 4
+  status: 0
   errors: []
   versions:
     all: []
@@ -476,7 +482,7 @@ m_ResolvedPackages:
   - name: com.unity.multiplayer.tools
     version: 1.0.0
   - name: com.unity.netcode.gameobjects
-    version: 1.0.2
+    version: 1.1.0
   - name: com.unity.services.relay
     version: 1.0.3
   resolvedDependencies:
@@ -515,19 +521,19 @@ m_ResolvedPackages:
   - name: com.unity.modules.uielementsnative
     version: 1.0.0
   - name: com.unity.netcode.gameobjects
-    version: 1.0.2
+    version: 1.1.0
   - name: com.unity.transport
-    version: 1.2.0
+    version: 1.3.0
   - name: com.unity.services.relay
     version: 1.0.3
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.5.2
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.modules.androidjni
     version: 1.0.0
   - name: com.unity.services.authentication
-    version: 2.1.1
+    version: 2.3.1
   - name: com.unity.ugui
     version: 1.0.0
   - name: com.unity.services.qos
@@ -554,6 +560,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 0
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -566,91 +573,6 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 
-    nextVersion: 
-- packageId: com.unity.netcode.gameobjects@1.0.2
-  testable: 0
-  isDirectDependency: 1
-  version: 1.0.2
-  source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.netcode.gameobjects@1.0.2
-  assetPath: Packages/com.unity.netcode.gameobjects
-  name: com.unity.netcode.gameobjects
-  displayName: Netcode for GameObjects
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: 
-  description: Netcode for GameObjects is a high-level netcode SDK that provides
-    networking capabilities to GameObject/MonoBehaviour workflows within Unity and
-    sits on top of underlying transport layer.
-  status: 4
-  errors: []
-  versions:
-    all:
-    - 1.0.0-pre.2
-    - 1.0.0-pre.3
-    - 1.0.0-pre.4
-    - 1.0.0-pre.5
-    - 1.0.0-pre.6
-    - 1.0.0-pre.7
-    - 1.0.0-pre.8
-    - 1.0.0-pre.9
-    - 1.0.0-pre.10
-    - 1.0.0
-    - 1.0.1
-    - 1.0.2
-    - 1.1.0
-    compatible:
-    - 1.0.1
-    - 1.0.2
-    - 1.1.0
-    verified: 1.0.2
-  dependencies:
-  - name: com.unity.nuget.mono-cecil
-    version: 1.10.1
-  - name: com.unity.transport
-    version: 1.2.0
-  resolvedDependencies:
-  - name: com.unity.nuget.mono-cecil
-    version: 1.10.1
-  - name: com.unity.transport
-    version: 1.2.0
-  - name: com.unity.collections
-    version: 1.2.4
-  - name: com.unity.burst
-    version: 1.7.3
-  - name: com.unity.mathematics
-    version: 1.2.6
-  - name: com.unity.test-framework
-    version: 1.1.33
-  - name: com.unity.ext.nunit
-    version: 1.0.6
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-  hideInEditor: 1
-  isAssetStorePackage: 0
-  datePublishedTicks: 637986830440000000
-  documentationUrl: 
-  hasRepository: 1
-  repository:
-    type: git
-    url: https://github.com/Unity-Technologies/com.unity.netcode.gameobjects.git
-    revision: fe0c300aa691f31d2aec1d4b73e2971f28122d3b
-    path: 
-  unityLifecycle:
-    version: 1.0.1
     nextVersion: 
 - packageId: com.unity.polybrush@1.1.3
   testable: 0
@@ -668,7 +590,7 @@ m_ResolvedPackages:
   category: 
   type: 
   description: Mesh painting, sculpting, and geo-scattering tool for Unity.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -708,6 +630,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637838195900000000
@@ -749,7 +672,7 @@ m_ResolvedPackages:
     If you are using
     URP/HDRP, be careful to also import the corresponding sample project in the section
     below to get the proper materials.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -838,6 +761,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637928847600000000
@@ -870,7 +794,7 @@ m_ResolvedPackages:
     Pipeline, made by Unity. URP provides artist-friendly workflows that let you
     quickly and easily create optimized graphics across a range of platforms, from
     mobile to high-end consoles and PCs.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -967,6 +891,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -996,7 +921,7 @@ m_ResolvedPackages:
   category: Unity Test Framework
   type: 
   description: Test framework for running Edit mode and Play mode tests in Unity.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1070,6 +995,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637938212700000000
@@ -1118,7 +1044,7 @@ m_ResolvedPackages:
     Great performance. Since the geometry created by TextMeshPro
     uses two triangles per character just like Unity''s text components, this improved
     visual quality and flexibility comes at no additional performance cost.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1235,6 +1161,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637547111200000000
@@ -1262,10 +1189,10 @@ m_ResolvedPackages:
     email: 
     url: 
   category: 
-  type: 
+  type: asset
   description: Use Unity Timeline to create cinematic content, game-play sequences,
     audio sequences, and complex particle effects.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1342,6 +1269,7 @@ m_ResolvedPackages:
     - 1.7.0
     - 1.7.1
     - 1.7.2
+    - 1.8.0
     compatible:
     - 1.6.4
     - 1.7.0-pre.1
@@ -1349,6 +1277,7 @@ m_ResolvedPackages:
     - 1.7.0
     - 1.7.1
     - 1.7.2
+    - 1.8.0
     verified: 1.6.4
   dependencies:
   - name: com.unity.modules.director
@@ -1381,7 +1310,8 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
-  hideInEditor: 1
+    configSource: 0
+  hideInEditor: 0
   isAssetStorePackage: 0
   datePublishedTicks: 637789039180000000
   documentationUrl: 
@@ -1413,7 +1343,7 @@ m_ResolvedPackages:
     and applications. It is a GameObject-based UI system that uses Components and
     the Game View to arrange, position, and style user interfaces. \u200B You cannot
     use Unity UI to create or change user interfaces in the Unity Editor."
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1443,6 +1373,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1474,7 +1405,7 @@ m_ResolvedPackages:
   description: ParrelSync is a Unity editor extension that allows users to test multiplayer
     gameplay without building the project by having another Unity editor window opened
     and mirror the changes from the original project.
-  status: 4
+  status: 0
   errors: []
   versions:
     all: []
@@ -1494,6 +1425,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1524,7 +1456,7 @@ m_ResolvedPackages:
   type: module
   description: 'The AI module implements the path finding features in Unity. Scripting
     API: https://docs.unity3d.com/ScriptReference/UnityEngine.AIModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1542,6 +1474,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1571,7 +1504,7 @@ m_ResolvedPackages:
   category: 
   type: module
   description: 'AndroidJNI module allows you to call Java code. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AndroidJNIModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1589,6 +1522,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1619,7 +1553,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Animation module implements Unity''s animation system. Scripting
     API: https://docs.unity3d.com/ScriptReference/UnityEngine.AnimationModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1637,6 +1571,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1667,7 +1602,7 @@ m_ResolvedPackages:
   type: module
   description: 'The AssetBundle module implements the AssetBundle class and related
     APIs to load data from AssetBundles. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AssetBundleModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1685,6 +1620,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1715,7 +1651,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Audio module implements Unity''s audio system. Scripting API:
     https://docs.unity3d.com/ScriptReference/UnityEngine.AudioModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1733,6 +1669,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1763,7 +1700,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Cloth module implements cloth physics simulation through the
     Cloth component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ClothModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1785,6 +1722,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1815,7 +1753,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Director module implements the PlayableDirector class. Scripting
     API: https://docs.unity3d.com/ScriptReference/UnityEngine.DirectorModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1841,6 +1779,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1872,7 +1811,7 @@ m_ResolvedPackages:
   description: 'The ImageConversion module implements the ImageConversion class which
     provides helper methods to convert images from and to PNG, JPEG or EXR formats.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ImageConversionModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1890,6 +1829,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1920,7 +1860,7 @@ m_ResolvedPackages:
   type: module
   description: 'The IMGUI module provides Unity''s immediate mode GUI solution for
     creating in-game and editor user interfaces. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.IMGUIModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1938,6 +1878,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -1968,7 +1909,7 @@ m_ResolvedPackages:
   type: module
   description: 'The JSONSerialize module provides the JsonUtility class which lets
     you serialize Unity Objects to JSON format. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.JSONSerializeModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -1986,6 +1927,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2016,7 +1958,7 @@ m_ResolvedPackages:
   type: module
   description: 'The ParticleSystem module implements Unity''s Particle System. Scripting
     API: https://docs.unity3d.com/ScriptReference/UnityEngine.ParticleSystemModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2034,6 +1976,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2064,7 +2007,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Physics module implements 3D physics in Unity. Scripting API:
     https://docs.unity3d.com/ScriptReference/UnityEngine.PhysicsModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2082,6 +2025,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2112,7 +2056,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Physics2d module implements 2D physics in Unity. Scripting API:
     https://docs.unity3d.com/ScriptReference/UnityEngine.Physics2DModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2130,6 +2074,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2160,7 +2105,7 @@ m_ResolvedPackages:
   type: module
   description: 'The ScreenCapture module provides functionality to take screen shots
     using the ScreenCapture class. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ScreenCaptureModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2182,6 +2127,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2212,7 +2158,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Terrain module implements Unity''s Terrain rendering engine available
     through the Terrain component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TerrainModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2230,6 +2176,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2260,7 +2207,7 @@ m_ResolvedPackages:
   type: module
   description: 'The TerrainPhysics module connects the Terrain and Physics modules
     by implementing the TerrainCollider component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TerrainPhysicsModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2286,6 +2233,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2315,7 +2263,7 @@ m_ResolvedPackages:
   category: 
   type: module
   description: 'The Tilemap module implements the Tilemap class. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TilemapModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2337,6 +2285,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2367,7 +2316,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UI module implements basic components required for Unity''s UI
     system Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UIModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2385,6 +2334,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2415,7 +2365,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UIElements module implements the UIElements retained mode UI
     framework. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UIElementsModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2449,6 +2399,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2479,7 +2430,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Umbra module implements Unity''s occlusion culling system. Scripting
     API: https://docs.unity3d.com/ScriptReference/UnityEngine.UmbraModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2497,6 +2448,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2527,7 +2479,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityAnalytics module implements APIs required to use Unity Analytics.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityAnalyticsModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2553,6 +2505,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2583,7 +2536,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityWebRequest module lets you communicate with http services.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2601,6 +2554,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2631,7 +2585,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityWebRequestAssetBundle module provides the DownloadHandlerAssetBundle
     class to use UnityWebRequest to download Asset Bundles. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestAssetBundleModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2657,6 +2611,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2687,7 +2642,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityWebRequestAudio module provides the DownloadHandlerAudioClip
     class to use UnityWebRequest to download AudioClips. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestAudioModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2713,6 +2668,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2743,7 +2699,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityWebRequestTexture module provides the DownloadHandlerTexture
     class to use UnityWebRequest to download Textures. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestTextureModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2769,6 +2725,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2799,7 +2756,7 @@ m_ResolvedPackages:
   type: module
   description: 'The UnityWebRequestWWW module implements the legacy WWW lets you
     communicate with http services. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestWWWModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2841,6 +2798,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2871,7 +2829,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Vehicles module implements vehicle physics simulation through
     the WheelCollider component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VehiclesModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2893,6 +2851,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2923,7 +2882,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Video module lets you play back video files in your content.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VideoModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -2953,6 +2912,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -2983,7 +2943,7 @@ m_ResolvedPackages:
   type: module
   description: 'The VR module implements support for virtual reality devices in Unity.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VRModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3015,6 +2975,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3045,7 +3006,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Wind module implements the WindZone component which can affect
     terrain rendering and particle simulations. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.WindModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3063,6 +3024,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3093,7 +3055,7 @@ m_ResolvedPackages:
   type: module
   description: 'The XR module contains the VR and AR related platform support functionality.
     Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.XRModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3123,6 +3085,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3153,7 +3116,7 @@ m_ResolvedPackages:
   type: module
   description: 'The Subsystem module contains the definitions and runtime support
     for general subsystems in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.SubsystemsModule.html'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3175,6 +3138,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3204,7 +3168,7 @@ m_ResolvedPackages:
   category: 
   type: module
   description: 
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3234,6 +3198,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3264,7 +3229,7 @@ m_ResolvedPackages:
   type: 
   description: Custom version of the nunit package build to work with Unity. Used
     by the Unity Test Framework.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3294,6 +3259,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637429759280000000
@@ -3324,7 +3290,7 @@ m_ResolvedPackages:
   type: 
   description: Unity's C# SIMD math library providing vector types and math functions
     with a shader like syntax.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3359,6 +3325,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637841876140000000
@@ -3389,7 +3356,7 @@ m_ResolvedPackages:
   type: 
   description: Burst is a compiler that translates from IL/.NET bytecode to highly
     optimized native code using LLVM.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3538,6 +3505,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637914262830000000
@@ -3573,7 +3541,7 @@ m_ResolvedPackages:
     Render Pipeline (HDRP) and Universal Render Pipeline (URP). If you are creating
     a custom SRP from scratch or customizing a prebuilt SRP, using SRP Core will
     save you time.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3705,6 +3673,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3738,7 +3707,7 @@ m_ResolvedPackages:
     Specific render pipelines can implement specific graph features. Currently, both
     the High Definition Rendering Pipeline and the Universal Rendering Pipeline support
     Shader Graph.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3871,6 +3840,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 0
@@ -3901,7 +3871,7 @@ m_ResolvedPackages:
   type: 
   description: A framework for making any serializable field a setting, complete
     with a pre-built settings interface.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3928,6 +3898,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637744099390000000
@@ -3965,7 +3936,7 @@ m_ResolvedPackages:
 
     To avoid assembly clashes, please
     use this package if you intend to use Mono.Cecil.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -3991,6 +3962,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637437477070000000
@@ -4003,107 +3975,6 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 1.10.1
-    nextVersion: 
-- packageId: com.unity.transport@1.2.0
-  testable: 0
-  isDirectDependency: 0
-  version: 1.2.0
-  source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.transport@1.2.0
-  assetPath: Packages/com.unity.transport
-  name: com.unity.transport
-  displayName: Unity Transport
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: asset
-  description: Unity network transport layer - the low-level interface for sending
-    UDP data
-  status: 4
-  errors: []
-  versions:
-    all:
-    - 0.2.0-preview.4
-    - 0.2.1-preview.1
-    - 0.2.2-preview.2
-    - 0.2.3-preview.0
-    - 0.2.4-preview.0
-    - 0.3.0-preview.6
-    - 0.3.1-preview.4
-    - 0.4.0-preview.3
-    - 0.4.1-preview.1
-    - 0.5.0-preview.5
-    - 0.6.0-preview.7
-    - 0.8.0-preview.8
-    - 1.0.0-pre.2
-    - 1.0.0-pre.3
-    - 1.0.0-pre.4
-    - 1.0.0-pre.5
-    - 1.0.0-pre.6
-    - 1.0.0-pre.7
-    - 1.0.0-pre.8
-    - 1.0.0-pre.9
-    - 1.0.0-pre.10
-    - 1.0.0-pre.12
-    - 1.0.0-pre.13
-    - 1.0.0-pre.14
-    - 1.0.0-pre.15
-    - 1.0.0-pre.16
-    - 1.0.0
-    - 1.1.0
-    - 1.2.0
-    - 1.3.0
-    - 2.0.0-exp.6
-    - 2.0.0-exp.7
-    - 2.0.0-exp.8
-    compatible:
-    - 1.2.0
-    - 1.3.0
-    verified: 1.2.0
-  dependencies:
-  - name: com.unity.collections
-    version: 1.2.4
-  - name: com.unity.burst
-    version: 1.6.6
-  - name: com.unity.mathematics
-    version: 1.2.6
-  resolvedDependencies:
-  - name: com.unity.collections
-    version: 1.2.4
-  - name: com.unity.burst
-    version: 1.7.3
-  - name: com.unity.mathematics
-    version: 1.2.6
-  - name: com.unity.test-framework
-    version: 1.1.33
-  - name: com.unity.ext.nunit
-    version: 1.0.6
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-  hideInEditor: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 637962608330000000
-  documentationUrl: 
-  hasRepository: 1
-  repository:
-    type: git
-    url: https://github.cds.internal.unity3d.com/unity/com.unity.transport.git
-    revision: b4fadab8f255b0b13f371bea8d2819c2ca472648
-    path: 
-  unityLifecycle:
-    version: 1.2.0
     nextVersion: 
 - packageId: com.unity.learn.iet-framework@2.2.2
   testable: 0
@@ -4122,7 +3993,7 @@ m_ResolvedPackages:
   type: 
   description: This package is used to display interactive in-Editor tutorials in
     tutorial projects and project templates.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4201,6 +4072,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637901595050000000
@@ -4230,7 +4102,7 @@ m_ResolvedPackages:
   category: 
   type: tool
   description: Adds a suite of tools that improve workflows for multiplayer development
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4292,6 +4164,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637921144650000000
@@ -4304,6 +4177,91 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 1.0.0
+    nextVersion: 
+- packageId: com.unity.netcode.gameobjects@1.1.0
+  testable: 0
+  isDirectDependency: 1
+  version: 1.1.0
+  source: 1
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.netcode.gameobjects@1.1.0
+  assetPath: Packages/com.unity.netcode.gameobjects
+  name: com.unity.netcode.gameobjects
+  displayName: Netcode for GameObjects
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: 
+  description: Netcode for GameObjects is a high-level netcode SDK that provides
+    networking capabilities to GameObject/MonoBehaviour workflows within Unity and
+    sits on top of underlying transport layer.
+  status: 0
+  errors: []
+  versions:
+    all:
+    - 1.0.0-pre.2
+    - 1.0.0-pre.3
+    - 1.0.0-pre.4
+    - 1.0.0-pre.5
+    - 1.0.0-pre.6
+    - 1.0.0-pre.7
+    - 1.0.0-pre.8
+    - 1.0.0-pre.9
+    - 1.0.0-pre.10
+    - 1.0.0
+    - 1.0.1
+    - 1.0.2
+    - 1.1.0
+    compatible:
+    - 1.0.2
+    - 1.1.0
+    verified: 1.0.2
+  dependencies:
+  - name: com.unity.nuget.mono-cecil
+    version: 1.10.1
+  - name: com.unity.transport
+    version: 1.3.0
+  resolvedDependencies:
+  - name: com.unity.nuget.mono-cecil
+    version: 1.10.1
+  - name: com.unity.transport
+    version: 1.3.0
+  - name: com.unity.collections
+    version: 1.2.4
+  - name: com.unity.burst
+    version: 1.7.3
+  - name: com.unity.mathematics
+    version: 1.2.6
+  - name: com.unity.test-framework
+    version: 1.1.33
+  - name: com.unity.ext.nunit
+    version: 1.0.6
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+  hideInEditor: 1
+  isAssetStorePackage: 0
+  datePublishedTicks: 638018549310000000
+  documentationUrl: 
+  hasRepository: 1
+  repository:
+    type: git
+    url: https://github.com/Unity-Technologies/com.unity.netcode.gameobjects.git
+    revision: 2c69184e5f85a025455c415145be3eeecbf98446
+    path: 
+  unityLifecycle:
+    version: 1.0.2
     nextVersion: 
 - packageId: com.unity.services.relay@1.0.3
   testable: 0
@@ -4328,7 +4286,7 @@ m_ResolvedPackages:
 
     Features include an allocation service
     to join game hosts via code, multi-region support, and more.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4369,7 +4327,7 @@ m_ResolvedPackages:
     version: 1.0.0
   resolvedDependencies:
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.5.2
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.nuget.newtonsoft-json
@@ -4377,7 +4335,7 @@ m_ResolvedPackages:
   - name: com.unity.modules.androidjni
     version: 1.0.0
   - name: com.unity.services.authentication
-    version: 2.1.1
+    version: 2.3.1
   - name: com.unity.ugui
     version: 1.0.0
   - name: com.unity.modules.ui
@@ -4413,7 +4371,7 @@ m_ResolvedPackages:
   - name: com.unity.modules.unitywebrequestwww
     version: 1.0.0
   - name: com.unity.transport
-    version: 1.2.0
+    version: 1.3.0
   keywords: []
   registry:
     id: main
@@ -4422,6 +4380,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637896119780000000
@@ -4435,12 +4394,12 @@ m_ResolvedPackages:
   unityLifecycle:
     version: 1.0.3
     nextVersion: 
-- packageId: com.unity.services.core@1.4.2
+- packageId: com.unity.services.core@1.5.2
   testable: 0
   isDirectDependency: 0
-  version: 1.4.2
+  version: 1.5.2
   source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.services.core@1.4.2
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.services.core@1.5.2
   assetPath: Packages/com.unity.services.core
   name: com.unity.services.core
   displayName: Services Core
@@ -4449,13 +4408,13 @@ m_ResolvedPackages:
     email: 
     url: 
   category: 
-  type: 
+  type: asset
   description: 'This package defines common components used by multiple Game Service
     packages.
 
     These are standardized and aim to unify the overall experience
     of working with Game Services SDK.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4475,11 +4434,11 @@ m_ResolvedPackages:
     - 1.4.2
     - 1.4.3
     - 1.5.2
+    - 1.6.0
     compatible:
-    - 1.4.2
-    - 1.4.3
     - 1.5.2
-    verified: 1.4.3
+    - 1.6.0
+    verified: 1.5.2
   dependencies:
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
@@ -4502,18 +4461,19 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
-  hideInEditor: 1
+    configSource: 0
+  hideInEditor: 0
   isAssetStorePackage: 0
-  datePublishedTicks: 637919618520000000
+  datePublishedTicks: 638018550440000000
   documentationUrl: 
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/operate-services-sdk.git
-    revision: 3964d1641ebec474aa425853985bccbdb89c2a49
+    revision: e040465b79d519da3eae1f3ee97816020574dd5e
     path: 
   unityLifecycle:
-    version: 1.4.2
+    version: 1.5.2
     nextVersion: 
 - packageId: com.unity.editorcoroutines@1.0.0
   testable: 0
@@ -4533,7 +4493,7 @@ m_ResolvedPackages:
   description: 'The editor coroutines package allows developers to start constructs
     similar to Unity''s monobehaviour based coroutines within the editor using abitrary
     objects. '
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4560,6 +4520,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637232611380000000
@@ -4590,7 +4551,7 @@ m_ResolvedPackages:
   type: 
   description: General search window for use in the Editor. First target use is for
     GraphView node search.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4626,6 +4587,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637695653650000000
@@ -4653,10 +4615,10 @@ m_ResolvedPackages:
     email: 
     url: 
   category: 
-  type: 
+  type: asset
   description: A C# collections library providing data structures that can be used
     in jobs, and optimized by Burst compiler.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4709,6 +4671,7 @@ m_ResolvedPackages:
     - 1.3.1
     - 1.4.0
     - 2.1.0-exp.4
+    - 2.1.0-pre.2
     compatible:
     - 1.2.4
     - 1.3.1
@@ -4743,7 +4706,8 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
-  hideInEditor: 1
+    configSource: 0
+  hideInEditor: 0
   isAssetStorePackage: 0
   datePublishedTicks: 637908244640000000
   documentationUrl: 
@@ -4756,12 +4720,12 @@ m_ResolvedPackages:
   unityLifecycle:
     version: 1.2.4
     nextVersion: 
-- packageId: com.unity.services.authentication@2.1.1
+- packageId: com.unity.services.authentication@2.3.1
   testable: 0
   isDirectDependency: 0
-  version: 2.1.1
+  version: 2.3.1
   source: 1
-  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.services.authentication@2.1.1
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.services.authentication@2.3.1
   assetPath: Packages/com.unity.services.authentication
   name: com.unity.services.authentication
   displayName: Authentication
@@ -4780,7 +4744,7 @@ m_ResolvedPackages:
 
     Player
     management is available in the Unity Dashboard.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4792,15 +4756,13 @@ m_ResolvedPackages:
     - 2.2.0
     - 2.3.1
     compatible:
-    - 2.1.1
-    - 2.2.0
     - 2.3.1
-    verified: 2.1.1
+    verified: 2.3.1
   dependencies:
   - name: com.unity.nuget.newtonsoft-json
     version: 3.0.2
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.4.3
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.ugui
@@ -4809,7 +4771,7 @@ m_ResolvedPackages:
   - name: com.unity.nuget.newtonsoft-json
     version: 3.0.2
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.5.2
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.modules.androidjni
@@ -4828,18 +4790,19 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 637919619320000000
+  datePublishedTicks: 638017167820000000
   documentationUrl: 
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/operate-services-sdk.git
-    revision: 9d6737bc9f2d68cd5f2082bd6af2f29284aae057
+    revision: f2d862f4d3cb323289477fc3e1aac6f48d141aa8
     path: 
   unityLifecycle:
-    version: 2.1.1
+    version: 2.3.1
     nextVersion: 
 - packageId: com.unity.services.qos@1.0.1
   testable: 0
@@ -4858,7 +4821,7 @@ m_ResolvedPackages:
   type: 
   description: Provides connectivity Quality of Service (QoS) measurements from Unity
     game clients to different Unity game services running in various geographic regions.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4882,7 +4845,7 @@ m_ResolvedPackages:
     version: 1.2.3
   resolvedDependencies:
   - name: com.unity.services.core
-    version: 1.4.2
+    version: 1.5.2
   - name: com.unity.modules.unitywebrequest
     version: 1.0.0
   - name: com.unity.nuget.newtonsoft-json
@@ -4890,7 +4853,7 @@ m_ResolvedPackages:
   - name: com.unity.modules.androidjni
     version: 1.0.0
   - name: com.unity.services.authentication
-    version: 2.1.1
+    version: 2.3.1
   - name: com.unity.ugui
     version: 1.0.0
   - name: com.unity.modules.ui
@@ -4917,6 +4880,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637896119750000000
@@ -4955,7 +4919,7 @@ m_ResolvedPackages:
 
     To avoid assembly clashes, please use this
     package if you intend to use Newtonsoft Json.'
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -4985,6 +4949,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637846828220000000
@@ -4997,6 +4962,108 @@ m_ResolvedPackages:
     path: 
   unityLifecycle:
     version: 3.0.2
+    nextVersion: 
+- packageId: com.unity.transport@1.3.0
+  testable: 0
+  isDirectDependency: 0
+  version: 1.3.0
+  source: 1
+  resolvedPath: E:\MeusProjetosRepositorio\DudlesWar\DudlesWar\DudlesWar\Library\PackageCache\com.unity.transport@1.3.0
+  assetPath: Packages/com.unity.transport
+  name: com.unity.transport
+  displayName: Unity Transport
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: asset
+  description: Unity network transport layer - the low-level interface for sending
+    UDP data
+  status: 0
+  errors: []
+  versions:
+    all:
+    - 0.2.0-preview.4
+    - 0.2.1-preview.1
+    - 0.2.2-preview.2
+    - 0.2.3-preview.0
+    - 0.2.4-preview.0
+    - 0.3.0-preview.6
+    - 0.3.1-preview.4
+    - 0.4.0-preview.3
+    - 0.4.1-preview.1
+    - 0.5.0-preview.5
+    - 0.6.0-preview.7
+    - 0.8.0-preview.8
+    - 1.0.0-pre.2
+    - 1.0.0-pre.3
+    - 1.0.0-pre.4
+    - 1.0.0-pre.5
+    - 1.0.0-pre.6
+    - 1.0.0-pre.7
+    - 1.0.0-pre.8
+    - 1.0.0-pre.9
+    - 1.0.0-pre.10
+    - 1.0.0-pre.12
+    - 1.0.0-pre.13
+    - 1.0.0-pre.14
+    - 1.0.0-pre.15
+    - 1.0.0-pre.16
+    - 1.0.0
+    - 1.1.0
+    - 1.2.0
+    - 1.3.0
+    - 2.0.0-exp.6
+    - 2.0.0-exp.7
+    - 2.0.0-exp.8
+    compatible:
+    - 1.2.0
+    - 1.3.0
+    verified: 1.2.0
+  dependencies:
+  - name: com.unity.collections
+    version: 1.2.4
+  - name: com.unity.burst
+    version: 1.6.6
+  - name: com.unity.mathematics
+    version: 1.2.6
+  resolvedDependencies:
+  - name: com.unity.collections
+    version: 1.2.4
+  - name: com.unity.burst
+    version: 1.7.3
+  - name: com.unity.mathematics
+    version: 1.2.6
+  - name: com.unity.test-framework
+    version: 1.1.33
+  - name: com.unity.ext.nunit
+    version: 1.0.6
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+  hideInEditor: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 638004075810000000
+  documentationUrl: 
+  hasRepository: 1
+  repository:
+    type: git
+    url: https://github.cds.internal.unity3d.com/unity/com.unity.transport.git
+    revision: 6ca6b799abad242031e9148bebeee95d74fb5df2
+    path: 
+  unityLifecycle:
+    version: 1.2.0
     nextVersion: 
 - packageId: com.unity.profiling.core@1.0.2
   testable: 0
@@ -5015,7 +5082,7 @@ m_ResolvedPackages:
   type: 
   description: The Unity Profiling Core package provides an API for code instrumentation
     markup, and for profiling statistic collection.
-  status: 4
+  status: 0
   errors: []
   versions:
     all:
@@ -5041,6 +5108,7 @@ m_ResolvedPackages:
     scopes: []
     isDefault: 1
     capabilities: 7
+    configSource: 0
   hideInEditor: 1
   isAssetStorePackage: 0
   datePublishedTicks: 637828752310000000
