@@ -53,6 +53,12 @@ EditorBuildSettings:
       Unity Samples/Scenes/TitleStorage.unity
     guid: 7c514de4a3ca1b844b5571dda6b46b70
   - enabled: 1
-    path: Assets/Scenes/DudlesWarScene.unity
+    path: Assets/Scenes/LoadScene.unity
+    guid: 95b10c0b31541d046b0e1b77e22eeba4
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 67ff06353bf2277408fa0922d6edb294
+  - enabled: 1
+    path: Assets/Scenes/GameplaySolo.unity
     guid: 9fea3073171b78447b6dcceb025dda3e
   m_configObjects: {}
