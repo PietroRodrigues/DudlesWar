@@ -1,0 +1,49 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class BasicStatos
+{
+    Rigidbody rb;
+    public bool pilotandoVeiculo = false;
+    public GameObject veiculo;
+    public GameObject character = null;
+    public float hp;
+    public float shild;
+    public float hpMax;
+    public float shildMax;
+    public float sp;
+    public float spMax;
+    public float speed;
+    public float sprintSpeed;
+    public bool isGrounded;
+    public bool armado;
+
+    public BasicStatos(Rigidbody rb, float hp,float shild , float sp){
+        
+        this.hp = hp;
+        this.shild = shild;
+        this.hpMax = hp;
+        this.shildMax = shild;
+        this.sp = sp;
+        this.spMax = sp;
+        this.character = rb.gameObject;
+        this.rb = rb;
+        this.speed = 0;
+        this.sprintSpeed = speed * 2;
+        this.isGrounded = false;
+        this.armado = false;    
+    
+    }
+
+    public StatosVeiculo statosVeiculo{
+
+        get{
+            if(veiculo != null){
+                return veiculo.GetComponent<StatosVeiculo>();
+            }else{
+                return null;
+            }
+        }
+    }
+}
