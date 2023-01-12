@@ -12,10 +12,6 @@ public class CamControler : MonoBehaviour
     float SpeedCamSwith = 5;
     [SerializeField]
     float mouseSensivity = 8;
-    [Range(0,1)][SerializeField]
-    float pLerp = 0.12f;
-    [Range(0,1)][SerializeField]
-    float rLerp = 0.12f;
     [Range(10,80)][SerializeField]
     float fieldOfView = 40f;
     

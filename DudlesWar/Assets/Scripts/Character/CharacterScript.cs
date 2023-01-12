@@ -95,6 +95,11 @@ public class CharacterScript : MonoBehaviour
             inputs.correrInput =  Input.GetKey(KeyCode.LeftShift);     
             inputs.foco = Input.GetMouseButton(1);
             inputs.fire = Input.GetMouseButton(0);
+            
+            if(Input.GetKeyDown(KeyCode.X))
+                inputs.armado = true;
+            else if(Input.GetKeyUp(KeyCode.X))
+                inputs.armado = false;
 
             if(Input.GetKeyDown(KeyCode.E))
                 inputs.interagirInput = true;

@@ -122,16 +122,6 @@ public class CharacterFisic
       
     }
 
-    public void Fire(bool fire,bool CheckWall){
-        
-        if(fire && !CheckWall){
-            
-        }else{
-        
-        }
-
-    }
-
     public bool CheckWall(Vector3 checkWall,float checkWallSize){
 
        Collider[] hitColiders = Physics.OverlapSphere(checkWall,checkWallSize);
@@ -150,38 +140,6 @@ public class CharacterFisic
             return true;                            
         }
 
-    }
-
-    public void EntrarVeiculo(bool interagirInput, GameObject meuVeiculo){
-
-        if(interagirInput){
-            if(meuVeiculo != null){
-                if(Vector3.Distance(rb.transform.position ,meuVeiculo.transform.position) < 5){           
-                    foreach (Transform acento in meuVeiculo.GetComponent<StatosVeiculo>().acentos)
-                    {
-                        if (acento.childCount == 0)
-                        {                      
-                            statos.pilotandoVeiculo = true;
-                            statos.veiculo = meuVeiculo.gameObject;
-                            statos.veiculo.layer = LayerMask.NameToLayer("Ignore Raycast");                
-                            DesativaTudo(acento);                       
-                        }
-                    }
-                }
-            }
-        }        
-        
-    }
-
-    void DesativaTudo(Transform banco){
-      
-        statos.character.GetComponent<SphereCollider>().enabled = false;
-        statos.character.GetComponent<Rigidbody>().isKinematic = true;
-        statos.character.GetComponentInChildren<CapsuleCollider>().enabled = false;
-        statos.character.transform.SetParent(banco);
-        statos.character.transform.localPosition = Vector3.zero;
-        statos.character.transform.localRotation = Quaternion.Euler(Vector3.zero);
-        
     }
 
 
