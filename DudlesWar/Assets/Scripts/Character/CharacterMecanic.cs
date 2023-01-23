@@ -6,26 +6,45 @@ public class CharacterMecanic
 {
     BasicStatos statos;
     GameObject character;
+    GameObject hendWelpon;
 
-    public CharacterMecanic(GameObject character, BasicStatos statos){
+    public CharacterMecanic(GameObject character, BasicStatos statos,GameObject hendWelpon){
 
         this.character = character;
         this.statos = statos;
+        this.hendWelpon = hendWelpon;
 
     }
 
-    public void DrawKeepWeapon(bool armado){
-
-    }
-
-    public void Fire(bool fire,bool CheckWall){
+    public void PullTrigger(bool disparar, bool checkWall,float speedBody){
         
-        if(fire && !CheckWall){
+        GameObject arma = hendWelpon.transform.GetChild(0).GetChild(0).gameObject;
+        
+        if(arma.activeSelf){
+            if(arma.GetComponent<Energetica>() != null){
+                Energetica armaSetada = arma.GetComponent<Energetica>();
+            }else
+            if(arma.GetComponent<Branca>() != null){
+                Branca armaSetada = arma.GetComponent<Branca>();
+            }else
+            if(arma.GetComponent<Pistola>() != null){
+                Pistola armaSetada = arma.GetComponent<Pistola>();
+                armaSetada.Disparar(disparar,checkWall,speedBody);
+            }else
+            if(arma.GetComponent<SMG>() != null){
+                SMG armaSetada = arma.GetComponent<SMG>();
+            }else
+            if(arma.GetComponent<AR>() != null){
+                AR armaSetada = arma.GetComponent<AR>();
+            }else
+            if(arma.GetComponent<Carabina>() != null){
+                Carabina armaSetada = arma.GetComponent<Carabina>();
+            }else
+            if(arma.GetComponent<Explosiva>() != null){
+                Explosiva armaSetada = arma.GetComponent<Explosiva>();
+            }
             
-        }else{
-        
         }
-
     }
 
     public void EntrarVeiculo(bool interagirInput, GameObject meuVeiculo){
@@ -39,7 +58,7 @@ public class CharacterMecanic
                         {                      
                             statos.pilotandoVeiculo = true;
                             statos.veiculo = meuVeiculo.gameObject;
-                            statos.veiculo.layer = LayerMask.NameToLayer("Ignore Raycast");                
+                            statos.veiculo.layer = LayerMask.NameToLayer("Ignore Raycast");            
                             DesativaTudo(acento);                       
                         }
                     }
@@ -50,7 +69,8 @@ public class CharacterMecanic
     }
 
     void DesativaTudo(Transform banco){
-      
+        
+        hendWelpon.transform.GetChild(0).gameObject.SetActive(false);
         statos.character.GetComponent<SphereCollider>().enabled = false;
         statos.character.GetComponent<Rigidbody>().isKinematic = true;
         statos.character.GetComponentInChildren<CapsuleCollider>().enabled = false;
@@ -59,4 +79,5 @@ public class CharacterMecanic
         statos.character.transform.localRotation = Quaternion.Euler(Vector3.zero);
         
     }
+
 }

@@ -14,6 +14,7 @@ public class CharacterScript : MonoBehaviour
     [SerializeField] float jumpforce;  
     [SerializeField] float GrondCheckSize = 1f;
     [SerializeField] Transform GrondCheckPos;
+    [SerializeField] GameObject aimTarget;
 
     [Header("Checa Parede")]
     [SerializeField] Transform checkWall = null;
@@ -28,7 +29,17 @@ public class CharacterScript : MonoBehaviour
     Hud hud;
     [HideInInspector] public BasicStatos statosCharacter;
     CharacterFisic characterFisic;
+    [HideInInspector] public CharacterMecanic characterMecanic;
+
+    [Header("Componentes do personagem")]
+    public GameObject hendWelpon;
     public GameObject MeuVeiculo;
+
+    [Header("Componentes de Animação")]
+    [HideInInspector] public CharacterAnimation characterAnimation;
+    [SerializeField] RigConstrans rigConstrans;
+    public Transform henzRig;
+    public Transform[] coudrinsRig;
 
     //Inputs 
     public InputsVar inputs;
@@ -38,6 +49,8 @@ public class CharacterScript : MonoBehaviour
         capsule = GetComponentInChildren<CapsuleCollider>();
         statosCharacter = new BasicStatos(rb,hp,shild,sp);
         characterFisic = new CharacterFisic(rb,capsule,statosCharacter,100);
+        characterMecanic = new CharacterMecanic(this.gameObject,statosCharacter,hendWelpon);
+        characterAnimation = new CharacterAnimation(rigConstrans,statosCharacter,hendWelpon,aimTarget,henzRig,coudrinsRig);
 
     }
 
@@ -51,24 +64,49 @@ public class CharacterScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+                
         CharacterInputs();
 
-        characterFisic.EntrarVeiculo(inputs.interagirInput,MeuVeiculo);
+        #region CharacterFisics
 
-        characterFisic.Fire(inputs.fire,characterFisic.CheckWall(checkWall.position,checkWallSize));
+            bool wallFront = characterFisic.CheckWall(checkWall,checkWallSize);
 
-        characterFisic.MoveSetVars(inputs.xInput,inputs.zInput,statosCharacter.speed,inputs.agaicharInput,inputs.agaicharInput,inputs.correrInput);
+            characterFisic.MoveSetVars(inputs.xInput,inputs.zInput,statosCharacter.speed,inputs.agaicharInput,inputs.agaicharInput,inputs.correrInput);
+
+        #endregion
+
+        #region CharacterMecanics
+            
+            characterMecanic.EntrarVeiculo(inputs.interagirInput,MeuVeiculo);
+            
+            if(statosCharacter.armado){
+                characterMecanic.PullTrigger(inputs.disparar,wallFront,statosCharacter.speed);
+            }
+
+        #endregion
+
+        #region CharacterAnimation
+
+            characterAnimation.AimTarget(hud.hudCharacter);
+
+            characterAnimation.DrawWeapon(inputs.armado);
+
+            characterAnimation.KeepWeapon(inputs.armado);
+
+        #endregion
+       
     }
 
     private void FixedUpdate() {
-        
+        if(!statosCharacter.pilotandoVeiculo){
         characterFisic.Movimentation();
         characterFisic.jump(inputs.jumpInput,jumpforce,GrondCheckPos,GrondCheckSize);
+        }
     }
 
     private void LateUpdate() {
 
-        //Para Animação
+        characterAnimation.AnimatonMoveArmado(inputs.xInput,inputs.zInput);
 
     }
 
@@ -84,6 +122,7 @@ public class CharacterScript : MonoBehaviour
 
     void CharacterInputs(){
         
+        
         if(!hud.cursorVisible && !statosCharacter.pilotandoVeiculo){
         
             inputs.xInput = Input.GetAxisRaw("Horizontal");
@@ -92,14 +131,13 @@ public class CharacterScript : MonoBehaviour
             inputs.yMause = Input.GetAxis("Mouse Y");
             inputs.jumpInput =  Input.GetKey(KeyCode.Space);
             inputs.reload = Input.GetKey(KeyCode.R);            
-            inputs.correrInput =  Input.GetKey(KeyCode.LeftShift);     
-            inputs.foco = Input.GetMouseButton(1);
-            inputs.fire = Input.GetMouseButton(0);
-            
-            if(Input.GetKeyDown(KeyCode.X))
-                inputs.armado = true;
-            else if(Input.GetKeyUp(KeyCode.X))
-                inputs.armado = false;
+            inputs.correrInput =  Input.GetKey(KeyCode.LeftShift);
+            inputs.disparar = Input.GetMouseButton(0);
+
+            if(Input.GetMouseButtonDown(1))
+                inputs.foco = true;
+            else if(Input.GetMouseButtonUp(1) || inputs.jumpInput)
+                inputs.foco = false;
 
             if(Input.GetKeyDown(KeyCode.E))
                 inputs.interagirInput = true;
@@ -117,17 +155,10 @@ public class CharacterScript : MonoBehaviour
                 inputs.jumpInput = false;
             }
 
-            RaycastHit hit;
-            Ray ray = new Ray(Camera.main.gameObject.transform.position,Camera.main.gameObject.transform.forward);
-
-            bool see = Physics.Raycast(ray.origin, ray.direction,out hit, 12,1 << 6,QueryTriggerInteraction.Collide);
-
-            Debug.DrawRay(ray.origin, ray.direction,Color.red);
-
-            if(see){
+            //if(){
                 //Pega Item no chao
                 //statosCharacter.inventario.GetDrop(inputs.interagirInput, hit.collider.gameObject,transform,Coldrins);   
-            }
+            //}
 
         }else{
 
@@ -141,6 +172,7 @@ public class CharacterScript : MonoBehaviour
 
         }
     }
+
 }
 
 public struct InputsVar{
@@ -154,6 +186,6 @@ public struct InputsVar{
    public bool armado;
    public bool correrInput;
    public bool foco;
-   public bool fire;
+   public bool disparar;
    public bool reload;
 }

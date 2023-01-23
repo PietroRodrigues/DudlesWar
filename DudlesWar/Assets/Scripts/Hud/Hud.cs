@@ -22,8 +22,8 @@ public class Hud : MonoBehaviour
 
     [HideInInspector] public bool cursorVisible;
 
-    HudCharacter hudCharacter;
-    HudInVeiculo hudInVeiculo;
+   [HideInInspector] public HudCharacter hudCharacter;
+   [HideInInspector] public HudInVeiculo hudInVeiculo;
     
 
     private void Awake()
@@ -67,6 +67,7 @@ public class Hud : MonoBehaviour
         }else
         {
             hudCharacter.FlipWelpom(character.inputs.armado,speedTansition);
+            hudCharacter.Reticula(character.inputs.armado);
         }
         
     }
@@ -77,10 +78,31 @@ public class Hud : MonoBehaviour
 [System.Serializable]
 public struct HudComponentesCharacter{
 
+    public float aimDistance;
+
+    public Transform canvasTranform;
     public RectTransform welponsHud;
+    public RectTransform reticulaBase;
+    public Transform mouseAim;
     [HideInInspector] public int indcWelpom;
     [HideInInspector] public Vector2 scaleWelponsBegOpen;
     [HideInInspector] public Vector2 scaleWelponsBegClosed;
+  
+
+    public Vector3 MouseAimPos
+    {
+        get
+        {           
+            if (mouseAim != null)
+            {          
+                return mouseAim.position + (mouseAim.forward * aimDistance);
+            }
+            else
+            {
+                return canvasTranform.forward * aimDistance;
+            }
+        }
+    }
 
 }
 

@@ -7,12 +7,14 @@ public class Bullet : MonoBehaviour
     public LayerParticles[] impactParticles;
     public Transform gumOringem;
     StatosVeiculo statosVeiculo;
-    [SerializeField] float speed = 500;
+    [SerializeField] float speed;
     [HideInInspector] public float speedBody = 0;
     Rigidbody rb;
+    TrailRenderer trailRenderer;
 
     void Awake(){
         rb =  GetComponent<Rigidbody>();
+        trailRenderer = GetComponent<TrailRenderer>();
     }
 
     // Start is called before the first frame update
@@ -73,12 +75,15 @@ public class Bullet : MonoBehaviour
     }
 
     public void BulletOrigen()
-    {     
+    {   
         this.gameObject.SetActive(false);
         this.transform.SetParent(gumOringem);    
-        transform.localPosition = new Vector3(0,0,10f);
+        transform.localPosition = new Vector3(0,0,0);
         transform.localRotation = Quaternion.Euler(0,0,0);
-        rb.velocity = Vector3.zero;
+        trailRenderer.Clear();
+        
+        if(rb != null)
+            rb.velocity = Vector3.zero;
     }
 
     void OnEnable() {
@@ -88,7 +93,7 @@ public class Bullet : MonoBehaviour
 
     public void Disparar(float speedBody){
         this.speedBody = speedBody;
-        this.gameObject.SetActive(true);
+        this.gameObject.SetActive(true);        
     }
 
     [System.Serializable]

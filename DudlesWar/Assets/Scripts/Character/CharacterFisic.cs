@@ -23,7 +23,7 @@ public class CharacterFisic
 
     }
 
-    public void MoveSetVars(float xInput, float zInput,float speed,bool foco,bool agaichado, bool correndoFast){   
+    public void MoveSetVars(float xInput, float zInput,float speed,bool foco,bool agaichado, bool correndoFast){ 
 
         moveAmount = Vector3.zero;
         this.x = xInput;
@@ -75,8 +75,8 @@ public class CharacterFisic
             float camY =  Camera.main.transform.eulerAngles.y;
             
             if(statos.armado){
-
-                rb.transform.rotation = Quaternion.Slerp(rb.transform.rotation, Quaternion.Euler(0, camY + rb.transform.rotation.y, 0), Time.deltaTime * 10);
+                
+                //rb.transform.rotation = Quaternion.Slerp(rb.transform.rotation, Quaternion.Euler(0, camY + rb.transform.rotation.y, 0), Time.deltaTime * 10);
 
             }else{
             
@@ -122,9 +122,9 @@ public class CharacterFisic
       
     }
 
-    public bool CheckWall(Vector3 checkWall,float checkWallSize){
+    public bool CheckWall(Transform checkWall,float checkWallSize){
 
-       Collider[] hitColiders = Physics.OverlapSphere(checkWall,checkWallSize);
+       Collider[] hitColiders = Physics.OverlapSphere(checkWall.position,checkWallSize);
 
         int hits = 0;
 

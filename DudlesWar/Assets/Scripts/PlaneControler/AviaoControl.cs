@@ -196,6 +196,7 @@ public class AviaoControl : MonoBehaviour
             character.statosCharacter.character.GetComponent<SphereCollider>().enabled = true;
             character.statosCharacter.character.GetComponent<Rigidbody>().isKinematic = false;
             character.statosCharacter.character.GetComponentInChildren<CapsuleCollider>().enabled = true;
+            character.characterAnimation.DrawWeapon(character.statosCharacter.armado);
             character.statosCharacter.character.transform.SetParent(null);
             character.statosCharacter.character.transform.localPosition =  statosVeiculo.saida.position;
             character.statosCharacter.character.transform.localRotation = Quaternion.Euler(Vector3.zero); 
@@ -260,8 +261,8 @@ public class AviaoControl : MonoBehaviour
                 Freios(false);
             }            
 
-            metralhadora.bulletReturn(transform.position, maxDistanceReset);           
-                
+            metralhadora.bulletReturn(transform.position, maxDistanceReset);    
+               
             particlesControl.AtivaParticulas(statosVeiculo.hp, fisicaAviao.aceleration,pitch, buoyancyObject.underWater);
 
         }else{            

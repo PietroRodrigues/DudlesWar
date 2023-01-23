@@ -8,7 +8,6 @@ public class HudCharacter
     HudComponentesCharacter hudCharacter;
     RectTransform[] armasEquipadas = new RectTransform[5];
 
-
     public HudCharacter(HudComponentesCharacter hudCharacter){
         
         this.hudCharacter = hudCharacter;
@@ -45,6 +44,27 @@ public class HudCharacter
             armasEquipadas[i].localScale = Vector2.MoveTowards(armasEquipadas[i].localScale, (i == hudCharacter.indcWelpom)? new Vector3(1.4f,1.4f,1.4f) : Vector3.one ,speedTansition * Time.deltaTime);
         }
             
+
+    }
+
+    public void Reticula(bool armado){
+        
+        hudCharacter.reticulaBase.gameObject.SetActive(armado);
+        hudCharacter.reticulaBase.position = Vector3.Lerp(hudCharacter.reticulaBase.position,Camera.main.WorldToScreenPoint(hudCharacter.MouseAimPos),0.12f);
+
+    }
+
+    public Vector3 MouseAimPos3D(float maxDistance){
+
+        RaycastHit hit;
+        Ray ray = new Ray(Camera.main.gameObject.transform.position,Camera.main.gameObject.transform.forward);
+
+        bool see = Physics.Raycast(ray.origin, ray.direction,out hit, maxDistance);
+        
+        if(see)
+            return hit.point;
+        else
+            return ray.direction * maxDistance;
 
     }
 

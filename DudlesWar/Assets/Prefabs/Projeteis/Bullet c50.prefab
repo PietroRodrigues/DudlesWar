@@ -11,9 +11,9 @@ GameObject:
   - component: {fileID: 4342576150025093040}
   - component: {fileID: 7364221511690305296}
   - component: {fileID: 3460999325716308099}
-  - component: {fileID: 1751071369}
+  - component: {fileID: 5309356444805701984}
   m_Layer: 0
-  m_Name: Bullet Line
+  m_Name: Bullet c50
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -76,8 +76,9 @@ MonoBehaviour:
   gumOringem: {fileID: 0}
   speed: 500
   speedBody: 0
---- !u!120 &1751071369
-LineRenderer:
+--- !u!96 &5309356444805701984
+TrailRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -117,9 +118,7 @@ LineRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Positions:
-  - {x: 0, y: 0, z: 0}
-  - {x: 0, y: 0, z: -12.939617}
+  m_Time: 0.05
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 1
@@ -128,21 +127,21 @@ LineRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.29999542
-        inSlope: 0
-        outSlope: 0
+        value: 0.16176796
+        inSlope: -0.09192191
+        outSlope: -0.09192191
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
-        outWeight: 0.33333334
+        outWeight: 0.32
       - serializedVersion: 3
         time: 1
-        value: 0.04285431
-        inSlope: 0
-        outSlope: 0
+        value: 0.13235295
+        inSlope: 0.12452563
+        outSlope: 0.12452563
         tangentMode: 0
         weightedMode: 0
-        inWeight: 0
+        inWeight: 0.35428572
         outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2
@@ -151,36 +150,37 @@ LineRenderer:
       serializedVersion: 2
       key0: {r: 1, g: 0.36862782, b: 0, a: 1}
       key1: {r: 1, g: 0.6600215, b: 0.04411765, a: 1}
-      key2: {r: 1, g: 1, b: 1, a: 0}
-      key3: {r: 0, g: 0, b: 0, a: 0}
-      key4: {r: 0, g: 0, b: 0, a: 0}
+      key2: {r: 0.509434, g: 0.5017398, b: 0.48780707, a: 1}
+      key3: {r: 0.5028573, g: 0.49183816, b: 0.47952422, a: 0.8862745}
+      key4: {r: 0.4528302, g: 0.41651833, b: 0.41651833, a: 0}
       key5: {r: 0, g: 0, b: 0, a: 0}
       key6: {r: 0, g: 0, b: 0, a: 0}
       key7: {r: 0, g: 0, b: 0, a: 0}
       ctime0: 0
-      ctime1: 31997
-      ctime2: 65535
-      ctime3: 0
-      ctime4: 0
+      ctime1: 12529
+      ctime2: 19082
+      ctime3: 39321
+      ctime4: 65535
       ctime5: 0
       ctime6: 0
       ctime7: 0
       atime0: 0
-      atime1: 32768
-      atime2: 65535
-      atime3: 0
-      atime4: 0
+      atime1: 14071
+      atime2: 20432
+      atime3: 39514
+      atime4: 65535
       atime5: 0
       atime6: 0
       atime7: 0
       m_Mode: 0
-      m_NumColorKeys: 3
-      m_NumAlphaKeys: 3
+      m_NumColorKeys: 5
+      m_NumAlphaKeys: 5
     numCornerVertices: 90
-    numCapVertices: 90
+    numCapVertices: 0
     alignment: 0
     textureMode: 0
     shadowBias: 0.5
     generateLightingData: 0
-  m_UseWorldSpace: 0
-  m_Loop: 0
+  m_MinVertexDistance: 0.1
+  m_Autodestruct: 0
+  m_Emitting: 1

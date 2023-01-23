@@ -6,11 +6,13 @@ public class Metraladora
 {
     private Transform[] metralhadoras;
     GameObject[,] BoxBullet;
-    ParticleSystem[] fire;
+    Transform[] particles;
     Tempo tempo = new Tempo();
     int bulletsInBox = 0;
     GameObject bullet;
     float speedBody = 0;
+
+    bool primeiroTiro;
 
     public Metraladora(Transform[] metralhadoras, GameObject bullet, int bulletsInBox)
     {
@@ -18,13 +20,13 @@ public class Metraladora
         this.bulletsInBox = bulletsInBox;
         this.bullet = bullet;
 
-        fire = new ParticleSystem[this.metralhadoras.Length];
+        particles = new Transform[this.metralhadoras.Length];
 
         BoxBullet = new GameObject[this.metralhadoras.Length, bulletsInBox];
 
         for (int i = 0; i < this.metralhadoras.Length; i++)
         {
-            fire[i] = this.metralhadoras[i].Find("Particle").GetComponent<ParticleSystem>();
+            particles[i] = this.metralhadoras[i].Find("Particle").transform;
             Transform cxBalas = this.metralhadoras[i].Find("BoxBullets");          
 
             for (int y = 0; y < this.bulletsInBox; y++)
@@ -48,12 +50,15 @@ public class Metraladora
         if (!underWater){   
              
             if(atack){       
-                AnimationStart();
-                if (tempo.CronometroPorMileseg(100)){
+                if (tempo.CronometroPorMileseg(100) || primeiroTiro){
+                    AnimationStart();
                     FireBullet();
+                    primeiroTiro = false;
                 }                
             }else{
                 AnimationStop();
+                tempo.Reset();
+                primeiroTiro = true;
             }
                     
         }
@@ -84,7 +89,7 @@ public class Metraladora
                 GameObject bullet = BoxBullet[i, y];
                 if (bullet.activeSelf)
                 {
-                    if (Vector3.Distance(bullet.transform.position, posAviao) > maxDistanceReset)
+                    if (Vector3.Distance(bullet.transform.position, posAviao) >= maxDistanceReset)
                     {   
                         bullet.GetComponent<Bullet>().BulletOrigen();
                         y = bulletsInBox;
@@ -96,28 +101,40 @@ public class Metraladora
     
     void AnimationStart()
     {
-        for (int i = 0; i < fire.Length; i++)
+        for (int i = 0; i < particles.Length; i++)
         {
-            if (!fire[i].isPlaying || !fire[i].transform.GetChild(0).GetComponent<ParticleSystem>().isPlaying)
+            foreach (Transform particleSysten in particles[i].transform)
             {
-                fire[i].Play();
-                fire[i].transform.GetChild(0).GetComponent<ParticleSystem>().Play();
-            }
+                ParticleSystem p = particleSysten.GetComponent<ParticleSystem>();
+                
+                if(p.isStopped){
+                    
+                    var main = p.main;
+                    main.loop = true;
+                    p.Play();
+                   
+                }
+            }                
+            
         }
       
     }
 
-    public void AnimationStop()
-    {          
-        for (int i = 0; i < fire.Length; i++)
+    void AnimationStop()
+    {
+        for (int i = 0; i < particles.Length; i++)
         {
-            if (fire[i].isPlaying || fire[i].transform.GetChild(0).GetComponent<ParticleSystem>().isPlaying)
+            foreach (Transform particleSysten in particles[i].transform)
             {
-                fire[i].Stop();
-                fire[i].transform.GetChild(0).GetComponent<ParticleSystem>().Stop();
-            }
+                ParticleSystem p = particleSysten.GetComponent<ParticleSystem>();
+                var main = p.main;
+                main.loop = false;
+                p.Stop();
+                               
+            } 
+            
         }
-        
+      
     }
 
 }

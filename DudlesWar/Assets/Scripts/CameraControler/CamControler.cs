@@ -15,29 +15,24 @@ public class CamControler : MonoBehaviour
     [Range(10,80)][SerializeField]
     float fieldOfView = 40f;
     
-    //Character
-    [SerializeField] 
-    float camDistance = 4;
-    [SerializeField] 
+    //Character 
+    float camDistance = 4; 
     float camAltura = 0;
-    [SerializeField] 
     float camPan = -0.35f;
-    [SerializeField] 
     Vector2 pithMinMax = new Vector2(-40, 85);
 
-    // Veiculo
-    [SerializeField] 
-    float camDistanceVeiculo = 30;
-    [SerializeField] 
-    float camAlturaVeiculo = 2;
-    [SerializeField] 
-    float camPanVeiculo = 0;
+    [Header("Veiculo Cam")]
+    [SerializeField] float camDistanceVeiculo = 25;
+    [SerializeField] float camAlturaVeiculo = 6;
+    [SerializeField] float camPanVeiculo = -1;
+
+    [Header("Character Cam")]
+    [SerializeField] float camDistanceChar = 25;
+    [SerializeField] float camAlturaChar = 6;
+    [SerializeField] float camPanChar = 0;
 
     //variaveis reutilizaveis;
     Hud hud;
-    float camDistanceCx;
-    float camAlturaCx;
-    float camPanCx;
     Vector3 rotationSmoothSpeed;
     float rotationSmoothTime = 0.12f;
     RaycastHit hit;
@@ -47,12 +42,6 @@ public class CamControler : MonoBehaviour
 
     float yaw;
     float pitch;
-
-    void Awake(){
-        camPanCx = camPan;
-        camAlturaCx = camAltura;
-        camDistanceCx = camDistance;
-    }
 
     void Start(){
 
@@ -74,7 +63,7 @@ public class CamControler : MonoBehaviour
         }     
        
         CamFoco(Input.GetMouseButton(1));
-        InvertSide(Input.GetKeyDown(KeyCode.X));        
+        InvertSide(Input.GetKeyDown(KeyCode.C));        
 
     }
 
@@ -101,7 +90,7 @@ public class CamControler : MonoBehaviour
     float CamDistance(bool estadoCharacter){
 
         if(!estadoCharacter)
-            camDistance = Mathf.MoveTowards(camDistance,camDistanceCx,SpeedCamSwith * Time.deltaTime);
+            camDistance = Mathf.MoveTowards(camDistance,camDistanceChar,SpeedCamSwith * Time.deltaTime);
         else
             camDistance = Mathf.MoveTowards(camDistance,camDistanceVeiculo,SpeedCamSwith * Time.deltaTime);
 
@@ -112,7 +101,7 @@ public class CamControler : MonoBehaviour
     float CamAltura(bool estadoCharacter){
 
         if(!estadoCharacter)
-            camAltura = Mathf.MoveTowards(camAltura,camAlturaCx,SpeedCamSwith * Time.deltaTime);
+            camAltura = Mathf.MoveTowards(camAltura,camAlturaChar,SpeedCamSwith * Time.deltaTime);
         else
             camAltura = Mathf.MoveTowards(camAltura,camAlturaVeiculo,SpeedCamSwith * Time.deltaTime);
 
@@ -125,7 +114,7 @@ public class CamControler : MonoBehaviour
         if(character.statosCharacter.armado){
 
             if(!estadoCharacter)
-                camPan = Mathf.MoveTowards(camPan,camPanCx,(SpeedCamSwith/4) * Time.deltaTime);
+                camPan = Mathf.MoveTowards(camPan,camPanChar,(SpeedCamSwith/4) * Time.deltaTime);
             else
                 camPan = Mathf.MoveTowards(camPan,camPanVeiculo,(SpeedCamSwith/4) * Time.deltaTime);
 
@@ -183,7 +172,13 @@ public class CamControler : MonoBehaviour
 
         if(inputPress){
             mainCam.fieldOfView = Mathf.Lerp( mainCam.fieldOfView, 20, 0.1f);
+            if(character.statosCharacter.pilotandoVeiculo){
+                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,2.5f,0.1f);
+            }
         }else{
+            if(character.statosCharacter.pilotandoVeiculo){
+                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,5,0.1f);;
+            }
             mainCam.fieldOfView = Mathf.Lerp(mainCam.fieldOfView, fieldOfView, 0.1f);
         }
     }
@@ -191,10 +186,10 @@ public class CamControler : MonoBehaviour
     public void InvertSide(bool inputDown){
         
         if(inputDown){
-            if(camPanVeiculo > 0)
-                camPanCx = -camPanCx;
-            else if(camPanVeiculo < 0)
-                camPanCx = Mathf.Abs(camPanCx);
+            if(camPanChar > 0)
+                camPanChar = -camPanChar;
+            else if(camPanChar < 0)
+                camPanChar = Mathf.Abs(camPanChar);
         }
     }
 

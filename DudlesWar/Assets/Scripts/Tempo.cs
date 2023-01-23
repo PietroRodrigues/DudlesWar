@@ -8,6 +8,12 @@ class Tempo{
     public int seg = 0;
     public int miliseg = 0;
 
+    public void Reset(){
+        min = 0;
+        seg = 0;
+        miliseg = 0;
+    }
+
     public bool CronometroPorMin(int minLimite)
     {
         bool limitTimer = false;
