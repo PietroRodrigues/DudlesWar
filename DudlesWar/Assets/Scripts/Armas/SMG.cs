@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SMG : MonoBehaviour
+public class SMG : ArmaBase
 {
     // Start is called before the first frame update
     void Start()

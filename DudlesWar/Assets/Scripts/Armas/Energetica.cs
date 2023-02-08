@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Energetica : MonoBehaviour
+public class Energetica : ArmaBase
 {
     // Start is called before the first frame update
     void Start()

@@ -6,69 +6,90 @@ using UnityEngine.Animations.Rigging;
 public class CharacterAnimation
 {
     Animator animator;
-
     BasicStatos statos;
-    GameObject hendWelpon;
-    GameObject aimTarget;
-    Transform henzRig;
-    Transform[] coudrinsRig;
+    Transform aimTarget;
+    RigBuilder rigBuilder;
+    Rig rigBadyAim, rigWeaponPose, rigWeaponAiming, rigHendIK;
 
-    RigConstrans rigConstrans;
-
-    public CharacterAnimation(RigConstrans rigConstrans, BasicStatos statos,GameObject hendWelpon,GameObject aimTarget,Transform henzRig, Transform[] coudrinsRig){
-
+    public CharacterAnimation(BasicStatos statos, Animator animator,Transform aimTarget,RigBuilder rigBuilder){
         this.statos = statos;
-        this.hendWelpon = hendWelpon;
+        this.animator = animator;
         this.aimTarget = aimTarget;
-        this.henzRig = henzRig;
-        this.coudrinsRig = coudrinsRig;
-        this.rigConstrans = rigConstrans;
-        this.animator = rigConstrans.animator;
-
-    }
-    
-    public void AnimatonMoveArmado(float x, float z){
-        
-        rigConstrans.rig.weight = 0;
-
-        animator.SetFloat("X",Mathf.Lerp(animator.GetFloat("X"), x,0.12f));
-        animator.SetFloat("Z",Mathf.Lerp(animator.GetFloat("Z"), z,0.12f));
-
+        this.rigBuilder = rigBuilder;
+        this.rigBadyAim = this.rigBuilder.layers[0].rig;
+        this.rigWeaponPose = this.rigBuilder.layers[1].rig;
+        this.rigWeaponAiming = this.rigBuilder.layers[2].rig;
+        this.rigHendIK = this.rigBuilder.layers[3].rig; 
     }
 
-    public void AimTarget(HudCharacter hudCharacter){
-       aimTarget.transform.position = Vector3.Lerp(aimTarget.transform.position,hudCharacter.MouseAimPos3D(999f),0.12f);
-    }
-    
-
-    public void DrawWeapon(bool armado){
-        if(armado){
-            statos.armado = true; 
-            hendWelpon.transform.SetParent(henzRig);
-            hendWelpon.transform.position = henzRig.position;
-            hendWelpon.transform.eulerAngles = henzRig.eulerAngles;
-        }       
+    public void RigBuilderControler(){
+        RigBuilderDesactiveAll();
     }
 
-    public void KeepWeapon(bool armado){
-        if(!armado){
-            statos.armado = false;
-            hendWelpon.transform.SetParent(coudrinsRig[0]);
-            hendWelpon.transform.position = coudrinsRig[0].position;
-            hendWelpon.transform.eulerAngles = coudrinsRig[0].eulerAngles;
+    void RigBuilderDesactiveAll(){
+        for (int i = 0; i < rigBuilder.layers.Count; i++)
+        {
+            rigBuilder.layers[i].rig.weight = Mathf.Lerp(rigBuilder.layers[i].rig.weight,(!statos.armado)? 0 : 1,0.12f); 
         }
     }
-}
 
-[System.Serializable]
-public struct RigConstrans
-{   
-    public Animator animator;
+    float ForwardCheck(Transform elementTransform, Vector3 pontVerific, int anguloLimit){
 
-    public Rig rig;
-    public MultiAimConstraint aimConstHenzWealpon;
-    public MultiAimConstraint aimConstBadySpine;
-    public MultiAimConstraint aimConstHead;
-    public TwoBoneIKConstraint ikConstHenzWealpon;
-    public TwoBoneIKConstraint ikConstHenzApoio;    
+        Vector3 direction = (new Vector3(pontVerific.x,elementTransform.position.y,pontVerific.z) - elementTransform.position).normalized;
+
+        float dot = Vector3.Dot(elementTransform.forward, direction);
+
+        float limit = Mathf.Sin(anguloLimit * Mathf.Deg2Rad);
+
+        if(dot > limit){
+            return 1;           
+        }else{
+            return 0; 
+        }
+
+    }
+
+    public void AnimatonMove(float x, float z){
+
+        float smoothDamp = 0.12f;
+        float clempedX = Mathf.Clamp(x,-1f , 1f);
+        float clempedZ = Mathf.Clamp(z,-1f , 1f);
+        float clempedSpeed = Mathf.Clamp(statos.speed/10, 0f , 10f);
+
+        //Debug.Log("clempedX : " + clempedX); 
+        //Debug.Log("clempedZ : " + clempedZ);
+        //Debug.Log("clempedSpeed : " + clempedSpeed);
+
+        
+        animator.SetBool("Armado",statos.armado);
+
+        if(statos.armado){
+            animator.SetFloat("X",clempedX,smoothDamp,Time.deltaTime);
+            animator.SetFloat("Z",clempedZ,smoothDamp,Time.deltaTime);
+        }
+
+        animator.SetFloat("Speed",clempedSpeed, smoothDamp,Time.deltaTime);
+    }
+
+    public void TurnAround(float clempedTurn){
+       
+       animator.SetFloat("Turn",clempedTurn,0.12f,Time.deltaTime);
+       
+    }
+
+    public void AgaicharLevanta(bool agaichado){
+        
+        animator.SetFloat("Agaichado",agaichado? 1 : 0,0.12f,Time.deltaTime);
+        
+    }
+
+    public void AimTarget(HudComponentesCharacter hudComponentesCharacter,bool lerpActive){
+
+        if(lerpActive)
+            aimTarget.position = Vector3.Lerp(aimTarget.position,hudComponentesCharacter.MouseAimPos, 0.12f);
+        else
+            aimTarget.position = hudComponentesCharacter.MouseAimPos;
+    
+    }
+    
 }

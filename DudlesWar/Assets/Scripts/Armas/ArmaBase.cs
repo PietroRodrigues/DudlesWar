@@ -13,6 +13,8 @@ public class ArmaBase : MonoBehaviour
     [SerializeField] public float maxDistance;
     [SerializeField] float tempoDeRecarga;
     [SerializeField] float danoBase;
+    [SerializeField] public Transform maoGatilho;
+    [SerializeField] public Transform maoApoio;
 
     ParticleSystem particle;
     Transform cxBalas;
@@ -43,6 +45,16 @@ public class ArmaBase : MonoBehaviour
             if (particle.isStopped)
             {
                 particle.Play();
+            }            
+        }
+    }
+
+    public void AnimationParticleStop()
+    {      
+        if(particle != null){ 
+            if (particle.isPlaying)
+            {
+                particle.Stop();
             }            
         }
     }

@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class CamControler : MonoBehaviour
@@ -19,7 +20,7 @@ public class CamControler : MonoBehaviour
     float camDistance = 4; 
     float camAltura = 0;
     float camPan = -0.35f;
-    Vector2 pithMinMax = new Vector2(-40, 85);
+    Vector2 pithMinMax = new Vector2(-75, 75);
 
     [Header("Veiculo Cam")]
     [SerializeField] float camDistanceVeiculo = 25;
@@ -69,30 +70,32 @@ public class CamControler : MonoBehaviour
 
     void LateUpdate()
     {
-       CamAplicaPosRot();
+        CamAplicaPosRot();
     }
 
     Vector3 CamRotationOrbital(float eixoX, float eixoY){
 
         if(!hud.cursorVisible){
             
-            yaw += eixoX * mouseSensivity;
-            pitch -= eixoY * mouseSensivity;
+            yaw += eixoX * mouseSensivity ;
+            pitch -= eixoY * mouseSensivity ;
+            
             pitch = Mathf.Clamp(pitch , pithMinMax.x ,pithMinMax.y);
          
-            rotationAtual = Vector3.SmoothDamp(rotationAtual, new Vector3(pitch,yaw),ref rotationSmoothSpeed,rotationSmoothTime);
+            rotationAtual = Vector3.SmoothDamp(rotationAtual, new Vector3(pitch,yaw),ref rotationSmoothSpeed,rotationSmoothTime * Time.deltaTime);
 
         }
 
         return rotationAtual;
     }
 
+
     float CamDistance(bool estadoCharacter){
 
         if(!estadoCharacter)
-            camDistance = Mathf.MoveTowards(camDistance,camDistanceChar,SpeedCamSwith * Time.deltaTime);
+            camDistance = Mathf.Lerp(camDistance,camDistanceChar,SpeedCamSwith * 0.12f);
         else
-            camDistance = Mathf.MoveTowards(camDistance,camDistanceVeiculo,SpeedCamSwith * Time.deltaTime);
+            camDistance = Mathf.Lerp(camDistance,camDistanceVeiculo,SpeedCamSwith * 0.12f);
 
         return camDistance;
        
@@ -101,9 +104,9 @@ public class CamControler : MonoBehaviour
     float CamAltura(bool estadoCharacter){
 
         if(!estadoCharacter)
-            camAltura = Mathf.MoveTowards(camAltura,camAlturaChar,SpeedCamSwith * Time.deltaTime);
+            camAltura = Mathf.Lerp(camAltura,camAlturaChar,SpeedCamSwith * 0.12f);
         else
-            camAltura = Mathf.MoveTowards(camAltura,camAlturaVeiculo,SpeedCamSwith * Time.deltaTime);
+            camAltura = Mathf.Lerp(camAltura,camAlturaVeiculo,SpeedCamSwith * 0.12f);
 
         return camAltura;
 
@@ -114,12 +117,12 @@ public class CamControler : MonoBehaviour
         if(character.statosCharacter.armado){
 
             if(!estadoCharacter)
-                camPan = Mathf.MoveTowards(camPan,camPanChar,(SpeedCamSwith/4) * Time.deltaTime);
+                camPan = Mathf.Lerp(camPan,camPanChar,(SpeedCamSwith/4) * 0.12f);
             else
-                camPan = Mathf.MoveTowards(camPan,camPanVeiculo,(SpeedCamSwith/4) * Time.deltaTime);
+                camPan = Mathf.Lerp(camPan,camPanVeiculo,(SpeedCamSwith/4) * 0.12f);
 
         }else{
-            camPan = Mathf.MoveTowards(camPan,0,(SpeedCamSwith/4) * Time.deltaTime);
+            camPan = Mathf.Lerp(camPan,0,(SpeedCamSwith/4) * 0.12f);
         }
 
         return camPan;
@@ -151,7 +154,7 @@ public class CamControler : MonoBehaviour
         bool see = Physics.Linecast(foco.position,camPos, out hit,1,QueryTriggerInteraction.Ignore);
 
         if(see){
-            pos = hit.point + (foco.position - camPos) * 0.1f;
+            pos = hit.point + (foco.position - camPos) * 0.12f;
         }else{
             pos = camPos;
         }
@@ -160,7 +163,7 @@ public class CamControler : MonoBehaviour
 
     }
 
-    void CamAplicaPosRot(){
+    public void CamAplicaPosRot(){
        
         transform.localEulerAngles = CamRotationOrbital(Input.GetAxis("Mouse X"),Input.GetAxis("Mouse Y"));
 
@@ -171,15 +174,15 @@ public class CamControler : MonoBehaviour
     public void CamFoco(bool inputPress){
 
         if(inputPress){
-            mainCam.fieldOfView = Mathf.Lerp( mainCam.fieldOfView, 20, 0.1f);
+            mainCam.fieldOfView = Mathf.Lerp( mainCam.fieldOfView, 20, 0.12f);
             if(character.statosCharacter.pilotandoVeiculo){
-                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,2.5f,0.1f);
+                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,2.5f,0.12f);
             }
         }else{
             if(character.statosCharacter.pilotandoVeiculo){
-                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,5,0.1f);;
+                camAlturaVeiculo = Mathf.Lerp(camAlturaVeiculo,5,0.12f);;
             }
-            mainCam.fieldOfView = Mathf.Lerp(mainCam.fieldOfView, fieldOfView, 0.1f);
+            mainCam.fieldOfView = Mathf.Lerp(mainCam.fieldOfView, fieldOfView, 0.12f);
         }
     }
 

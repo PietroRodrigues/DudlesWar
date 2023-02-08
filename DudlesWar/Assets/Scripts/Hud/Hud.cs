@@ -66,7 +66,7 @@ public class Hud : MonoBehaviour
 
         }else
         {
-            hudCharacter.FlipWelpom(character.inputs.armado,speedTansition);
+            hudCharacter.FlipWelpomHud(character.inventario, character.inputs.armado,speedTansition);
             hudCharacter.Reticula(character.inputs.armado);
         }
         
@@ -92,15 +92,18 @@ public struct HudComponentesCharacter{
     public Vector3 MouseAimPos
     {
         get
-        {           
-            if (mouseAim != null)
-            {          
-                return mouseAim.position + (mouseAim.forward * aimDistance);
-            }
-            else
-            {
-                return canvasTranform.forward * aimDistance;
-            }
+        {         
+
+            return (Camera.main.gameObject.transform.forward * aimDistance) + Camera.main.gameObject.transform.position;
+
+            // if (mouseAim != null)
+            // {          
+            //     return mouseAim.position + (mouseAim.forward * aimDistance);
+            // }
+            // else
+            // {
+            //     return canvasTranform.forward * aimDistance;
+            // }
         }
     }
 

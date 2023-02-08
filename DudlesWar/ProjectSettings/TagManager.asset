@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Aliado
   - PlayerPlane
+  - Drops
   layers:
   - Default
   - TransparentFX

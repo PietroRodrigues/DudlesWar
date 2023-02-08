@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Carabina : MonoBehaviour
+public class Carabina : ArmaBase
 {
     // Start is called before the first frame update
     void Start()

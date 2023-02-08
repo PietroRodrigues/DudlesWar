@@ -4,8 +4,6 @@ using UnityEngine;
 
 public class Pistola : ArmaBase
 {
-
-   Tempo tempo = new Tempo();
    bool primeiroTiro;
 
    public void Disparar(bool Disparar,bool CheckWall,float speedCharacter){
@@ -17,7 +15,6 @@ public class Pistola : ArmaBase
             primeiroTiro = false;
          }
       }else{        
-         tempo.Reset();
          primeiroTiro = true;
       }
    }

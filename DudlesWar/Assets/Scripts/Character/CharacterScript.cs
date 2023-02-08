@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Animations.Rigging;
+
 
 public class CharacterScript : MonoBehaviour
 {
@@ -9,12 +11,13 @@ public class CharacterScript : MonoBehaviour
     [SerializeField] int shild;
     [SerializeField] int sp;
     [SerializeField] float rotateSpeed;
+    public Inventario inventario;
 
     [Header("Propriedades de Salto")]
     [SerializeField] float jumpforce;  
     [SerializeField] float GrondCheckSize = 1f;
     [SerializeField] Transform GrondCheckPos;
-    [SerializeField] GameObject aimTarget;
+    [SerializeField] Transform aimTarget;
 
     [Header("Checa Parede")]
     [SerializeField] Transform checkWall = null;
@@ -32,14 +35,15 @@ public class CharacterScript : MonoBehaviour
     [HideInInspector] public CharacterMecanic characterMecanic;
 
     [Header("Componentes do personagem")]
-    public GameObject hendWelpon;
+    public GameObject SelectedWelpon;
+    public Transform welponsBag;
     public GameObject MeuVeiculo;
+    [SerializeField] Bag bag;
 
     [Header("Componentes de Animação")]
-    [HideInInspector] public CharacterAnimation characterAnimation;
-    [SerializeField] RigConstrans rigConstrans;
-    public Transform henzRig;
-    public Transform[] coudrinsRig;
+    [HideInInspector] public CharacterAnimation characterAnimation;    
+    [SerializeField] Animator animatorCharacter;
+    [SerializeField] RigBuilder rigBuilder;
 
     //Inputs 
     public InputsVar inputs;
@@ -48,66 +52,64 @@ public class CharacterScript : MonoBehaviour
         rb = transform.GetComponent<Rigidbody>();
         capsule = GetComponentInChildren<CapsuleCollider>();
         statosCharacter = new BasicStatos(rb,hp,shild,sp);
-        characterFisic = new CharacterFisic(rb,capsule,statosCharacter,100);
-        characterMecanic = new CharacterMecanic(this.gameObject,statosCharacter,hendWelpon);
-        characterAnimation = new CharacterAnimation(rigConstrans,statosCharacter,hendWelpon,aimTarget,henzRig,coudrinsRig);
-
+        inventario = new Inventario(welponsBag,SelectedWelpon.transform,bag);
+        characterAnimation = new CharacterAnimation(statosCharacter,animatorCharacter,aimTarget,rigBuilder);
+        characterFisic = new CharacterFisic(rb,capsule,statosCharacter,aimTarget,characterAnimation,100);
+        characterMecanic = new CharacterMecanic(this.gameObject,statosCharacter,SelectedWelpon,inventario);        
     }
 
     // Start is called before the first frame update
     void Start()
     {
-        hud = FindObjectOfType<Hud>();
-        
+        hud = FindObjectOfType<Hud>();        
+    }
+
+    private void FixedUpdate() {    
+
+        if(!statosCharacter.pilotandoVeiculo){
+             #region CharacterFisics
+                
+                characterFisic.MoverCharacterAWSD(inputs.xInput,inputs.zInput,statosCharacter.speed,inputs.agaicharInput,inputs.agaicharInput,inputs.correrInput);              
+
+                characterFisic.jump(inputs.jumpInput,jumpforce,GrondCheckPos,GrondCheckSize);
+            
+            #endregion
+        }
     }
 
     // Update is called once per frame
     void Update()
-    {
-                
+    {                
         CharacterInputs();
 
-        #region CharacterFisics
-
-            bool wallFront = characterFisic.CheckWall(checkWall,checkWallSize);
-
-            characterFisic.MoveSetVars(inputs.xInput,inputs.zInput,statosCharacter.speed,inputs.agaicharInput,inputs.agaicharInput,inputs.correrInput);
-
-        #endregion
+        bool wallFront = characterFisic.CheckWall(checkWall,checkWallSize);
 
         #region CharacterMecanics
-            
+
             characterMecanic.EntrarVeiculo(inputs.interagirInput,MeuVeiculo);
+            characterMecanic.PegarDrop(inputs.interagirInput);
+            characterMecanic.FliparItem(statosCharacter.armado);
             
             if(statosCharacter.armado){
                 characterMecanic.PullTrigger(inputs.disparar,wallFront,statosCharacter.speed);
             }
 
         #endregion
-
-        #region CharacterAnimation
-
-            characterAnimation.AimTarget(hud.hudCharacter);
-
-            characterAnimation.DrawWeapon(inputs.armado);
-
-            characterAnimation.KeepWeapon(inputs.armado);
-
-        #endregion
        
-    }
-
-    private void FixedUpdate() {
-        if(!statosCharacter.pilotandoVeiculo){
-        characterFisic.Movimentation();
-        characterFisic.jump(inputs.jumpInput,jumpforce,GrondCheckPos,GrondCheckSize);
-        }
-    }
+    }    
 
     private void LateUpdate() {
 
-        characterAnimation.AnimatonMoveArmado(inputs.xInput,inputs.zInput);
+        if(!statosCharacter.pilotandoVeiculo){
+            #region CharacterAnimation
 
+                characterAnimation.AimTarget(hud.hudComponentesCharacter,true);
+                characterAnimation.AnimatonMove(inputs.xInput,inputs.zInput);
+                characterAnimation.AgaicharLevanta(inputs.agaicharInput);
+                characterAnimation.RigBuilderControler();
+
+            #endregion
+        }
     }
 
     private void OnDrawGizmos() {
@@ -147,6 +149,7 @@ public class CharacterScript : MonoBehaviour
             if(Input.GetKeyDown(KeyCode.LeftControl)) inputs.agaicharInput = !inputs.agaicharInput;
 
             if(Input.GetKeyDown(KeyCode.X)) inputs.armado = !inputs.armado;
+            statosCharacter.armado = inputs.armado;
 
             if(inputs.correrInput) inputs.agaicharInput = false;
 
@@ -154,11 +157,6 @@ public class CharacterScript : MonoBehaviour
                 inputs.agaicharInput = false;
                 inputs.jumpInput = false;
             }
-
-            //if(){
-                //Pega Item no chao
-                //statosCharacter.inventario.GetDrop(inputs.interagirInput, hit.collider.gameObject,transform,Coldrins);   
-            //}
 
         }else{
 

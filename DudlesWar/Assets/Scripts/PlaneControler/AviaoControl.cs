@@ -196,7 +196,6 @@ public class AviaoControl : MonoBehaviour
             character.statosCharacter.character.GetComponent<SphereCollider>().enabled = true;
             character.statosCharacter.character.GetComponent<Rigidbody>().isKinematic = false;
             character.statosCharacter.character.GetComponentInChildren<CapsuleCollider>().enabled = true;
-            character.characterAnimation.DrawWeapon(character.statosCharacter.armado);
             character.statosCharacter.character.transform.SetParent(null);
             character.statosCharacter.character.transform.localPosition =  statosVeiculo.saida.position;
             character.statosCharacter.character.transform.localRotation = Quaternion.Euler(Vector3.zero); 
