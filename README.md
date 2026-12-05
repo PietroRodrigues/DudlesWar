@@ -5,7 +5,9 @@ Projeto de jogo 3D desenvolvido com **Unity e C#**, com foco em sistemas de cont
 ## Demonstração
 
 <!-- MÍDIA: inserir captura da aeronave e do ambiente em docs/media/dudleswar-scene.png. -->
+<!-- ![Cena do projeto DudlesWar](docs/media/dudleswar-scene.png) -->
 <!-- MÍDIA: inserir GIF ou vídeo em docs/media/dudleswar-flight-demo.gif mostrando decolagem, voo, controle e interação com o veículo. -->
+<!-- ![Demonstração do voo no DudlesWar](docs/media/dudleswar-flight-demo.gif) -->
 
 ## Sistemas identificados no projeto
 
