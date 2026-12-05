@@ -11,8 +11,8 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/dudleswar-scene.png" alt="Cena do projeto DudlesWar" width="46%">
-  <img src="docs/media/dudleswar-flight-demo.gif" alt="Demonstração do voo no DudlesWar" width="46%">
+  <img src="docs/media/dudleswar-scene.png" alt="Cena do projeto DudlesWar" width="340">
+  <img src="docs/media/dudleswar-flight-demo.gif" alt="Demonstração do voo no DudlesWar" width="340">
 </p>
 -->
 
