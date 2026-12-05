@@ -63,6 +63,6 @@ DudlesWar/
 
 <!-- ARTEFATO: caso seja disponibilizada uma build executável, adicionar nesta seção o link para a GitHub Release e informar o sistema operacional suportado. -->
 
-## Estado do projeto
+## Situação atual do projeto
 
 Protótipo de desenvolvimento de jogos. O repositório contém sistemas de voo, veículo, personagem e ambiente; a demonstração visual deve ser adicionada para que esses sistemas possam ser avaliados sem abrir o Unity.
